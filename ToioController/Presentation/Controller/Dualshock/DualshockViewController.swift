@@ -30,17 +30,25 @@ class DualshockViewController: UIViewController {
         )
     }
 
+    override func viewWillDisappear(_ animated: Bool) {
+        super.viewWillDisappear(animated)
+        // 閉じるボタン・スワイプ・cubeの切断のどれで閉じても、ゲームコントローラでの操作を止める
+        if isMovingFromParent {
+            controller.removeTimer()
+            dismissAction?()
+        }
+    }
+
     private func close() {
-        controller.removeTimer()
-        dismissAction?()
-        dismiss(animated: true, completion: nil)
+        navigationController?.popViewController(animated: true)
     }
 
     /// コントローラとの接続が解除された場合
     @objc func handleControllerDidDisconnect(_ notification: Notification) {
-        controller.removeTimer()
-        dismissAction?()
-        dismiss(animated: true, completion: nil)
+        guard navigationController?.topViewController === self else {
+            return
+        }
+        close()
     }
 
     private func openAppReviewWindow() {

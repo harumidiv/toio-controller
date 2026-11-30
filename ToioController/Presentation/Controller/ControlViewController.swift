@@ -130,7 +130,7 @@ class ControlViewController: UIViewController {
             dualshockVC.dismissAction = { [weak self] in
                 self?.dualshock?.isOperationPossible = false
             }
-            present(dualshockVC, animated: true, completion: nil)
+            navigationController?.pushViewController(dualshockVC, animated: true)
         } else {
             showInformation(message: R.string.localizeString.controllerDialogMessage(), buttonText: R.string.localizeString.controllerDialogButtonText())
         }
