@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "sa dvakrát neťukne";
 "programming.event.collision" = "nenarazí";
 "programming.event.shake" = "sa nezatrasie";
+
+//ModeSelect
+"mode.title" = "Vyberte, ako sa hrať";
+"mode.freeRun" = "Voľná jazda";
+"mode.freeRun.description" = "Jazdite voľne šípkami alebo ovládačom";
+"mode.programming.description" = "Poskladajte bloky a naprogramujte pohyby";
+"mode.battery" = "Batéria kocky";

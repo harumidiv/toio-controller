@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "να γίνει διπλό πάτημα";
 "programming.event.collision" = "να χτυπήσει";
 "programming.event.shake" = "να κουνηθεί";
+
+//ModeSelect
+"mode.title" = "Επιλέξτε πώς θα παίξετε";
+"mode.freeRun" = "Ελεύθερη οδήγηση";
+"mode.freeRun.description" = "Οδηγήστε ελεύθερα με σταυρό ή χειριστήριο";
+"mode.programming.description" = "Προγραμματίστε κινήσεις με μπλοκ";
+"mode.battery" = "Μπαταρία κύβου";

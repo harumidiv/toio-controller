@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "topeltpuudutatakse";
 "programming.event.collision" = "põrkab kokku";
 "programming.event.shake" = "raputatakse";
+
+//ModeSelect
+"mode.title" = "Vali, kuidas mängida";
+"mode.freeRun" = "Vabasõit";
+"mode.freeRun.description" = "Sõida vabalt nooleklahvide või puldiga";
+"mode.programming.description" = "Pane plokid kokku ja programmeeri liikumist";
+"mode.battery" = "Kuubiku aku";

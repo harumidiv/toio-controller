@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "se dvakrat tapne";
 "programming.event.collision" = "se zaleti";
 "programming.event.shake" = "se strese";
+
+//ModeSelect
+"mode.title" = "Izberi način igre";
+"mode.freeRun" = "Prosta vožnja";
+"mode.freeRun.description" = "Vozi prosto s smernimi tipkami ali krmilnikom";
+"mode.programming.description" = "Sestavi bloke in programiraj gibanje";
+"mode.battery" = "Baterija kocke";

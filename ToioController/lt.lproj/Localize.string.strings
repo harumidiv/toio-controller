@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "bus dukart bakstelėta";
 "programming.event.collision" = "atsitrenks";
 "programming.event.shake" = "bus pakratyta";
+
+//ModeSelect
+"mode.title" = "Pasirinkite, kaip žaisti";
+"mode.freeRun" = "Laisvas važiavimas";
+"mode.freeRun.description" = "Valdykite kryptiniais mygtukais ar valdikliu";
+"mode.programming.description" = "Sujunkite blokus ir užprogramuokite judesius";
+"mode.battery" = "Kubo baterija";

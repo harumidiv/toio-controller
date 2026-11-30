@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		E0DE5E1E00000000000000C2 /* ModeSelectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0DE5E1E00000000000000C1 /* ModeSelectView.swift */; };
+		E0DE5E1E00000000000000C4 /* ModeSelectViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0DE5E1E00000000000000C3 /* ModeSelectViewController.swift */; };
 		B10C0000000000000000A102 /* BlockProgram.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10C0000000000000000A101 /* BlockProgram.swift */; };
 		B10C0000000000000000A104 /* ProgramRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10C0000000000000000A103 /* ProgramRunner.swift */; };
 		B10C0000000000000000A106 /* BlockViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10C0000000000000000A105 /* BlockViews.swift */; };
@@ -88,6 +90,8 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		E0DE5E1E00000000000000C1 /* ModeSelectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeSelectView.swift; sourceTree = "<group>"; };
+		E0DE5E1E00000000000000C3 /* ModeSelectViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeSelectViewController.swift; sourceTree = "<group>"; };
 		B10C0000000000000000A101 /* BlockProgram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockProgram.swift; sourceTree = "<group>"; };
 		B10C0000000000000000A103 /* ProgramRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramRunner.swift; sourceTree = "<group>"; };
 		B10C0000000000000000A105 /* BlockViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockViews.swift; sourceTree = "<group>"; };
@@ -271,6 +275,15 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		E0DE5E1E00000000000000CF /* ModeSelect */ = {
+			isa = PBXGroup;
+			children = (
+				E0DE5E1E00000000000000C1 /* ModeSelectView.swift */,
+				E0DE5E1E00000000000000C3 /* ModeSelectViewController.swift */,
+			);
+			path = ModeSelect;
+			sourceTree = "<group>";
+		};
 		B10C0000000000000000A1F1 /* Programming */ = {
 			isa = PBXGroup;
 			children = (
@@ -478,6 +491,7 @@
 				0D42C4F7230ECF310083856A /* Mock */,
 				0DA8BC3E22B4976B009AEB5A /* Connect */,
 				0DEB0FA222B3E388009E9D9C /* Controller */,
+				E0DE5E1E00000000000000CF /* ModeSelect */,
 				B10C0000000000000000A1F2 /* Programming */,
 			);
 			path = Presentation;
@@ -774,6 +788,8 @@
 				057DFDC52335BCA000E9FB32 /* ModeB.swift in Sources */,
 				0DC6BD0B22B3D6F000792ABB /* ControlViewController.swift in Sources */,
 				A1C0DE0000000000000000A2 /* ControlView.swift in Sources */,
+				E0DE5E1E00000000000000C2 /* ModeSelectView.swift in Sources */,
+				E0DE5E1E00000000000000C4 /* ModeSelectViewController.swift in Sources */,
 				D5A1C0DE00000000000000B2 /* DualshockView.swift in Sources */,
 				B10C0000000000000000A102 /* BlockProgram.swift in Sources */,
 				B10C0000000000000000A104 /* ProgramRunner.swift in Sources */,

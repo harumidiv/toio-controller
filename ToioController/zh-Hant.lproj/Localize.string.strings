@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "被點兩下";
 "programming.event.collision" = "發生碰撞";
 "programming.event.shake" = "被搖晃";
+
+//ModeSelect
+"mode.title" = "選擇玩法";
+"mode.freeRun" = "自由駕駛";
+"mode.freeRun.description" = "用方向鍵或遊戲控制器自由操控";
+"mode.programming.description" = "拼接積木，編寫方塊的動作";
+"mode.battery" = "方塊電量";

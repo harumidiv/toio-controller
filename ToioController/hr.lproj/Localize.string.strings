@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "se ne dodirne dvaput";
 "programming.event.collision" = "ne udari";
 "programming.event.shake" = "se ne protrese";
+
+//ModeSelect
+"mode.title" = "Odaberi kako ćeš igrati";
+"mode.freeRun" = "Slobodna vožnja";
+"mode.freeRun.description" = "Vozi slobodno križnom tipkom ili kontrolerom";
+"mode.programming.description" = "Složi blokove i programiraj kretanje";
+"mode.battery" = "Baterija kocke";

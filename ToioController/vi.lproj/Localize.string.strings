@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "chạm hai lần";
 "programming.event.collision" = "va chạm";
 "programming.event.shake" = "bị lắc";
+
+//ModeSelect
+"mode.title" = "Chọn cách chơi";
+"mode.freeRun" = "Lái tự do";
+"mode.freeRun.description" = "Lái tự do bằng phím hướng hoặc tay cầm";
+"mode.programming.description" = "Ghép khối lệnh để lập trình chuyển động";
+"mode.battery" = "Pin khối toio";

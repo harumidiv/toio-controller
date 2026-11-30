@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "receber dois toques";
 "programming.event.collision" = "bater";
 "programming.event.shake" = "ser sacudido";
+
+//ModeSelect
+"mode.title" = "Escolha como brincar";
+"mode.freeRun" = "Direção livre";
+"mode.freeRun.description" = "Dirija à vontade com o direcional ou controle";
+"mode.programming.description" = "Encaixe blocos para programar os movimentos";
+"mode.battery" = "Bateria do cubo";

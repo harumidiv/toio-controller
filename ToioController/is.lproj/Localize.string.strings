@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "tvíýtt er á hann";
 "programming.event.collision" = "hann rekst á";
 "programming.event.shake" = "hann er hristur";
+
+//ModeSelect
+"mode.title" = "Veldu hvernig á að spila";
+"mode.freeRun" = "Frjáls akstur";
+"mode.freeRun.description" = "Keyrðu frjálst með stefnuhnöppum eða stýringu";
+"mode.programming.description" = "Raðaðu skipunum saman og forritaðu hreyfingar";
+"mode.battery" = "Rafhlaða kubbsins";

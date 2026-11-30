@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "duplán koppintanak rá";
 "programming.event.collision" = "nekiütközik valaminek";
 "programming.event.shake" = "megrázzák";
+
+//ModeSelect
+"mode.title" = "Válaszd ki, hogyan játszol";
+"mode.freeRun" = "Szabad vezetés";
+"mode.freeRun.description" = "Vezess szabadon iránygombokkal vagy vezérlővel";
+"mode.programming.description" = "Rakd össze a blokkokat, és programozz mozgást";
+"mode.battery" = "Kocka akkumulátora";

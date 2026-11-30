@@ -33,8 +33,8 @@ class ControlViewController: UIViewController {
     }
 
     deinit {
+        // cubeとの接続はモード選択画面が持っているので、ここでは切断しない
         zigzagTimer?.invalidate()
-        cubeModel?.peripheral.disconnect()
     }
 
     // MARK: LifeCycle
@@ -49,10 +49,6 @@ class ControlViewController: UIViewController {
                                                name: UIApplication.didEnterBackgroundNotification, object: nil)
         NotificationCenter.default.addObserver(self, selector: #selector(viewDidEnterForground(_:)),
                                                name: UIApplication.didBecomeActiveNotification,
-                                               object: nil)
-        NotificationCenter.default.addObserver(self,
-                                               selector: #selector(cubeDissconect(_:)),
-                                               name: .cubeDissconect,
                                                object: nil)
         updateControllerInfo()
     }
@@ -88,26 +84,12 @@ class ControlViewController: UIViewController {
             },
             onSettings: { [weak self] in
                 self?.showSetting()
-            },
-            onProgramming: { [weak self] in
-                self?.showProgramming()
             }
         )
         embed(controlView)
     }
 
     // MARK: - Event
-
-    @objc func cubeDissconect(_ notification: Notification) {
-        DispatchQueue.main.async {
-            // 設定やプログラミング画面を開いていても、この画面ごと接続画面へ戻る
-            guard let navigationController = self.navigationController,
-                  let index = navigationController.viewControllers.firstIndex(of: self), index > 0 else {
-                return
-            }
-            navigationController.popToViewController(navigationController.viewControllers[index - 1], animated: true)
-        }
-    }
 
     @objc func viewDidEnterBackground(_ notification: Notification) {}
 
@@ -117,10 +99,6 @@ class ControlViewController: UIViewController {
 
     private func showSetting() {
         navigationController?.pushViewController(SettingViewController(titleText: R.string.localizeString.navigationSetting()), animated: true)
-    }
-
-    private func showProgramming() {
-        navigationController?.pushViewController(ProgrammingViewController(cubeModel: cubeModel), animated: true)
     }
 
     private func showDualshock() {

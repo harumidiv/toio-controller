@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "dit dubbelgetik word";
 "programming.event.collision" = "dit bots";
 "programming.event.shake" = "dit geskud word";
+
+//ModeSelect
+"mode.title" = "Kies hoe om te speel";
+"mode.freeRun" = "Vrye ry";
+"mode.freeRun.description" = "Ry vrylik met die D-pad of 'n beheerder";
+"mode.programming.description" = "Pas blokke saam om bewegings te programmeer";
+"mode.battery" = "Kubusbattery";

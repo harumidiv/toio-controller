@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "kaksoisnapautetaan";
 "programming.event.collision" = "törmää";
 "programming.event.shake" = "ravistetaan";
+
+//ModeSelect
+"mode.title" = "Valitse, miten pelaat";
+"mode.freeRun" = "Vapaa ajo";
+"mode.freeRun.description" = "Aja vapaasti suuntanäppäimillä tai ohjaimella";
+"mode.programming.description" = "Yhdistä palikoita ja ohjelmoi liikkeet";
+"mode.battery" = "Kuution akku";

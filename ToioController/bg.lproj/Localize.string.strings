@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "бъде докоснат двукратно";
 "programming.event.collision" = "се блъсне";
 "programming.event.shake" = "бъде разклатен";
+
+//ModeSelect
+"mode.title" = "Изберете как да играете";
+"mode.freeRun" = "Свободно каране";
+"mode.freeRun.description" = "Карайте свободно с кръстача или контролер";
+"mode.programming.description" = "Подреждайте блокове, за да програмирате";
+"mode.battery" = "Батерия на куба";

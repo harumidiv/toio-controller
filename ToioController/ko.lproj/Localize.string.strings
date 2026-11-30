@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "두 번 탭할";
 "programming.event.collision" = "부딪칠";
 "programming.event.shake" = "흔들";
+
+//ModeSelect
+"mode.title" = "놀이 방법을 선택하세요";
+"mode.freeRun" = "자유 주행";
+"mode.freeRun.description" = "방향 패드나 게임 컨트롤러로 자유롭게 움직이기";
+"mode.programming.description" = "블록을 이어서 움직임을 프로그래밍하기";
+"mode.battery" = "큐브 배터리";

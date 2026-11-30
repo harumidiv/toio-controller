@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "o toquen dúas veces";
 "programming.event.collision" = "choque";
 "programming.event.shake" = "o axiten";
+
+//ModeSelect
+"mode.title" = "Escolle como xogar";
+"mode.freeRun" = "Condución libre";
+"mode.freeRun.description" = "Conduce coa cruceta ou cun mando";
+"mode.programming.description" = "Une bloques para programar os seus movementos";
+"mode.battery" = "Batería do cubo";

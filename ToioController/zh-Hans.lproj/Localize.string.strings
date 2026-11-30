@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "被双击";
 "programming.event.collision" = "发生碰撞";
 "programming.event.shake" = "被摇晃";
+
+//ModeSelect
+"mode.title" = "选择玩法";
+"mode.freeRun" = "自由驾驶";
+"mode.freeRun.description" = "用方向键或游戏控制器自由操控";
+"mode.programming.description" = "拼接积木，编程方块的动作";
+"mode.battery" = "方块电量";

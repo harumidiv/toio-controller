@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "un double tap";
 "programming.event.collision" = "un choc";
 "programming.event.shake" = "une secousse";
+
+//ModeSelect
+"mode.title" = "Choisissez comment jouer";
+"mode.freeRun" = "Conduite libre";
+"mode.freeRun.description" = "Pilotez avec la croix ou une manette";
+"mode.programming.description" = "Assemblez des blocs pour le programmer";
+"mode.battery" = "Batterie du cube";

@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "diketik dua kali";
 "programming.event.collision" = "berlanggar";
 "programming.event.shake" = "digoncang";
+
+//ModeSelect
+"mode.title" = "Pilih cara bermain";
+"mode.freeRun" = "Pandu Bebas";
+"mode.freeRun.description" = "Pandu bebas dengan D-pad atau alat kawalan";
+"mode.programming.description" = "Cantumkan blok untuk memprogram gerakannya";
+"mode.battery" = "Bateri kiub";

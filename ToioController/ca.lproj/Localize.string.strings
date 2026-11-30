@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "el toquin dues vegades";
 "programming.event.collision" = "xoqui";
 "programming.event.shake" = "el sacsegin";
+
+//ModeSelect
+"mode.title" = "Tria com vols jugar";
+"mode.freeRun" = "Conducció lliure";
+"mode.freeRun.description" = "Condueix amb la creu o el comandament";
+"mode.programming.description" = "Encaixa blocs per programar-ne els moviments";
+"mode.battery" = "Bateria del cub";

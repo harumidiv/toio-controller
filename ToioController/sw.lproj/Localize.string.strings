@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "uguswe mara mbili";
 "programming.event.collision" = "ugonge kitu";
 "programming.event.shake" = "utikiswe";
+
+//ModeSelect
+"mode.title" = "Chagua jinsi ya kucheza";
+"mode.freeRun" = "Endesha Huru";
+"mode.freeRun.description" = "Endesha kwa vitufe vya mishale au kidhibiti";
+"mode.programming.description" = "Unganisha bloku ili kupanga miondoko yake";
+"mode.battery" = "Betri ya mchemraba";

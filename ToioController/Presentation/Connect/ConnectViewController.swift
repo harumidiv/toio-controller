@@ -93,7 +93,7 @@ extension ConnectViewController: ConnectPresenterOutput {
                 #if DEVELOP || MOCK
                     // cube無しでレイアウトを確認するため、バージョン確認をせずにそのまま進む
                     self.viewState.phase = .idle
-                    self.wireframe.showController(vc: self, model: nil)
+                    self.wireframe.showModeSelect(vc: self, model: nil)
                 #else
                     // 本番では接続できたcubeが無いまま操作画面へは進まない
                     self.showErrorDialog()
@@ -102,7 +102,7 @@ extension ConnectViewController: ConnectPresenterOutput {
             }
             if version > FirmwareVersion(major: 2, minor: 2, patch: 0) {
                 self.viewState.phase = .idle
-                self.wireframe.showController(vc: self, model: cube)
+                self.wireframe.showModeSelect(vc: self, model: cube)
             } else {
                 // TODO: ダイアログを表示する
                 self.showInformation(title: R.string.localizeString.connectionAlertLowVersionTitle(),
@@ -110,7 +110,7 @@ extension ConnectViewController: ConnectPresenterOutput {
                                      buttonText: R.string.localizeString.connectionAlertBluetoothClose())
                 {
                     self.viewState.phase = .idle
-                    self.wireframe.showController(vc: self, model: cube)
+                    self.wireframe.showModeSelect(vc: self, model: cube)
                 }
             }
         }

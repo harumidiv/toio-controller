@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "e atins de două ori";
 "programming.event.collision" = "se lovește";
 "programming.event.shake" = "e scuturat";
+
+//ModeSelect
+"mode.title" = "Alege cum vrei să te joci";
+"mode.freeRun" = "Condus liber";
+"mode.freeRun.description" = "Condu liber cu crucea sau cu un controler";
+"mode.programming.description" = "Îmbină blocuri ca să programezi mișcările";
+"mode.battery" = "Bateria cubului";

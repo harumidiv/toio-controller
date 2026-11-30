@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "i-double tap";
 "programming.event.collision" = "bumangga";
 "programming.event.shake" = "alugin";
+
+//ModeSelect
+"mode.title" = "Piliin kung paano maglaro";
+"mode.freeRun" = "Free Run";
+"mode.freeRun.description" = "Magmaneho gamit ang D-pad o controller";
+"mode.programming.description" = "Pagdugtungin ang mga block para i-program";
+"mode.battery" = "Baterya ng cube";

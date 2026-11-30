@@ -109,3 +109,10 @@
 "programming.event.doubleTap" = "double-tapped";
 "programming.event.collision" = "bumped";
 "programming.event.shake" = "shaken";
+
+//ModeSelect
+"mode.title" = "Choose how to play";
+"mode.freeRun" = "Free Run";
+"mode.freeRun.description" = "Drive freely with the D-pad or a game controller";
+"mode.programming.description" = "Snap blocks together to program its moves";
+"mode.battery" = "Cube battery";

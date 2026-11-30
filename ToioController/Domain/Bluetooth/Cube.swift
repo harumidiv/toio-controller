@@ -20,6 +20,8 @@ final class Cube: NSObject, ToioPeripheral {
     var onMotion: ((CubeMotion) -> Void)?
     /// 機能ボタンの状態の通知。trueで押された
     var onButton: ((Bool) -> Void)?
+    /// 電池残量(0〜100%、10%刻み)。startBatteryUpdates()の後、読み取り時と約5秒ごとに届く
+    var onBattery: ((Int) -> Void)?
 
     private var characteristics = [CBUUID: CBCharacteristic]()
     private var connectCompletion: ((Result<Cube, ToioBluetoothError>) -> Void)?
@@ -93,6 +95,17 @@ final class Cube: NSObject, ToioPeripheral {
             guard let c = characteristics[CBUUID(string: type.uuid)], !c.isNotifying else {
                 return
             }
+            peripheral.setNotifyValue(true, for: c)
+        }
+    }
+
+    /// 電池残量を読み取り、以後の通知も受け取る
+    func startBatteryUpdates() {
+        guard let c = characteristics[CBUUID(string: CubeCharacteristic.battery.uuid)] else {
+            return
+        }
+        peripheral.readValue(for: c)
+        if !c.isNotifying {
             peripheral.setNotifyValue(true, for: c)
         }
     }
@@ -186,6 +199,12 @@ extension Cube: CBPeripheralDelegate {
             // [0]: ボタンID(0x01) [1]: 0x80で押された、0x00で離された
             if let value = characteristic.value, value.count >= 2, value[value.startIndex] == 0x01 {
                 onButton?(value[value.startIndex + 1] == 0x80)
+            }
+            return
+        case CBUUID(string: CubeCharacteristic.battery.uuid):
+            // [0]: 電池残量(0〜100%)
+            if let value = characteristic.value, let level = value.first {
+                onBattery?(min(Int(level), 100))
             }
             return
         case CBUUID(string: CubeCharacteristic.configulation.uuid):

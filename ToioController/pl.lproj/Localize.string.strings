@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "zostanie stuknięta dwa razy";
 "programming.event.collision" = "uderzy";
 "programming.event.shake" = "zostanie potrząśnięta";
+
+//ModeSelect
+"mode.title" = "Wybierz, jak chcesz grać";
+"mode.freeRun" = "Swobodna jazda";
+"mode.freeRun.description" = "Jeźdź swobodnie krzyżakiem lub kontrolerem";
+"mode.programming.description" = "Łącz bloki i programuj ruchy kostki";
+"mode.battery" = "Bateria kostki";

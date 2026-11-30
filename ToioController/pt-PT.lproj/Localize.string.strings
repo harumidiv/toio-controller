@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "receber dois toques";
 "programming.event.collision" = "chocar";
 "programming.event.shake" = "ser abanado";
+
+//ModeSelect
+"mode.title" = "Escolha como jogar";
+"mode.freeRun" = "Condução livre";
+"mode.freeRun.description" = "Conduza com a cruz direcional ou um comando";
+"mode.programming.description" = "Encaixe blocos para programar os movimentos";
+"mode.battery" = "Bateria do cubo";

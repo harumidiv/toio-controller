@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "çift dokunulana";
 "programming.event.collision" = "çarpana";
 "programming.event.shake" = "sallanana";
+
+//ModeSelect
+"mode.title" = "Nasıl oynayacağınızı seçin";
+"mode.freeRun" = "Serbest Sürüş";
+"mode.freeRun.description" = "Yön tuşları veya kumandayla serbestçe sürün";
+"mode.programming.description" = "Blokları birleştirip hareketleri programlayın";
+"mode.battery" = "Küp pili";

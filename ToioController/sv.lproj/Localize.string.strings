@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "den dubbeltrycks";
 "programming.event.collision" = "den krockar";
 "programming.event.shake" = "den skakas";
+
+//ModeSelect
+"mode.title" = "Välj hur du vill leka";
+"mode.freeRun" = "Fri körning";
+"mode.freeRun.description" = "Kör fritt med styrkors eller handkontroll";
+"mode.programming.description" = "Sätt ihop block och programmera rörelser";
+"mode.battery" = "Kubens batteri";

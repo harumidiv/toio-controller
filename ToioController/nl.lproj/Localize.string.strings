@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "hij dubbel wordt getikt";
 "programming.event.collision" = "hij botst";
 "programming.event.shake" = "hij wordt geschud";
+
+//ModeSelect
+"mode.title" = "Kies hoe je wilt spelen";
+"mode.freeRun" = "Vrij rijden";
+"mode.freeRun.description" = "Rijd vrij rond met de D-pad of een controller";
+"mode.programming.description" = "Programmeer bewegingen met blokken";
+"mode.battery" = "Kubusbatterij";

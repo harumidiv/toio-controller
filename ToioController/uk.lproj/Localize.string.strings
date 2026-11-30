@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "не торкнуться двічі";
 "programming.event.collision" = "не зіткнеться";
 "programming.event.shake" = "не струснуть";
+
+//ModeSelect
+"mode.title" = "Виберіть, як грати";
+"mode.freeRun" = "Вільна їзда";
+"mode.freeRun.description" = "Керуйте хрестовиною або контролером";
+"mode.programming.description" = "Складайте блоки й програмуйте рухи";
+"mode.battery" = "Заряд кубика";

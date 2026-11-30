@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "doppelt angetippt wird";
 "programming.event.collision" = "angestoßen wird";
 "programming.event.shake" = "geschüttelt wird";
+
+//ModeSelect
+"mode.title" = "Wähle, wie du spielen willst";
+"mode.freeRun" = "Freie Fahrt";
+"mode.freeRun.description" = "Fahr frei mit Steuerkreuz oder Gamecontroller";
+"mode.programming.description" = "Programmiere Bewegungen mit Blöcken";
+"mode.battery" = "Cube-Akku";

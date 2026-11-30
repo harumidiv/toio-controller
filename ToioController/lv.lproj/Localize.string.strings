@@ -88,3 +88,10 @@
 "programming.event.doubleTap" = "divreiz pieskarsies";
 "programming.event.collision" = "atsitīsies";
 "programming.event.shake" = "sakratīs";
+
+//ModeSelect
+"mode.title" = "Izvēlieties, kā spēlēt";
+"mode.freeRun" = "Brīvais brauciens";
+"mode.freeRun.description" = "Brauciet ar virziena pogām vai vadāmierīci";
+"mode.programming.description" = "Salieciet blokus un ieprogrammējiet kustības";
+"mode.battery" = "Kuba akumulators";
