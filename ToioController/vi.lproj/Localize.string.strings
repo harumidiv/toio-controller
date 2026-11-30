@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Lái tự do bằng phím hướng hoặc tay cầm";
 "mode.programming.description" = "Ghép khối lệnh để lập trình chuyển động";
 "mode.battery" = "Pin khối toio";
+
+//Programming (parallel / if)
+"programming.block.together" = "Làm cùng lúc";
+"programming.block.if" = "Nếu {event}";
+"programming.ifEvent.button" = "nhấn nút";
+"programming.ifEvent.doubleTap" = "chạm hai lần";
+"programming.ifEvent.collision" = "va chạm";
+"programming.ifEvent.shake" = "bị lắc";

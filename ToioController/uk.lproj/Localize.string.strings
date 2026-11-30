@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Керуйте хрестовиною або контролером";
 "mode.programming.description" = "Складайте блоки й програмуйте рухи";
 "mode.battery" = "Заряд кубика";
+
+//Programming (parallel / if)
+"programming.block.together" = "Зробити одночасно";
+"programming.block.if" = "Якщо {event}";
+"programming.ifEvent.button" = "натиснули кнопку";
+"programming.ifEvent.doubleTap" = "торкнулися двічі";
+"programming.ifEvent.collision" = "зіткнувся";
+"programming.ifEvent.shake" = "струснули";

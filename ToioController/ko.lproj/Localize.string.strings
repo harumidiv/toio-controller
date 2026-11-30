@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "방향 패드나 게임 컨트롤러로 자유롭게 움직이기";
 "mode.programming.description" = "블록을 이어서 움직임을 프로그래밍하기";
 "mode.battery" = "큐브 배터리";
+
+//Programming (parallel / if)
+"programming.block.together" = "동시에 하기";
+"programming.block.if" = "만약 {event}";
+"programming.ifEvent.button" = "버튼을 누르면";
+"programming.ifEvent.doubleTap" = "두 번 탭하면";
+"programming.ifEvent.collision" = "부딪치면";
+"programming.ifEvent.shake" = "흔들면";

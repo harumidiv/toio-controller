@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Condu liber cu crucea sau cu un controler";
 "mode.programming.description" = "Îmbină blocuri ca să programezi mișcările";
 "mode.battery" = "Bateria cubului";
+
+//Programming (parallel / if)
+"programming.block.together" = "Fă simultan";
+"programming.block.if" = "Dacă {event}";
+"programming.ifEvent.button" = "se apasă butonul";
+"programming.ifEvent.doubleTap" = "e atins de două ori";
+"programming.ifEvent.collision" = "se lovește";
+"programming.ifEvent.shake" = "e scuturat";

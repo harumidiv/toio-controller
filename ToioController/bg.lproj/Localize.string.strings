@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Карайте свободно с кръстача или контролер";
 "mode.programming.description" = "Подреждайте блокове, за да програмирате";
 "mode.battery" = "Батерия на куба";
+
+//Programming (parallel / if)
+"programming.block.together" = "Направи едновременно";
+"programming.block.if" = "Ако {event}";
+"programming.ifEvent.button" = "бутонът бъде натиснат";
+"programming.ifEvent.doubleTap" = "бъде докоснат двукратно";
+"programming.ifEvent.collision" = "се блъсне";
+"programming.ifEvent.shake" = "бъде разклатен";

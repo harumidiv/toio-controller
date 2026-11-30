@@ -116,3 +116,11 @@
 "mode.freeRun.description" = "Drive freely with the D-pad or a game controller";
 "mode.programming.description" = "Snap blocks together to program its moves";
 "mode.battery" = "Cube battery";
+
+//Programming (parallel / if)
+"programming.block.together" = "Do at the same time";
+"programming.block.if" = "If {event}";
+"programming.ifEvent.button" = "button is pressed";
+"programming.ifEvent.doubleTap" = "double-tapped";
+"programming.ifEvent.collision" = "bumped";
+"programming.ifEvent.shake" = "shaken";

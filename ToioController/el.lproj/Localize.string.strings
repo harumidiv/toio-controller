@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Οδηγήστε ελεύθερα με σταυρό ή χειριστήριο";
 "mode.programming.description" = "Προγραμματίστε κινήσεις με μπλοκ";
 "mode.battery" = "Μπαταρία κύβου";
+
+//Programming (parallel / if)
+"programming.block.together" = "Κάνε ταυτόχρονα";
+"programming.block.if" = "Αν {event}";
+"programming.ifEvent.button" = "πατηθεί το κουμπί";
+"programming.ifEvent.doubleTap" = "γίνει διπλό πάτημα";
+"programming.ifEvent.collision" = "χτυπήσει";
+"programming.ifEvent.shake" = "κουνηθεί";

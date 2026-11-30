@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Brauciet ar virziena pogām vai vadāmierīci";
 "mode.programming.description" = "Salieciet blokus un ieprogrammējiet kustības";
 "mode.battery" = "Kuba akumulators";
+
+//Programming (parallel / if)
+"programming.block.together" = "Darīt vienlaikus";
+"programming.block.if" = "Ja {event}";
+"programming.ifEvent.button" = "nospiež pogu";
+"programming.ifEvent.doubleTap" = "divreiz pieskaras";
+"programming.ifEvent.collision" = "atsitas";
+"programming.ifEvent.shake" = "sakrata";

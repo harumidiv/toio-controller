@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Aja vapaasti suuntanäppäimillä tai ohjaimella";
 "mode.programming.description" = "Yhdistä palikoita ja ohjelmoi liikkeet";
 "mode.battery" = "Kuution akku";
+
+//Programming (parallel / if)
+"programming.block.together" = "Tee yhtä aikaa";
+"programming.block.if" = "Jos {event}";
+"programming.ifEvent.button" = "painiketta painetaan";
+"programming.ifEvent.doubleTap" = "kaksoisnapautetaan";
+"programming.ifEvent.collision" = "törmää";
+"programming.ifEvent.shake" = "ravistetaan";

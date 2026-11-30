@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Fahr frei mit Steuerkreuz oder Gamecontroller";
 "mode.programming.description" = "Programmiere Bewegungen mit Blöcken";
 "mode.battery" = "Cube-Akku";
+
+//Programming (parallel / if)
+"programming.block.together" = "Gleichzeitig ausführen";
+"programming.block.if" = "Wenn {event}";
+"programming.ifEvent.button" = "die Taste gedrückt wird";
+"programming.ifEvent.doubleTap" = "doppelt angetippt wird";
+"programming.ifEvent.collision" = "angestoßen wird";
+"programming.ifEvent.shake" = "geschüttelt wird";

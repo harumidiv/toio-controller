@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Управляйте крестовиной или контроллером";
 "mode.programming.description" = "Соберите блоки и запрограммируйте движения";
 "mode.battery" = "Заряд кубика";
+
+//Programming (parallel / if)
+"programming.block.together" = "Сделать одновременно";
+"programming.block.if" = "Если {event}";
+"programming.ifEvent.button" = "нажали кнопку";
+"programming.ifEvent.doubleTap" = "коснулись дважды";
+"programming.ifEvent.collision" = "столкнулся";
+"programming.ifEvent.shake" = "встряхнули";

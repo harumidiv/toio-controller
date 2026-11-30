@@ -78,6 +78,10 @@ enum BlockKind: Codable, Equatable {
     case waitUntil(CubeEvent)
     case repeatCount(Int)
     case forever
+    /// 中のブロックを全部同時に始め、全部終わったら次へ進む
+    case together
+    /// 前回ここを通ってから出来事が起きていたら中を実行する
+    case ifEvent(CubeEvent)
 
     enum Category: CaseIterable {
         case motion, light, sound, control, sensor
@@ -88,15 +92,15 @@ enum BlockKind: Codable, Equatable {
         case .move, .moveForever, .stop: return .motion
         case .light, .lightOff: return .light
         case .sound, .note: return .sound
-        case .wait, .repeatCount, .forever: return .control
-        case .waitUntil: return .sensor
+        case .wait, .repeatCount, .forever, .together: return .control
+        case .waitUntil, .ifEvent: return .sensor
         }
     }
 
     /// 中にブロックを入れられる(C型の)ブロックか
     var isContainer: Bool {
         switch self {
-        case .repeatCount, .forever: return true
+        case .repeatCount, .forever, .together, .ifEvent: return true
         default: return false
         }
     }
@@ -117,6 +121,8 @@ enum BlockKind: Codable, Equatable {
         .wait(seconds: 1),
         .repeatCount(4),
         .forever,
+        .together,
+        .ifEvent(.collision),
         .waitUntil(.button),
         .waitUntil(.doubleTap),
         .waitUntil(.collision),

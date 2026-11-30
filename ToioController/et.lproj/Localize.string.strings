@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Sõida vabalt nooleklahvide või puldiga";
 "mode.programming.description" = "Pane plokid kokku ja programmeeri liikumist";
 "mode.battery" = "Kuubiku aku";
+
+//Programming (parallel / if)
+"programming.block.together" = "Tee korraga";
+"programming.block.if" = "Kui {event}";
+"programming.ifEvent.button" = "nuppu vajutatakse";
+"programming.ifEvent.doubleTap" = "topeltpuudutatakse";
+"programming.ifEvent.collision" = "põrkab kokku";
+"programming.ifEvent.shake" = "raputatakse";

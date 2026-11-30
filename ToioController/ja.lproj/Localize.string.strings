@@ -120,3 +120,11 @@
 "mode.freeRun.description" = "十字キーやゲームコントローラで自由に動かす";
 "mode.programming.description" = "ブロックを並べて、動きをプログラムする";
 "mode.battery" = "cubeの電池残量";
+
+//Programming (parallel / if)
+"programming.block.together" = "同時にやる";
+"programming.block.if" = "もし{event}";
+"programming.ifEvent.button" = "ボタンが押されたら";
+"programming.ifEvent.doubleTap" = "ダブルタップされたら";
+"programming.ifEvent.collision" = "ぶつかったら";
+"programming.ifEvent.shake" = "振られたら";

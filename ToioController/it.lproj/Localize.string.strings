@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Guida libera con la croce o un controller";
 "mode.programming.description" = "Unisci i blocchi per programmare i movimenti";
 "mode.battery" = "Batteria del cubo";
+
+//Programming (parallel / if)
+"programming.block.together" = "Fai insieme";
+"programming.block.if" = "Se {event}";
+"programming.ifEvent.button" = "viene premuto il pulsante";
+"programming.ifEvent.doubleTap" = "riceve un doppio tocco";
+"programming.ifEvent.collision" = "urta qualcosa";
+"programming.ifEvent.shake" = "viene scosso";

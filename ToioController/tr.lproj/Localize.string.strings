@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Yön tuşları veya kumandayla serbestçe sürün";
 "mode.programming.description" = "Blokları birleştirip hareketleri programlayın";
 "mode.battery" = "Küp pili";
+
+//Programming (parallel / if)
+"programming.block.together" = "Aynı anda yap";
+"programming.block.if" = "Eğer {event}";
+"programming.ifEvent.button" = "düğmeye basılırsa";
+"programming.ifEvent.doubleTap" = "çift dokunulursa";
+"programming.ifEvent.collision" = "çarparsa";
+"programming.ifEvent.shake" = "sallanırsa";

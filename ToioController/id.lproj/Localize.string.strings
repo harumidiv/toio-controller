@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Jalankan bebas dengan D-pad atau pengontrol";
 "mode.programming.description" = "Susun blok untuk memprogram gerakannya";
 "mode.battery" = "Baterai kubus";
+
+//Programming (parallel / if)
+"programming.block.together" = "Lakukan bersamaan";
+"programming.block.if" = "Jika {event}";
+"programming.ifEvent.button" = "tombol ditekan";
+"programming.ifEvent.doubleTap" = "diketuk dua kali";
+"programming.ifEvent.collision" = "menabrak";
+"programming.ifEvent.shake" = "diguncang";

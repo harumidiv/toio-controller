@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Kjør fritt med D-pad eller kontroller";
 "mode.programming.description" = "Sett sammen blokker og programmer bevegelser";
 "mode.battery" = "Kubens batteri";
+
+//Programming (parallel / if)
+"programming.block.together" = "Gjør samtidig";
+"programming.block.if" = "Hvis {event}";
+"programming.ifEvent.button" = "knappen trykkes";
+"programming.ifEvent.doubleTap" = "den dobbelttrykkes";
+"programming.ifEvent.collision" = "den krasjer";
+"programming.ifEvent.shake" = "den ristes";

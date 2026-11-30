@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Ry vrylik met die D-pad of 'n beheerder";
 "mode.programming.description" = "Pas blokke saam om bewegings te programmeer";
 "mode.battery" = "Kubusbattery";
+
+//Programming (parallel / if)
+"programming.block.together" = "Doen gelyktydig";
+"programming.block.if" = "As {event}";
+"programming.ifEvent.button" = "die knoppie gedruk word";
+"programming.ifEvent.doubleTap" = "dit dubbelgetik word";
+"programming.ifEvent.collision" = "dit bots";
+"programming.ifEvent.shake" = "dit geskud word";

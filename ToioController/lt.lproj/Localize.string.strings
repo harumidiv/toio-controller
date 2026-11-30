@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Valdykite kryptiniais mygtukais ar valdikliu";
 "mode.programming.description" = "Sujunkite blokus ir užprogramuokite judesius";
 "mode.battery" = "Kubo baterija";
+
+//Programming (parallel / if)
+"programming.block.together" = "Daryti vienu metu";
+"programming.block.if" = "Jei {event}";
+"programming.ifEvent.button" = "paspaudžiamas mygtukas";
+"programming.ifEvent.doubleTap" = "dukart bakstelėjama";
+"programming.ifEvent.collision" = "atsitrenkia";
+"programming.ifEvent.shake" = "pakratoma";

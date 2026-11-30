@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Magmaneho gamit ang D-pad o controller";
 "mode.programming.description" = "Pagdugtungin ang mga block para i-program";
 "mode.battery" = "Baterya ng cube";
+
+//Programming (parallel / if)
+"programming.block.together" = "Gawin nang sabay";
+"programming.block.if" = "Kapag {event}";
+"programming.ifEvent.button" = "pinindot ang button";
+"programming.ifEvent.doubleTap" = "na-double tap";
+"programming.ifEvent.collision" = "bumangga";
+"programming.ifEvent.shake" = "inalog";

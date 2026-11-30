@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Dirija à vontade com o direcional ou controle";
 "mode.programming.description" = "Encaixe blocos para programar os movimentos";
 "mode.battery" = "Bateria do cubo";
+
+//Programming (parallel / if)
+"programming.block.together" = "Fazer ao mesmo tempo";
+"programming.block.if" = "Se {event}";
+"programming.ifEvent.button" = "o botão for apertado";
+"programming.ifEvent.doubleTap" = "receber dois toques";
+"programming.ifEvent.collision" = "bater";
+"programming.ifEvent.shake" = "for sacudido";

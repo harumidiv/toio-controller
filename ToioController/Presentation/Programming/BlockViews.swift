@@ -179,6 +179,8 @@ extension BlockKind {
         case .waitUntil: return R.string.localizeString.programmingBlockWaitUntil()
         case .repeatCount: return R.string.localizeString.programmingBlockRepeat()
         case .forever: return R.string.localizeString.programmingBlockForever()
+        case .together: return R.string.localizeString.programmingBlockTogether()
+        case .ifEvent: return R.string.localizeString.programmingBlockIf()
         }
     }
 
@@ -211,6 +213,8 @@ extension BlockKind {
             return (Self.format(seconds), BlockOptions.seconds.map { SlotChoice(label: Self.format($0), kind: .wait(seconds: $0)) })
         case let (.waitUntil(event), "event"):
             return (event.label, CubeEvent.allCases.map { SlotChoice(label: $0.label, kind: .waitUntil($0)) })
+        case let (.ifEvent(event), "event"):
+            return (event.conditionLabel, CubeEvent.allCases.map { SlotChoice(label: $0.conditionLabel, kind: .ifEvent($0)) })
         case let (.repeatCount(count), "count"):
             return ("\(count)", BlockOptions.repeatCounts.map { SlotChoice(label: "\($0)", kind: .repeatCount($0)) })
         default:
@@ -268,6 +272,16 @@ extension CubeEvent {
         case .doubleTap: return R.string.localizeString.programmingEventDoubleTap()
         case .collision: return R.string.localizeString.programmingEventCollision()
         case .shake: return R.string.localizeString.programmingEventShake()
+        }
+    }
+
+    /// 「もし〜」に入れる言い方
+    var conditionLabel: String {
+        switch self {
+        case .button: return R.string.localizeString.programmingIfEventButton()
+        case .doubleTap: return R.string.localizeString.programmingIfEventDoubleTap()
+        case .collision: return R.string.localizeString.programmingIfEventCollision()
+        case .shake: return R.string.localizeString.programmingIfEventShake()
         }
     }
 }

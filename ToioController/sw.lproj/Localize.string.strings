@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Endesha kwa vitufe vya mishale au kidhibiti";
 "mode.programming.description" = "Unganisha bloku ili kupanga miondoko yake";
 "mode.battery" = "Betri ya mchemraba";
+
+//Programming (parallel / if)
+"programming.block.together" = "Fanya kwa pamoja";
+"programming.block.if" = "Ikiwa {event}";
+"programming.ifEvent.button" = "kitufe kimebonyezwa";
+"programming.ifEvent.doubleTap" = "imeguswa mara mbili";
+"programming.ifEvent.collision" = "imegonga kitu";
+"programming.ifEvent.shake" = "imetikiswa";

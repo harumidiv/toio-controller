@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Kör fritt med styrkors eller handkontroll";
 "mode.programming.description" = "Sätt ihop block och programmera rörelser";
 "mode.battery" = "Kubens batteri";
+
+//Programming (parallel / if)
+"programming.block.together" = "Gör samtidigt";
+"programming.block.if" = "Om {event}";
+"programming.ifEvent.button" = "knappen trycks";
+"programming.ifEvent.doubleTap" = "den dubbeltrycks";
+"programming.ifEvent.collision" = "den krockar";
+"programming.ifEvent.shake" = "den skakas";

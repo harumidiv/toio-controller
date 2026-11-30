@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Jeźdź swobodnie krzyżakiem lub kontrolerem";
 "mode.programming.description" = "Łącz bloki i programuj ruchy kostki";
 "mode.battery" = "Bateria kostki";
+
+//Programming (parallel / if)
+"programming.block.together" = "Zrób jednocześnie";
+"programming.block.if" = "Jeśli {event}";
+"programming.ifEvent.button" = "przycisk zostanie wciśnięty";
+"programming.ifEvent.doubleTap" = "zostanie stuknięta dwa razy";
+"programming.ifEvent.collision" = "uderzy";
+"programming.ifEvent.shake" = "zostanie potrząśnięta";

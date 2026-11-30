@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Pilotez avec la croix ou une manette";
 "mode.programming.description" = "Assemblez des blocs pour le programmer";
 "mode.battery" = "Batterie du cube";
+
+//Programming (parallel / if)
+"programming.block.together" = "Faire en même temps";
+"programming.block.if" = "Si {event}";
+"programming.ifEvent.button" = "on appuie sur le bouton";
+"programming.ifEvent.doubleTap" = "on le touche deux fois";
+"programming.ifEvent.collision" = "il se cogne";
+"programming.ifEvent.shake" = "on le secoue";

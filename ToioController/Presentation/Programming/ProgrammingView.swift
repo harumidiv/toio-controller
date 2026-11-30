@@ -336,7 +336,7 @@ private struct ScriptBlock: View {
     let model: ProgrammingModel
     let block: Block
 
-    private var isActive: Bool { model.runner.activeBlockID == block.id }
+    private var isActive: Bool { model.runner.activeBlockIDs.contains(block.id) }
     private var isEditable: Bool { !model.runner.isRunning }
 
     var body: some View {
@@ -454,13 +454,29 @@ extension BlockKind {
 
 #Preview(traits: .landscapeRight) {
     var program = BlockProgram()
-    program.insert(Block(kind: .light(.green)), at: .end)
-    let loop = Block(kind: .repeatCount(4), children: [
+    program.insert(Block(kind: .together, children: [
         Block(kind: .move(.forward, speed: 60, seconds: 1)),
-        Block(kind: .move(.turnRight, speed: 40, seconds: 0.5)),
-    ])
-    program.insert(loop, at: .end)
-    program.insert(Block(kind: .waitUntil(.doubleTap)), at: .end)
-    program.insert(Block(kind: .note(.c, seconds: 0.5)), at: .end)
+        Block(kind: .note(.c, seconds: 1)),
+        Block(kind: .light(.green)),
+    ]), at: .end)
+    program.insert(Block(kind: .forever, children: [
+        Block(kind: .moveForever(.forward, speed: 60)),
+        Block(kind: .ifEvent(.collision), children: [
+            Block(kind: .move(.backward, speed: 60, seconds: 1)),
+            Block(kind: .move(.turnRight, speed: 40, seconds: 0.5)),
+        ]),
+    ]), at: .end)
+    return ProgrammingView(model: ProgrammingModel(program: program, runner: ProgramRunner(cube: MockCubeCommander())))
+}
+
+#Preview("もし", traits: .landscapeRight) {
+    var program = BlockProgram()
+    program.insert(Block(kind: .forever, children: [
+        Block(kind: .moveForever(.forward, speed: 60)),
+        Block(kind: .ifEvent(.collision), children: [
+            Block(kind: .move(.backward, speed: 60, seconds: 1)),
+            Block(kind: .light(.red)),
+        ]),
+    ]), at: .end)
     return ProgrammingView(model: ProgrammingModel(program: program, runner: ProgramRunner(cube: MockCubeCommander())))
 }

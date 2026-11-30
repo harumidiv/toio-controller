@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Condueix amb la creu o el comandament";
 "mode.programming.description" = "Encaixa blocs per programar-ne els moviments";
 "mode.battery" = "Bateria del cub";
+
+//Programming (parallel / if)
+"programming.block.together" = "Fes-ho alhora";
+"programming.block.if" = "Si {event}";
+"programming.ifEvent.button" = "es prem el botó";
+"programming.ifEvent.doubleTap" = "el toquen dues vegades";
+"programming.ifEvent.collision" = "xoca";
+"programming.ifEvent.shake" = "el sacsegen";

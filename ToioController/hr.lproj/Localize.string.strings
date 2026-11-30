@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Vozi slobodno križnom tipkom ili kontrolerom";
 "mode.programming.description" = "Složi blokove i programiraj kretanje";
 "mode.battery" = "Baterija kocke";
+
+//Programming (parallel / if)
+"programming.block.together" = "Učini istodobno";
+"programming.block.if" = "Ako {event}";
+"programming.ifEvent.button" = "se pritisne gumb";
+"programming.ifEvent.doubleTap" = "se dodirne dvaput";
+"programming.ifEvent.collision" = "udari";
+"programming.ifEvent.shake" = "se protrese";

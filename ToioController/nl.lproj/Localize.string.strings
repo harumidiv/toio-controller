@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Rijd vrij rond met de D-pad of een controller";
 "mode.programming.description" = "Programmeer bewegingen met blokken";
 "mode.battery" = "Kubusbatterij";
+
+//Programming (parallel / if)
+"programming.block.together" = "Doe tegelijk";
+"programming.block.if" = "Als {event}";
+"programming.ifEvent.button" = "de knop wordt ingedrukt";
+"programming.ifEvent.doubleTap" = "hij dubbel wordt getikt";
+"programming.ifEvent.collision" = "hij botst";
+"programming.ifEvent.shake" = "hij wordt geschud";

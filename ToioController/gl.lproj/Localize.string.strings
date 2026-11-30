@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Conduce coa cruceta ou cun mando";
 "mode.programming.description" = "Une bloques para programar os seus movementos";
 "mode.battery" = "Batería do cubo";
+
+//Programming (parallel / if)
+"programming.block.together" = "Facer á vez";
+"programming.block.if" = "Se {event}";
+"programming.ifEvent.button" = "se preme o botón";
+"programming.ifEvent.doubleTap" = "o tocan dúas veces";
+"programming.ifEvent.collision" = "choca";
+"programming.ifEvent.shake" = "o axitan";

@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Keyrðu frjálst með stefnuhnöppum eða stýringu";
 "mode.programming.description" = "Raðaðu skipunum saman og forritaðu hreyfingar";
 "mode.battery" = "Rafhlaða kubbsins";
+
+//Programming (parallel / if)
+"programming.block.together" = "Gera samtímis";
+"programming.block.if" = "Ef {event}";
+"programming.ifEvent.button" = "ýtt er á hnappinn";
+"programming.ifEvent.doubleTap" = "tvíýtt er á hann";
+"programming.ifEvent.collision" = "hann rekst á";
+"programming.ifEvent.shake" = "hann er hristur";

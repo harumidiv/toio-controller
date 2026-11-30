@@ -99,10 +99,10 @@ final class CubeCommander: CubeCommanding {
     }
 }
 
-/// cubeが無い時(Mockビルド)の動作確認用。センサーの出来事は待ち始めてしばらくすると起きたことにする
+/// cubeが無い時(Mockビルド)の動作確認用。センサーの出来事は一定の間隔で起きたことにする
 @MainActor
 final class MockCubeCommander: CubeCommanding {
-    private var waitStarted = [CubeEvent: Date]()
+    private let startDate = Date()
 
     func setMotor(left: Int, right: Int) { log("motor \(left) \(right)") }
     func stopMotor() { log("motor stop") }
@@ -113,15 +113,8 @@ final class MockCubeCommander: CubeCommanding {
     func stopSound() { log("sound stop") }
 
     func eventCount(_ event: CubeEvent) -> Int {
-        guard let started = waitStarted[event] else {
-            waitStarted[event] = Date()
-            return 0
-        }
-        if Date().timeIntervalSince(started) > 1.5 {
-            waitStarted[event] = nil
-            return 1
-        }
-        return 0
+        // 3秒ごとに1回起きたことにする
+        Int(Date().timeIntervalSince(startDate) / 3)
     }
 
     private func log(_ message: String) {
@@ -138,11 +131,15 @@ final class MockCubeCommander: CubeCommanding {
 @Observable
 final class ProgramRunner {
     private(set) var isRunning = false
-    /// 実行中のブロック(画面で強調する)
-    private(set) var activeBlockID: UUID?
+    /// 実行中のブロック(画面で強調する)。「同時にやる」では複数になる
+    private(set) var activeBlockIDs = Set<UUID>()
 
     private let cube: CubeCommanding
     private var task: Task<Void, Never>?
+    /// 「もし」のブロックごとに、前回通った時の出来事の回数
+    private var seenEventCounts = [UUID: Int]()
+    /// 実行を始めた時の出来事の回数(「もし」を初めて通る時の基準)
+    private var startEventCounts = [CubeEvent: Int]()
 
     init(cube: CubeCommanding) {
         self.cube = cube
@@ -151,6 +148,8 @@ final class ProgramRunner {
     func start(_ program: BlockProgram) {
         stop()
         isRunning = true
+        seenEventCounts = [:]
+        startEventCounts = Dictionary(uniqueKeysWithValues: CubeEvent.allCases.map { ($0, cube.eventCount($0)) })
         task = Task { [weak self] in
             do {
                 try await self?.run(program.blocks)
@@ -177,18 +176,23 @@ final class ProgramRunner {
         cube.lightOff()
         cube.stopSound()
         isRunning = false
-        activeBlockID = nil
+        activeBlockIDs = []
     }
 
     private func run(_ blocks: [Block]) async throws {
         for block in blocks {
             try Task.checkCancellation()
-            activeBlockID = block.id
             try await execute(block)
         }
     }
 
     private func execute(_ block: Block) async throws {
+        // C型のブロックは中のブロックを強調するので、自分は強調しない
+        if !block.kind.isContainer {
+            activeBlockIDs.insert(block.id)
+        }
+        defer { activeBlockIDs.remove(block.id) }
+
         switch block.kind {
         case let .move(direction, speed, seconds):
             setMotor(direction, speed: speed)
@@ -223,6 +227,23 @@ final class ProgramRunner {
             while true {
                 try await runLoopBody(block)
             }
+        case .together:
+            // 中のブロックを1つずつ別々に同時に実行する(同じモーターへの命令は後から書いたものが勝つ)
+            try await withThrowingTaskGroup(of: Void.self) { group in
+                for child in block.children {
+                    group.addTask { @MainActor in
+                        try await self.execute(child)
+                    }
+                }
+                try await group.waitForAll()
+            }
+        case let .ifEvent(event):
+            let previous = seenEventCounts[block.id] ?? startEventCounts[event] ?? 0
+            let current = cube.eventCount(event)
+            seenEventCounts[block.id] = current
+            if current > previous {
+                try await run(block.children)
+            }
         }
     }
 
@@ -230,7 +251,6 @@ final class ProgramRunner {
     private func runLoopBody(_ block: Block) async throws {
         let start = ContinuousClock.now
         try await run(block.children)
-        activeBlockID = block.id
         let elapsed = ContinuousClock.now - start
         if elapsed < .milliseconds(100) {
             try await Task.sleep(for: .milliseconds(100) - elapsed)

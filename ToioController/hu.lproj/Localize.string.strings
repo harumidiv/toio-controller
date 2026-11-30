@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Vezess szabadon iránygombokkal vagy vezérlővel";
 "mode.programming.description" = "Rakd össze a blokkokat, és programozz mozgást";
 "mode.battery" = "Kocka akkumulátora";
+
+//Programming (parallel / if)
+"programming.block.together" = "Csináld egyszerre";
+"programming.block.if" = "Ha {event}";
+"programming.ifEvent.button" = "megnyomják a gombot";
+"programming.ifEvent.doubleTap" = "duplán koppintanak rá";
+"programming.ifEvent.collision" = "nekiütközik valaminek";
+"programming.ifEvent.shake" = "megrázzák";

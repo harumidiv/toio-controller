@@ -95,3 +95,11 @@
 "mode.freeRun.description" = "Jazdite voľne šípkami alebo ovládačom";
 "mode.programming.description" = "Poskladajte bloky a naprogramujte pohyby";
 "mode.battery" = "Batéria kocky";
+
+//Programming (parallel / if)
+"programming.block.together" = "Urobiť naraz";
+"programming.block.if" = "Ak {event}";
+"programming.ifEvent.button" = "sa stlačí tlačidlo";
+"programming.ifEvent.doubleTap" = "sa dvakrát ťukne";
+"programming.ifEvent.collision" = "narazí";
+"programming.ifEvent.shake" = "sa zatrasie";
