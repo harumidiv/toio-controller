@@ -100,8 +100,17 @@ private struct BatteryBadge: View {
 
     var body: some View {
         HStack(spacing: 6) {
+            // iPhoneの電池と見分けられるよう、cubeのアイコンと「cubeの電池残量」を添える
+            Image(systemName: "cube.fill")
+                .font(.system(size: 13, weight: .semibold))
+                .foregroundStyle(isLow ? Color(hex: 0xC62828) : Color(hex: 0x0B6E87))
+            Text(R.string.localizeString.modeBattery())
+                .font(.system(size: 12, weight: .bold))
+                .foregroundStyle(isLow ? Color(hex: 0xC62828) : Palette.secondaryInk)
+                .lineLimit(1)
             Image(systemName: symbol)
                 .font(.system(size: 15, weight: .semibold))
+                .padding(.leading, 2)
             Text("\(level)%")
                 .font(.system(size: 14, weight: .heavy))
                 .monospacedDigit()
