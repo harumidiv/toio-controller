@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "lo tocan dos veces";
 "programming.ifEvent.collision" = "choca";
 "programming.ifEvent.shake" = "lo agitan";
+
+//Programming (save / open)
+"programming.open" = "Abrir";
+"programming.save" = "Guardar";
+"programming.save.title" = "Guardar como";
+"programming.save.placeholder" = "Nombre del programa";
+"programming.save.overwrite" = "Guardar";
+"programming.save.new" = "Guardar como nuevo";
+"programming.save.done" = "Guardado";
+"programming.save.defaultName" = "Programa %d";
+"programming.saved.title" = "Programas guardados";
+"programming.saved.empty" = "Todavía no hay programas guardados";
+"programming.saved.blocks" = "Bloques: %d";
+"programming.open.confirm" = "El programa actual no está guardado. Si abres otro, se sustituirá. ¿Continuar?";
+
+"programming.togetherLimit" = "«Hacer a la vez» admite un movimiento, una luz y un sonido";
+
+"programming.block.stopFor" = "Detenerse {sec} s";

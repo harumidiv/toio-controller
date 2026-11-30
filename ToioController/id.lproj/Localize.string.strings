@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "diketuk dua kali";
 "programming.ifEvent.collision" = "menabrak";
 "programming.ifEvent.shake" = "diguncang";
+
+//Programming (save / open)
+"programming.open" = "Buka";
+"programming.save" = "Simpan";
+"programming.save.title" = "Simpan sebagai";
+"programming.save.placeholder" = "Nama program";
+"programming.save.overwrite" = "Simpan";
+"programming.save.new" = "Simpan sebagai baru";
+"programming.save.done" = "Disimpan";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Program tersimpan";
+"programming.saved.empty" = "Belum ada program yang disimpan";
+"programming.saved.blocks" = "Blok: %d";
+"programming.open.confirm" = "Program saat ini belum disimpan. Membuka program lain akan menggantinya. Lanjutkan?";
+
+"programming.togetherLimit" = "“Lakukan bersamaan” bisa berisi satu gerakan, satu lampu, dan satu suara";
+
+"programming.block.stopFor" = "Berhenti {sec} dtk";

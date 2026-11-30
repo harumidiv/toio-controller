@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "imeguswa mara mbili";
 "programming.ifEvent.collision" = "imegonga kitu";
 "programming.ifEvent.shake" = "imetikiswa";
+
+//Programming (save / open)
+"programming.open" = "Fungua";
+"programming.save" = "Hifadhi";
+"programming.save.title" = "Hifadhi kama";
+"programming.save.placeholder" = "Jina la programu";
+"programming.save.overwrite" = "Hifadhi";
+"programming.save.new" = "Hifadhi kama mpya";
+"programming.save.done" = "Imehifadhiwa";
+"programming.save.defaultName" = "Programu %d";
+"programming.saved.title" = "Programu zilizohifadhiwa";
+"programming.saved.empty" = "Bado hakuna programu zilizohifadhiwa";
+"programming.saved.blocks" = "Bloku: %d";
+"programming.open.confirm" = "Programu ya sasa haijahifadhiwa. Ukifungua nyingine, itabadilishwa. Endelea?";
+
+"programming.togetherLimit" = "“Fanya kwa pamoja” inaweza kuwa na mwendo mmoja, taa moja na sauti moja";
+
+"programming.block.stopFor" = "Simama kwa sekunde {sec}";

@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "dit dubbelgetik word";
 "programming.ifEvent.collision" = "dit bots";
 "programming.ifEvent.shake" = "dit geskud word";
+
+//Programming (save / open)
+"programming.open" = "Maak oop";
+"programming.save" = "Stoor";
+"programming.save.title" = "Stoor as";
+"programming.save.placeholder" = "Programnaam";
+"programming.save.overwrite" = "Stoor";
+"programming.save.new" = "Stoor as nuwe";
+"programming.save.done" = "Gestoor";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Gestoorde programme";
+"programming.saved.empty" = "Nog geen gestoorde programme nie";
+"programming.saved.blocks" = "Blokke: %d";
+"programming.open.confirm" = "Die huidige program is nie gestoor nie. As jy 'n ander een oopmaak, word dit vervang. Gaan voort?";
+
+"programming.togetherLimit" = "“Doen gelyktydig” kan een beweging, een lig en een klank bevat";
+
+"programming.block.stopFor" = "Stop vir {sec} sek.";

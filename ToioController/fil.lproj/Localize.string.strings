@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "na-double tap";
 "programming.ifEvent.collision" = "bumangga";
 "programming.ifEvent.shake" = "inalog";
+
+//Programming (save / open)
+"programming.open" = "Buksan";
+"programming.save" = "I-save";
+"programming.save.title" = "I-save bilang";
+"programming.save.placeholder" = "Pangalan ng program";
+"programming.save.overwrite" = "I-save";
+"programming.save.new" = "I-save bilang bago";
+"programming.save.done" = "Na-save";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Mga na-save na program";
+"programming.saved.empty" = "Wala pang na-save na program";
+"programming.saved.blocks" = "Mga block: %d";
+"programming.open.confirm" = "Hindi pa naka-save ang kasalukuyang program. Mapapalitan ito kapag nagbukas ka ng iba. Magpatuloy?";
+
+"programming.togetherLimit" = "Isang galaw, isang ilaw at isang tunog lang ang kasya sa “Gawin nang sabay”";
+
+"programming.block.stopFor" = "Huminto nang {sec} seg";

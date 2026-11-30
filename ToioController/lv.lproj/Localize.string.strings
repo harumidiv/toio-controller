@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "divreiz pieskaras";
 "programming.ifEvent.collision" = "atsitas";
 "programming.ifEvent.shake" = "sakrata";
+
+//Programming (save / open)
+"programming.open" = "Atvērt";
+"programming.save" = "Saglabāt";
+"programming.save.title" = "Saglabāt kā";
+"programming.save.placeholder" = "Programmas nosaukums";
+"programming.save.overwrite" = "Saglabāt";
+"programming.save.new" = "Saglabāt kā jaunu";
+"programming.save.done" = "Saglabāts";
+"programming.save.defaultName" = "Programma %d";
+"programming.saved.title" = "Saglabātās programmas";
+"programming.saved.empty" = "Vēl nav saglabātu programmu";
+"programming.saved.blocks" = "Bloki: %d";
+"programming.open.confirm" = "Pašreizējā programma nav saglabāta. Atverot citu, tā tiks aizstāta. Turpināt?";
+
+"programming.togetherLimit" = "„Darīt vienlaikus” var ietvert vienu kustību, vienu gaismu un vienu skaņu";
+
+"programming.block.stopFor" = "Apstāties uz {sec} s";

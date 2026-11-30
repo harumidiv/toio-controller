@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "hij dubbel wordt getikt";
 "programming.ifEvent.collision" = "hij botst";
 "programming.ifEvent.shake" = "hij wordt geschud";
+
+//Programming (save / open)
+"programming.open" = "Open";
+"programming.save" = "Bewaar";
+"programming.save.title" = "Bewaar als";
+"programming.save.placeholder" = "Programmanaam";
+"programming.save.overwrite" = "Bewaar";
+"programming.save.new" = "Bewaar als nieuw";
+"programming.save.done" = "Opgeslagen";
+"programming.save.defaultName" = "Programma %d";
+"programming.saved.title" = "Opgeslagen programma's";
+"programming.saved.empty" = "Nog geen opgeslagen programma's";
+"programming.saved.blocks" = "Blokken: %d";
+"programming.open.confirm" = "Het huidige programma is niet opgeslagen. Als je een ander opent, wordt het vervangen. Doorgaan?";
+
+"programming.togetherLimit" = "In ‘Doe tegelijk’ past één beweging, één licht en één geluid";
+
+"programming.block.stopFor" = "Stop {sec} sec.";

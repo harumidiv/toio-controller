@@ -202,6 +202,9 @@ final class ProgramRunner {
             setMotor(direction, speed: speed)
         case .stop:
             cube.stopMotor()
+        case let .stopFor(seconds):
+            cube.stopMotor()
+            try await sleep(seconds)
         case let .light(color):
             cube.setLight(color)
         case .lightOff:

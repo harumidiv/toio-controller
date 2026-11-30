@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "den dubbeltrycks";
 "programming.ifEvent.collision" = "den krockar";
 "programming.ifEvent.shake" = "den skakas";
+
+//Programming (save / open)
+"programming.open" = "Öppna";
+"programming.save" = "Spara";
+"programming.save.title" = "Spara som";
+"programming.save.placeholder" = "Programnamn";
+"programming.save.overwrite" = "Spara";
+"programming.save.new" = "Spara som nytt";
+"programming.save.done" = "Sparat";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Sparade program";
+"programming.saved.empty" = "Inga sparade program än";
+"programming.saved.blocks" = "Block: %d";
+"programming.open.confirm" = "Det aktuella programmet är inte sparat. Om du öppnar ett annat ersätts det. Vill du fortsätta?";
+
+"programming.togetherLimit" = "”Gör samtidigt” kan rymma en rörelse, ett ljus och ett ljud";
+
+"programming.block.stopFor" = "Stanna i {sec} s";

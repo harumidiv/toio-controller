@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "se dodirne dvaput";
 "programming.ifEvent.collision" = "udari";
 "programming.ifEvent.shake" = "se protrese";
+
+//Programming (save / open)
+"programming.open" = "Otvori";
+"programming.save" = "Spremi";
+"programming.save.title" = "Spremi kao";
+"programming.save.placeholder" = "Naziv programa";
+"programming.save.overwrite" = "Spremi";
+"programming.save.new" = "Spremi kao novi";
+"programming.save.done" = "Spremljeno";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Spremljeni programi";
+"programming.saved.empty" = "Još nema spremljenih programa";
+"programming.saved.blocks" = "Blokovi: %d";
+"programming.open.confirm" = "Trenutačni program nije spremljen. Ako otvoriš drugi, bit će zamijenjen. Nastaviti?";
+
+"programming.togetherLimit" = "„Učini istodobno” može imati jedno kretanje, jedno svjetlo i jedan zvuk";
+
+"programming.block.stopFor" = "Stani na {sec} s";

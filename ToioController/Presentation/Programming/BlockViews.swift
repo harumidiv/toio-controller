@@ -171,6 +171,7 @@ extension BlockKind {
         case .move: return R.string.localizeString.programmingBlockMove()
         case .moveForever: return R.string.localizeString.programmingBlockMoveForever()
         case .stop: return R.string.localizeString.programmingBlockStop()
+        case .stopFor: return R.string.localizeString.programmingBlockStopFor()
         case .light: return R.string.localizeString.programmingBlockLight()
         case .lightOff: return R.string.localizeString.programmingBlockLightOff()
         case .sound: return R.string.localizeString.programmingBlockSound()
@@ -209,6 +210,8 @@ extension BlockKind {
             return (note.label, ScaleNote.allCases.map { SlotChoice(label: $0.label, kind: .note($0, seconds: seconds)) })
         case let (.note(note, seconds), "sec"):
             return (Self.format(seconds), BlockOptions.noteSeconds.map { SlotChoice(label: Self.format($0), kind: .note(note, seconds: $0)) })
+        case let (.stopFor(seconds), "sec"):
+            return (Self.format(seconds), BlockOptions.seconds.map { SlotChoice(label: Self.format($0), kind: .stopFor(seconds: $0)) })
         case let (.wait(seconds), "sec"):
             return (Self.format(seconds), BlockOptions.seconds.map { SlotChoice(label: Self.format($0), kind: .wait(seconds: $0)) })
         case let (.waitUntil(event), "event"):

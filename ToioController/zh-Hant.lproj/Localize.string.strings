@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "被點兩下";
 "programming.ifEvent.collision" = "發生碰撞";
 "programming.ifEvent.shake" = "被搖晃";
+
+//Programming (save / open)
+"programming.open" = "開啟";
+"programming.save" = "儲存";
+"programming.save.title" = "儲存為";
+"programming.save.placeholder" = "程式名稱";
+"programming.save.overwrite" = "覆寫儲存";
+"programming.save.new" = "另存為新程式";
+"programming.save.done" = "已儲存";
+"programming.save.defaultName" = "程式 %d";
+"programming.saved.title" = "已儲存的程式";
+"programming.saved.empty" = "還沒有儲存的程式";
+"programming.saved.blocks" = "%d 個積木";
+"programming.open.confirm" = "目前的程式尚未儲存。開啟其他程式會取代它，要繼續嗎？";
+
+"programming.togetherLimit" = "「同時執行」裡動作、燈光、聲音各只能放一個";
+
+"programming.block.stopFor" = "停止{sec}秒";

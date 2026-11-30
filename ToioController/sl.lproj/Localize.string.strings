@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "se dvakrat tapne";
 "programming.ifEvent.collision" = "se zaleti";
 "programming.ifEvent.shake" = "se strese";
+
+//Programming (save / open)
+"programming.open" = "Odpri";
+"programming.save" = "Shrani";
+"programming.save.title" = "Shrani kot";
+"programming.save.placeholder" = "Ime programa";
+"programming.save.overwrite" = "Shrani";
+"programming.save.new" = "Shrani kot nov";
+"programming.save.done" = "Shranjeno";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Shranjeni programi";
+"programming.saved.empty" = "Še ni shranjenih programov";
+"programming.saved.blocks" = "Bloki: %d";
+"programming.open.confirm" = "Trenutni program ni shranjen. Če odpreš drugega, bo zamenjan. Nadaljujem?";
+
+"programming.togetherLimit" = "V „Naredi hkrati“ lahko daš eno gibanje, eno luč in en zvok";
+
+"programming.block.stopFor" = "Ustavi se za {sec} s";

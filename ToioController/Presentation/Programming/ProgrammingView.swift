@@ -12,23 +12,129 @@ import SwiftUI
 @Observable
 final class ProgrammingModel {
     var program: BlockProgram {
-        didSet { onChange(program) }
+        didSet { storage.workingProgram = program }
+    }
+
+    /// 名前を付けて保存したプログラム
+    private(set) var savedPrograms: [SavedProgram] {
+        didSet { storage.savedPrograms = savedPrograms }
+    }
+
+    /// 作業中のプログラムをどの保存したプログラムから開いたか
+    private(set) var openedProgramID: UUID? {
+        didSet { storage.openedProgramID = openedProgramID }
     }
 
     let runner: ProgramRunner
     /// ドラッグ中のブロックを落とすと入る位置(差し込み線を出す)
     var dropTarget: InsertionPoint?
+    /// 画面の下に出すお知らせ。countが増えるたびに出す
+    private(set) var notice = Notice(message: "", isError: false, count: 0)
 
-    @ObservationIgnored private let onChange: (BlockProgram) -> Void
-
-    init(program: BlockProgram, runner: ProgramRunner, onChange: @escaping (BlockProgram) -> Void = { _ in }) {
-        self.program = program
-        self.runner = runner
-        self.onChange = onChange
+    struct Notice: Equatable {
+        var message: String
+        var isError: Bool
+        var count: Int
     }
 
+    @ObservationIgnored private let storage: ProgramStorage
+
+    init(storage: ProgramStorage, runner: ProgramRunner) {
+        self.storage = storage
+        program = storage.workingProgram
+        savedPrograms = storage.savedPrograms
+        openedProgramID = storage.openedProgramID
+        self.runner = runner
+        // 開いていたプログラムが消されていたら、どれも開いていないことにする
+        if let id = openedProgramID, !savedPrograms.contains(where: { $0.id == id }) {
+            openedProgramID = nil
+        }
+    }
+
+    // MARK: 保存
+
+    /// 作業中のプログラムを開いた元の保存したプログラム
+    var openedProgram: SavedProgram? {
+        savedPrograms.first { $0.id == openedProgramID }
+    }
+
+    /// 作業中のプログラムに、どこにも保存していない変更があるか
+    var hasUnsavedChanges: Bool {
+        !program.blocks.isEmpty && openedProgram?.program != program
+    }
+
+    /// 新しい順に並べた保存したプログラム
+    var sortedSavedPrograms: [SavedProgram] {
+        savedPrograms.sorted { $0.updatedAt > $1.updatedAt }
+    }
+
+    /// 保存する時に最初に入れておく名前
+    var suggestedName: String {
+        if let openedProgram {
+            return openedProgram.name
+        }
+        let names = Set(savedPrograms.map(\.name))
+        var number = savedPrograms.count + 1
+        while names.contains(R.string.localizeString.programmingSaveDefaultName(number)) {
+            number += 1
+        }
+        return R.string.localizeString.programmingSaveDefaultName(number)
+    }
+
+    func saveAsNew(name: String) {
+        let saved = SavedProgram(name: normalized(name), program: program, updatedAt: Date())
+        savedPrograms.append(saved)
+        openedProgramID = saved.id
+        showNotice(R.string.localizeString.programmingSaveDone(), isError: false)
+    }
+
+    /// 開いた元の保存したプログラムに上書きする
+    func overwrite(name: String) {
+        guard let index = savedPrograms.firstIndex(where: { $0.id == openedProgramID }) else {
+            saveAsNew(name: name)
+            return
+        }
+        savedPrograms[index].name = normalized(name)
+        savedPrograms[index].program = program
+        savedPrograms[index].updatedAt = Date()
+        showNotice(R.string.localizeString.programmingSaveDone(), isError: false)
+    }
+
+    func open(_ saved: SavedProgram) {
+        program = saved.program
+        openedProgramID = saved.id
+    }
+
+    func deleteSaved(id: UUID) {
+        savedPrograms.removeAll { $0.id == id }
+        if openedProgramID == id {
+            openedProgramID = nil
+        }
+    }
+
+    /// 作業中のプログラムを全部消す
+    func clear() {
+        program = BlockProgram()
+        openedProgramID = nil
+    }
+
+    private func normalized(_ name: String) -> String {
+        let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        return trimmed.isEmpty ? suggestedName : trimmed
+    }
+
+    private func showNotice(_ message: String, isError: Bool) {
+        notice = Notice(message: message, isError: isError, count: notice.count + 1)
+    }
+
+    // MARK: 編集
+
     func append(_ kind: BlockKind) {
-        program.insert(Block(kind: kind), at: .end)
+        edit { $0.insert(Block(kind: kind), at: .end) }
+    }
+
+    func duplicate(id: UUID) {
+        edit { $0.duplicate(id: id) }
     }
 
     /// ドラッグで運ばれてきたものを置く。置けたらtrue
@@ -36,14 +142,26 @@ final class ProgrammingModel {
         dropTarget = nil
         switch DragPayload(payload) {
         case let .new(kind):
-            program.insert(Block(kind: kind), at: point)
-            return true
+            return edit { $0.insert(Block(kind: kind), at: point) }
         case let .move(id):
-            program.move(id: id, to: point)
-            return true
+            return edit { $0.move(id: id, to: point) }
         case nil:
             return false
         }
+    }
+
+    /// 編集を試し、「同時にやる」の中で動き・ライト・音が重なるなら取りやめる。反映できたらtrue
+    @discardableResult
+    private func edit(_ change: (inout BlockProgram) -> Void) -> Bool {
+        var candidate = program
+        change(&candidate)
+        // 以前のバージョンで作った重なりは残っていても編集できるよう、増える時だけ止める
+        guard candidate.resourceConflictCount <= program.resourceConflictCount else {
+            showNotice(R.string.localizeString.programmingTogetherLimit(), isError: true)
+            return false
+        }
+        program = candidate
+        return true
     }
 
     /// パレットへ落とされたブロックを消す
@@ -90,6 +208,9 @@ struct ProgrammingView: View {
     var onBack: () -> Void = {}
 
     @State private var isConfirmingClear = false
+    @State private var isSaving = false
+    @State private var saveName = ""
+    @State private var isShowingSavedPrograms = false
 
     var body: some View {
         RailScreen(top: .back(label: R.string.localizeString.commonBack(), action: onBack)) {
@@ -109,18 +230,52 @@ struct ProgrammingView: View {
             }
             .padding(.top, 2)
         }
-        .confirmationDialog(R.string.localizeString.programmingClearConfirm(), isPresented: $isConfirmingClear, titleVisibility: .visible) {
+        // 横向きのiPhoneではconfirmationDialogがポップオーバーになりキャンセルが見えないので、alertで確かめる
+        .alert(R.string.localizeString.programmingClearConfirm(), isPresented: $isConfirmingClear) {
             Button(R.string.localizeString.programmingClear(), role: .destructive) {
-                model.program = BlockProgram()
+                model.clear()
             }
             Button(R.string.localizeString.programmingCancel(), role: .cancel) {}
+        }
+        .alert(R.string.localizeString.programmingSaveTitle(), isPresented: $isSaving) {
+            TextField(R.string.localizeString.programmingSavePlaceholder(), text: $saveName)
+            if model.openedProgram != nil {
+                Button(R.string.localizeString.programmingSaveOverwrite()) { model.overwrite(name: saveName) }
+                Button(R.string.localizeString.programmingSaveNew()) { model.saveAsNew(name: saveName) }
+            } else {
+                Button(R.string.localizeString.programmingSave()) { model.saveAsNew(name: saveName) }
+            }
+            Button(R.string.localizeString.programmingCancel(), role: .cancel) {}
+        }
+        .sheet(isPresented: $isShowingSavedPrograms) {
+            SavedProgramsSheet(model: model)
         }
     }
 
     private var header: some View {
-        HStack {
+        HStack(spacing: 8) {
             RailTitle(text: R.string.localizeString.programmingTitle())
-            Spacer()
+                .layoutPriority(1)
+            if let name = model.openedProgram?.name {
+                // 開いている保存したプログラムの名前
+                Text(name)
+                    .font(.system(size: 13, weight: .bold))
+                    .foregroundStyle(Palette.secondaryInk)
+                    .lineLimit(1)
+                    .padding(.horizontal, 10)
+                    .frame(height: 26)
+                    .background(Palette.subtleBackground, in: Capsule())
+            }
+            Spacer(minLength: 8)
+            HeaderButton(title: R.string.localizeString.programmingOpen(), systemImage: "folder") {
+                isShowingSavedPrograms = true
+            }
+            .disabled(model.runner.isRunning)
+            HeaderButton(title: R.string.localizeString.programmingSave(), systemImage: "square.and.arrow.down") {
+                saveName = model.suggestedName
+                isSaving = true
+            }
+            .disabled(model.runner.isRunning || model.program.blocks.isEmpty)
             RunButton(isRunning: model.runner.isRunning) {
                 if model.runner.isRunning {
                     model.runner.stop()
@@ -129,6 +284,121 @@ struct ProgrammingView: View {
                 }
             }
         }
+    }
+}
+
+/// 開く・保存のボタン
+private struct HeaderButton: View {
+    let title: String
+    let systemImage: String
+    let onTap: () -> Void
+    @Environment(\.isEnabled) private var isEnabled
+
+    var body: some View {
+        Button { onTap() } label: {
+            Label(title, systemImage: systemImage)
+                .font(.system(size: 14, weight: .heavy))
+                .foregroundStyle(isEnabled ? Palette.ink : Palette.disabledInk)
+                .padding(.horizontal, 14)
+                .frame(height: 40)
+                .background(isEnabled ? Palette.retry : Palette.disabled, in: Capsule())
+                .lineLimit(1)
+        }
+        .buttonStyle(.plain)
+    }
+}
+
+/// 保存したプログラムの一覧。タップで開き、スワイプで消す
+private struct SavedProgramsSheet: View {
+    let model: ProgrammingModel
+    @Environment(\.dismiss) private var dismiss
+    @State private var pendingOpen: SavedProgram?
+
+    var body: some View {
+        VStack(spacing: 0) {
+            // アプリの他の画面に合わせ、ナビゲーションバーは使わずに見出しと閉じるボタンを置く
+            HStack {
+                RailTitle(text: R.string.localizeString.programmingSavedTitle())
+                Spacer()
+                Button { dismiss() } label: {
+                    Text(R.string.localizeString.controllerDialogButtonText())
+                        .font(.system(size: 14, weight: .heavy))
+                        .foregroundStyle(Palette.ink)
+                        .padding(.horizontal, 16)
+                        .frame(height: 38)
+                        .background(Palette.retry, in: Capsule())
+                }
+                .buttonStyle(.plain)
+            }
+            .padding(.horizontal, 20)
+            .padding(.top, 16)
+            .padding(.bottom, 4)
+            Group {
+                if model.savedPrograms.isEmpty {
+                    ContentUnavailableView(R.string.localizeString.programmingSavedEmpty(), systemImage: "folder")
+                } else {
+                    List {
+                        ForEach(model.sortedSavedPrograms) { saved in
+                            Button {
+                                // 保存していない変更が消えてしまう時は確かめる
+                                if model.hasUnsavedChanges {
+                                    pendingOpen = saved
+                                } else {
+                                    open(saved)
+                                }
+                            } label: {
+                                row(saved)
+                            }
+                            .swipeActions {
+                                Button(R.string.localizeString.programmingDelete(), systemImage: "trash", role: .destructive) {
+                                    model.deleteSaved(id: saved.id)
+                                }
+                            }
+                        }
+                    }
+                    .scrollContentBackground(.hidden)
+                }
+            }
+            .frame(maxHeight: .infinity)
+        }
+        .background(Palette.subtleBackground)
+        .alert(R.string.localizeString.programmingOpenConfirm(),
+               isPresented: Binding(get: { pendingOpen != nil }, set: { if !$0 { pendingOpen = nil } }),
+               presenting: pendingOpen) { saved in
+            Button(R.string.localizeString.programmingOpen(), role: .destructive) { open(saved) }
+            Button(R.string.localizeString.programmingCancel(), role: .cancel) {}
+        }
+    }
+
+    private func row(_ saved: SavedProgram) -> some View {
+        HStack(spacing: 12) {
+            Image(systemName: "puzzlepiece.extension.fill")
+                .font(.system(size: 16, weight: .bold))
+                .foregroundStyle(.white)
+                .frame(width: 34, height: 34)
+                .background(Color(hex: 0x4C97FF), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+            VStack(alignment: .leading, spacing: 3) {
+                Text(saved.name)
+                    .font(.system(size: 15, weight: .bold))
+                    .foregroundStyle(Palette.ink)
+                    .lineLimit(1)
+                Text("\(R.string.localizeString.programmingSavedBlocks(saved.program.blockCount)) · \(saved.updatedAt.formatted(date: .abbreviated, time: .shortened))")
+                    .font(.system(size: 12))
+                    .foregroundStyle(Palette.secondaryInk)
+                    .lineLimit(1)
+            }
+            Spacer()
+            if saved.id == model.openedProgramID {
+                Image(systemName: "checkmark.circle.fill")
+                    .foregroundStyle(Palette.connected)
+            }
+        }
+        .contentShape(Rectangle())
+    }
+
+    private func open(_ saved: SavedProgram) {
+        model.open(saved)
+        dismiss()
     }
 }
 
@@ -265,6 +535,8 @@ private extension View {
 
 private struct ScriptArea: View {
     let model: ProgrammingModel
+    @State private var isShowingNotice = false
+    @State private var noticeTask: Task<Void, Never>?
 
     var body: some View {
         ScrollView([.vertical, .horizontal]) {
@@ -293,6 +565,32 @@ private struct ScriptArea: View {
             .frame(maxWidth: .infinity, alignment: .topLeading)
         }
         .scrollIndicators(.hidden)
+        .overlay(alignment: .bottom) {
+            if isShowingNotice {
+                Label(model.notice.message, systemImage: model.notice.isError ? "exclamationmark.circle.fill" : "checkmark.circle.fill")
+                    .font(.system(size: 13, weight: .bold))
+                    .foregroundStyle(.white)
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 9)
+                    .background(Palette.ink.opacity(0.88), in: Capsule())
+                    .padding(12)
+                    .transition(.move(edge: .bottom).combined(with: .opacity))
+                    .allowsHitTesting(false)
+            }
+        }
+        // 保存した時や、「同時にやる」に動き・ライト・音を2つ入れようとして置けなかった時に知らせる
+        .sensoryFeedback(trigger: model.notice.count) { _, _ in
+            model.notice.isError ? .error : .success
+        }
+        .onChange(of: model.notice.count) {
+            withAnimation(.spring(duration: 0.3)) { isShowingNotice = true }
+            noticeTask?.cancel()
+            noticeTask = Task {
+                try? await Task.sleep(for: .seconds(2.5))
+                guard !Task.isCancelled else { return }
+                withAnimation(.easeOut(duration: 0.25)) { isShowingNotice = false }
+            }
+        }
         .background(Palette.subtleBackground, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous).stroke(Palette.border, lineWidth: 1))
     }
@@ -370,7 +668,7 @@ private struct ScriptBlock: View {
         .contextMenu {
             if isEditable {
                 Button(R.string.localizeString.programmingDuplicate(), systemImage: "plus.square.on.square") {
-                    model.program.duplicate(id: block.id)
+                    model.duplicate(id: block.id)
                 }
                 Button(R.string.localizeString.programmingDelete(), systemImage: "trash", role: .destructive) {
                     model.program.remove(id: block.id)
@@ -466,7 +764,7 @@ extension BlockKind {
             Block(kind: .move(.turnRight, speed: 40, seconds: 0.5)),
         ]),
     ]), at: .end)
-    return ProgrammingView(model: ProgrammingModel(program: program, runner: ProgramRunner(cube: MockCubeCommander())))
+    return ProgrammingView(model: ProgrammingModel(storage: MemoryProgramStorage(workingProgram: program), runner: ProgramRunner(cube: MockCubeCommander())))
 }
 
 #Preview("もし", traits: .landscapeRight) {
@@ -478,5 +776,22 @@ extension BlockKind {
             Block(kind: .light(.red)),
         ]),
     ]), at: .end)
-    return ProgrammingView(model: ProgrammingModel(program: program, runner: ProgramRunner(cube: MockCubeCommander())))
+    return ProgrammingView(model: ProgrammingModel(storage: MemoryProgramStorage(workingProgram: program), runner: ProgramRunner(cube: MockCubeCommander())))
+}
+
+#Preview("保存したプログラム", traits: .landscapeRight) {
+    var square = BlockProgram()
+    square.insert(Block(kind: .repeatCount(4), children: [
+        Block(kind: .move(.forward, speed: 60, seconds: 1)),
+        Block(kind: .move(.turnRight, speed: 40, seconds: 0.5)),
+    ]), at: .end)
+    var bump = BlockProgram()
+    bump.insert(Block(kind: .forever, children: [Block(kind: .moveForever(.forward, speed: 60))]), at: .end)
+    let saved = [
+        SavedProgram(name: "四角く走る", program: square, updatedAt: Date().addingTimeInterval(-3600)),
+        SavedProgram(name: "ぶつかったら下がる", program: bump, updatedAt: Date()),
+    ]
+    let model = ProgrammingModel(storage: MemoryProgramStorage(workingProgram: square, savedPrograms: saved, openedProgramID: saved[0].id),
+                                 runner: ProgramRunner(cube: MockCubeCommander()))
+    return SavedProgramsSheet(model: model)
 }

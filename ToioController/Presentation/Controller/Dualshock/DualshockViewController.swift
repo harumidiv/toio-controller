@@ -14,12 +14,14 @@ import UIKit
 class DualshockViewController: UIViewController {
     var controller: Dualshock!
     var dismissAction: (() -> Void)?
+    /// 押されたボタンを画面で光らせるための入力の読み取り
+    private let inputMonitor = GamepadInputMonitor()
 
     override func viewDidLoad() {
         super.viewDidLoad()
 
         view.backgroundColor = .white
-        embed(DualshockView(onClose: { [weak self] in self?.close() }))
+        embed(DualshockView(state: inputMonitor.state, onClose: { [weak self] in self?.close() }))
         openAppReviewWindow()
         controller.setTimer()
         controller.isOperationPossible = true
@@ -30,8 +32,14 @@ class DualshockViewController: UIViewController {
         )
     }
 
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        inputMonitor.start()
+    }
+
     override func viewWillDisappear(_ animated: Bool) {
         super.viewWillDisappear(animated)
+        inputMonitor.stop()
         // 閉じるボタン・スワイプ・cubeの切断のどれで閉じても、ゲームコントローラでの操作を止める
         if isMovingFromParent {
             controller.removeTimer()

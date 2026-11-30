@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "diketik dua kali";
 "programming.ifEvent.collision" = "berlanggar";
 "programming.ifEvent.shake" = "digoncang";
+
+//Programming (save / open)
+"programming.open" = "Buka";
+"programming.save" = "Simpan";
+"programming.save.title" = "Simpan sebagai";
+"programming.save.placeholder" = "Nama atur cara";
+"programming.save.overwrite" = "Simpan";
+"programming.save.new" = "Simpan sebagai baharu";
+"programming.save.done" = "Disimpan";
+"programming.save.defaultName" = "Atur cara %d";
+"programming.saved.title" = "Atur cara disimpan";
+"programming.saved.empty" = "Belum ada atur cara disimpan";
+"programming.saved.blocks" = "Blok: %d";
+"programming.open.confirm" = "Atur cara semasa belum disimpan. Membuka atur cara lain akan menggantikannya. Teruskan?";
+
+"programming.togetherLimit" = "“Lakukan serentak” boleh mengandungi satu gerakan, satu lampu dan satu bunyi";
+
+"programming.block.stopFor" = "Berhenti {sec} saat";

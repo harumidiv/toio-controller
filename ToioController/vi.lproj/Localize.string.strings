@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "chạm hai lần";
 "programming.ifEvent.collision" = "va chạm";
 "programming.ifEvent.shake" = "bị lắc";
+
+//Programming (save / open)
+"programming.open" = "Mở";
+"programming.save" = "Lưu";
+"programming.save.title" = "Lưu với tên";
+"programming.save.placeholder" = "Tên chương trình";
+"programming.save.overwrite" = "Lưu";
+"programming.save.new" = "Lưu thành bản mới";
+"programming.save.done" = "Đã lưu";
+"programming.save.defaultName" = "Chương trình %d";
+"programming.saved.title" = "Chương trình đã lưu";
+"programming.saved.empty" = "Chưa có chương trình nào được lưu";
+"programming.saved.blocks" = "%d khối lệnh";
+"programming.open.confirm" = "Chương trình hiện tại chưa được lưu. Nếu mở chương trình khác, nó sẽ bị thay thế. Tiếp tục?";
+
+"programming.togetherLimit" = "“Làm cùng lúc” chứa được một chuyển động, một đèn và một âm thanh";
+
+"programming.block.stopFor" = "Dừng lại {sec} giây";

@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "두 번 탭하면";
 "programming.ifEvent.collision" = "부딪치면";
 "programming.ifEvent.shake" = "흔들면";
+
+//Programming (save / open)
+"programming.open" = "열기";
+"programming.save" = "저장";
+"programming.save.title" = "이름을 붙여 저장";
+"programming.save.placeholder" = "프로그램 이름";
+"programming.save.overwrite" = "덮어쓰기";
+"programming.save.new" = "새로 저장";
+"programming.save.done" = "저장했습니다";
+"programming.save.defaultName" = "프로그램 %d";
+"programming.saved.title" = "저장한 프로그램";
+"programming.saved.empty" = "아직 저장한 프로그램이 없어요";
+"programming.saved.blocks" = "블록 %d개";
+"programming.open.confirm" = "지금 프로그램은 저장되지 않았어요. 다른 프로그램을 열면 사라져요. 계속할까요?";
+
+"programming.togetherLimit" = "‘동시에 하기’에는 동작, 라이트, 소리를 하나씩 넣을 수 있어요";
+
+"programming.block.stopFor" = "{sec}초 멈추기";

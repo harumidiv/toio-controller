@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "e atins de două ori";
 "programming.ifEvent.collision" = "se lovește";
 "programming.ifEvent.shake" = "e scuturat";
+
+//Programming (save / open)
+"programming.open" = "Deschide";
+"programming.save" = "Salvează";
+"programming.save.title" = "Salvează ca";
+"programming.save.placeholder" = "Numele programului";
+"programming.save.overwrite" = "Salvează";
+"programming.save.new" = "Salvează ca nou";
+"programming.save.done" = "Salvat";
+"programming.save.defaultName" = "Programul %d";
+"programming.saved.title" = "Programe salvate";
+"programming.saved.empty" = "Încă nu există programe salvate";
+"programming.saved.blocks" = "Blocuri: %d";
+"programming.open.confirm" = "Programul curent nu este salvat. Dacă deschizi altul, va fi înlocuit. Continui?";
+
+"programming.togetherLimit" = "„Fă simultan” poate conține o mișcare, o lumină și un sunet";
+
+"programming.block.stopFor" = "Oprește-te {sec} s";

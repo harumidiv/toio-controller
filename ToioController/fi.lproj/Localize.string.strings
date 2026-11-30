@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "kaksoisnapautetaan";
 "programming.ifEvent.collision" = "törmää";
 "programming.ifEvent.shake" = "ravistetaan";
+
+//Programming (save / open)
+"programming.open" = "Avaa";
+"programming.save" = "Tallenna";
+"programming.save.title" = "Tallenna nimellä";
+"programming.save.placeholder" = "Ohjelman nimi";
+"programming.save.overwrite" = "Tallenna";
+"programming.save.new" = "Tallenna uutena";
+"programming.save.done" = "Tallennettu";
+"programming.save.defaultName" = "Ohjelma %d";
+"programming.saved.title" = "Tallennetut ohjelmat";
+"programming.saved.empty" = "Ei vielä tallennettuja ohjelmia";
+"programming.saved.blocks" = "Palikoita: %d";
+"programming.open.confirm" = "Nykyistä ohjelmaa ei ole tallennettu. Jos avaat toisen, se korvataan. Jatketaanko?";
+
+"programming.togetherLimit" = "”Tee yhtä aikaa” voi sisältää yhden liikkeen, yhden valon ja yhden äänen";
+
+"programming.block.stopFor" = "Pysähdy {sec} s";

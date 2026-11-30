@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "duplán koppintanak rá";
 "programming.ifEvent.collision" = "nekiütközik valaminek";
 "programming.ifEvent.shake" = "megrázzák";
+
+//Programming (save / open)
+"programming.open" = "Megnyitás";
+"programming.save" = "Mentés";
+"programming.save.title" = "Mentés másként";
+"programming.save.placeholder" = "Program neve";
+"programming.save.overwrite" = "Mentés";
+"programming.save.new" = "Mentés újként";
+"programming.save.done" = "Mentve";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Mentett programok";
+"programming.saved.empty" = "Még nincs mentett program";
+"programming.saved.blocks" = "Blokkok: %d";
+"programming.open.confirm" = "A jelenlegi program nincs mentve. Ha megnyitsz egy másikat, az felváltja. Folytatod?";
+
+"programming.togetherLimit" = "A „Csináld egyszerre” blokkba egy mozgás, egy fény és egy hang fér";
+
+"programming.block.stopFor" = "Állj meg {sec} mp-re";

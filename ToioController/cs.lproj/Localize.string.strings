@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "je dvakrát klepnuto";
 "programming.ifEvent.collision" = "narazí";
 "programming.ifEvent.shake" = "je zatřeseno";
+
+//Programming (save / open)
+"programming.open" = "Otevřít";
+"programming.save" = "Uložit";
+"programming.save.title" = "Uložit jako";
+"programming.save.placeholder" = "Název programu";
+"programming.save.overwrite" = "Uložit";
+"programming.save.new" = "Uložit jako nový";
+"programming.save.done" = "Uloženo";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Uložené programy";
+"programming.saved.empty" = "Zatím žádné uložené programy";
+"programming.saved.blocks" = "Bloky: %d";
+"programming.open.confirm" = "Aktuální program není uložený. Otevřením jiného bude nahrazen. Pokračovat?";
+
+"programming.togetherLimit" = "Do „Udělat najednou“ se vejde jeden pohyb, jedno světlo a jeden zvuk";
+
+"programming.block.stopFor" = "Zastavit na {sec} s";

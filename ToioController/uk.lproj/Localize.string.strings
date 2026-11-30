@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "торкнулися двічі";
 "programming.ifEvent.collision" = "зіткнувся";
 "programming.ifEvent.shake" = "струснули";
+
+//Programming (save / open)
+"programming.open" = "Відкрити";
+"programming.save" = "Зберегти";
+"programming.save.title" = "Зберегти як";
+"programming.save.placeholder" = "Назва програми";
+"programming.save.overwrite" = "Зберегти";
+"programming.save.new" = "Зберегти як нову";
+"programming.save.done" = "Збережено";
+"programming.save.defaultName" = "Програма %d";
+"programming.saved.title" = "Збережені програми";
+"programming.saved.empty" = "Збережених програм поки немає";
+"programming.saved.blocks" = "Блоків: %d";
+"programming.open.confirm" = "Поточну програму не збережено. Якщо відкрити іншу, її буде замінено. Продовжити?";
+
+"programming.togetherLimit" = "«Зробити одночасно» вміщує по одному руху, світлу та звуку";
+
+"programming.block.stopFor" = "Зупинитися на {sec} с";

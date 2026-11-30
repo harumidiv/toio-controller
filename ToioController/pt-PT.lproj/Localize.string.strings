@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "receber dois toques";
 "programming.ifEvent.collision" = "chocar";
 "programming.ifEvent.shake" = "for abanado";
+
+//Programming (save / open)
+"programming.open" = "Abrir";
+"programming.save" = "Guardar";
+"programming.save.title" = "Guardar como";
+"programming.save.placeholder" = "Nome do programa";
+"programming.save.overwrite" = "Guardar";
+"programming.save.new" = "Guardar como novo";
+"programming.save.done" = "Guardado";
+"programming.save.defaultName" = "Programa %d";
+"programming.saved.title" = "Programas guardados";
+"programming.saved.empty" = "Ainda não há programas guardados";
+"programming.saved.blocks" = "Blocos: %d";
+"programming.open.confirm" = "O programa atual não está guardado. Abrir outro irá substituí-lo. Continuar?";
+
+"programming.togetherLimit" = "«Fazer ao mesmo tempo» aceita um movimento, uma luz e um som";
+
+"programming.block.stopFor" = "Parar durante {sec} s";

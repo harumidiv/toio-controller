@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "tvíýtt er á hann";
 "programming.ifEvent.collision" = "hann rekst á";
 "programming.ifEvent.shake" = "hann er hristur";
+
+//Programming (save / open)
+"programming.open" = "Opna";
+"programming.save" = "Vista";
+"programming.save.title" = "Vista sem";
+"programming.save.placeholder" = "Heiti forrits";
+"programming.save.overwrite" = "Vista";
+"programming.save.new" = "Vista sem nýtt";
+"programming.save.done" = "Vistað";
+"programming.save.defaultName" = "Forrit %d";
+"programming.saved.title" = "Vistuð forrit";
+"programming.saved.empty" = "Engin vistuð forrit enn";
+"programming.saved.blocks" = "Skipanir: %d";
+"programming.open.confirm" = "Núverandi forrit er ekki vistað. Ef þú opnar annað kemur það í staðinn. Halda áfram?";
+
+"programming.togetherLimit" = "„Gera samtímis“ rúmar eina hreyfingu, eitt ljós og eitt hljóð";
+
+"programming.block.stopFor" = "Stoppa í {sec} sek.";

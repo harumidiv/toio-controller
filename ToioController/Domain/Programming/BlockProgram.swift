@@ -69,7 +69,10 @@ enum BlockKind: Codable, Equatable {
     case move(MoveDirection, speed: Int, seconds: Double)
     /// 動き始めて次のブロックに進む
     case moveForever(MoveDirection, speed: Int)
+    /// すぐ止まって次へ進む(以前のバージョンで保存したプログラム用。パレットにはstopForを置く)
     case stop
+    /// 止まって、指定秒数待ってから次へ進む
+    case stopFor(seconds: Double)
     case light(LightColor)
     case lightOff
     case sound(Int)
@@ -89,7 +92,7 @@ enum BlockKind: Codable, Equatable {
 
     var category: Category {
         switch self {
-        case .move, .moveForever, .stop: return .motion
+        case .move, .moveForever, .stop, .stopFor: return .motion
         case .light, .lightOff: return .light
         case .sound, .note: return .sound
         case .wait, .repeatCount, .forever, .together: return .control
@@ -112,7 +115,7 @@ enum BlockKind: Codable, Equatable {
         .move(.turnRight, speed: 40, seconds: 1),
         .move(.turnLeft, speed: 40, seconds: 1),
         .moveForever(.forward, speed: 60),
-        .stop,
+        .stopFor(seconds: 1),
         .light(.red),
         .light(.blue),
         .lightOff,
@@ -269,6 +272,55 @@ struct BlockProgram: Codable, Equatable {
                 return
             }
             modify(id, in: &blocks[index].children, change)
+        }
+    }
+}
+
+// MARK: - 「同時にやる」の決まり
+
+/// cubeに1つずつしかないもの。「同時にやる」の中で同時に使えるのはそれぞれ1つまで
+enum CubeResource: CaseIterable {
+    /// 左右のモーター(動き)
+    case motor
+    /// ランプ(ライト)
+    case lamp
+    /// スピーカー(音)
+    case speaker
+}
+
+extension BlockKind.Category {
+    var resource: CubeResource? {
+        switch self {
+        case .motion: return .motor
+        case .light: return .lamp
+        case .sound: return .speaker
+        case .control, .sensor: return nil
+        }
+    }
+}
+
+extension Block {
+    /// 自分か中のブロックがresourceを使うか
+    func uses(_ resource: CubeResource) -> Bool {
+        kind.category.resource == resource || children.contains { $0.uses(resource) }
+    }
+}
+
+extension BlockProgram {
+    /// 「同時にやる」の中で、同じもの(動き・ライト・音)を使う並びが重なっている数
+    var resourceConflictCount: Int {
+        Self.resourceConflictCount(in: blocks)
+    }
+
+    private static func resourceConflictCount(in blocks: [Block]) -> Int {
+        blocks.reduce(0) { count, block in
+            var extra = 0
+            if block.kind == .together {
+                for resource in CubeResource.allCases {
+                    extra += max(0, block.children.filter { $0.uses(resource) }.count - 1)
+                }
+            }
+            return count + extra + resourceConflictCount(in: block.children)
         }
     }
 }

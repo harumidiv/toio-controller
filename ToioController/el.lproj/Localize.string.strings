@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "γίνει διπλό πάτημα";
 "programming.ifEvent.collision" = "χτυπήσει";
 "programming.ifEvent.shake" = "κουνηθεί";
+
+//Programming (save / open)
+"programming.open" = "Άνοιγμα";
+"programming.save" = "Αποθήκευση";
+"programming.save.title" = "Αποθήκευση ως";
+"programming.save.placeholder" = "Όνομα προγράμματος";
+"programming.save.overwrite" = "Αποθήκευση";
+"programming.save.new" = "Αποθήκευση ως νέο";
+"programming.save.done" = "Αποθηκεύτηκε";
+"programming.save.defaultName" = "Πρόγραμμα %d";
+"programming.saved.title" = "Αποθηκευμένα προγράμματα";
+"programming.saved.empty" = "Δεν υπάρχουν ακόμα αποθηκευμένα προγράμματα";
+"programming.saved.blocks" = "Μπλοκ: %d";
+"programming.open.confirm" = "Το τρέχον πρόγραμμα δεν έχει αποθηκευτεί. Αν ανοίξετε άλλο, θα αντικατασταθεί. Συνέχεια;";
+
+"programming.togetherLimit" = "Το «Κάνε ταυτόχρονα» χωράει μία κίνηση, ένα φως και έναν ήχο";
+
+"programming.block.stopFor" = "Σταμάτα για {sec} δευτ.";

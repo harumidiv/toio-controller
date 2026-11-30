@@ -12,9 +12,7 @@ final class ProgrammingViewController: UIViewController {
 
     init(cubeModel: CubeModel?) {
         let commander: CubeCommanding = cubeModel.map { CubeCommander(cube: $0.peripheral) } ?? MockCubeCommander()
-        model = ProgrammingModel(program: UserStore.blockProgram,
-                                 runner: ProgramRunner(cube: commander),
-                                 onChange: { UserStore.blockProgram = $0 })
+        model = ProgrammingModel(storage: UserDefaultsProgramStorage(), runner: ProgramRunner(cube: commander))
         super.init(nibName: nil, bundle: nil)
     }
 

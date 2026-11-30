@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "den dobbelttrykkes";
 "programming.ifEvent.collision" = "den krasjer";
 "programming.ifEvent.shake" = "den ristes";
+
+//Programming (save / open)
+"programming.open" = "Åpne";
+"programming.save" = "Lagre";
+"programming.save.title" = "Lagre som";
+"programming.save.placeholder" = "Programnavn";
+"programming.save.overwrite" = "Lagre";
+"programming.save.new" = "Lagre som ny";
+"programming.save.done" = "Lagret";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Lagrede programmer";
+"programming.saved.empty" = "Ingen lagrede programmer ennå";
+"programming.saved.blocks" = "Blokker: %d";
+"programming.open.confirm" = "Det nåværende programmet er ikke lagret. Hvis du åpner et annet, blir det erstattet. Vil du fortsette?";
+
+"programming.togetherLimit" = "«Gjør samtidig» kan ha én bevegelse, ett lys og én lyd";
+
+"programming.block.stopFor" = "Stopp i {sec} sek.";

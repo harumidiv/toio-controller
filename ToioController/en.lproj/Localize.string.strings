@@ -124,3 +124,21 @@
 "programming.ifEvent.doubleTap" = "double-tapped";
 "programming.ifEvent.collision" = "bumped";
 "programming.ifEvent.shake" = "shaken";
+
+//Programming (save / open)
+"programming.open" = "Open";
+"programming.save" = "Save";
+"programming.save.title" = "Save as";
+"programming.save.placeholder" = "Program name";
+"programming.save.overwrite" = "Save";
+"programming.save.new" = "Save as new";
+"programming.save.done" = "Saved";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Saved programs";
+"programming.saved.empty" = "No saved programs yet";
+"programming.saved.blocks" = "%d blocks";
+"programming.open.confirm" = "The current program isn't saved. Opening another one will replace it. Continue?";
+
+"programming.togetherLimit" = "\"Do at the same time\" can hold one movement, one light and one sound";
+
+"programming.block.stopFor" = "Stop for {sec} sec";

@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "çift dokunulursa";
 "programming.ifEvent.collision" = "çarparsa";
 "programming.ifEvent.shake" = "sallanırsa";
+
+//Programming (save / open)
+"programming.open" = "Aç";
+"programming.save" = "Kaydet";
+"programming.save.title" = "Farklı kaydet";
+"programming.save.placeholder" = "Program adı";
+"programming.save.overwrite" = "Kaydet";
+"programming.save.new" = "Yeni olarak kaydet";
+"programming.save.done" = "Kaydedildi";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Kaydedilen programlar";
+"programming.saved.empty" = "Henüz kaydedilmiş program yok";
+"programming.saved.blocks" = "Blok: %d";
+"programming.open.confirm" = "Mevcut program kaydedilmedi. Başka bir program açarsanız bunun yerini alır. Devam edilsin mi?";
+
+"programming.togetherLimit" = "“Aynı anda yap” bloğuna bir hareket, bir ışık ve bir ses konabilir";
+
+"programming.block.stopFor" = "{sec} sn dur";

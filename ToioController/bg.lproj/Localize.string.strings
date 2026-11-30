@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "бъде докоснат двукратно";
 "programming.ifEvent.collision" = "се блъсне";
 "programming.ifEvent.shake" = "бъде разклатен";
+
+//Programming (save / open)
+"programming.open" = "Отвори";
+"programming.save" = "Запази";
+"programming.save.title" = "Запазване като";
+"programming.save.placeholder" = "Име на програмата";
+"programming.save.overwrite" = "Запази";
+"programming.save.new" = "Запази като нова";
+"programming.save.done" = "Запазено";
+"programming.save.defaultName" = "Програма %d";
+"programming.saved.title" = "Запазени програми";
+"programming.saved.empty" = "Все още няма запазени програми";
+"programming.saved.blocks" = "Блокове: %d";
+"programming.open.confirm" = "Текущата програма не е запазена. Ако отворите друга, тя ще бъде заменена. Продължаване?";
+
+"programming.togetherLimit" = "„Направи едновременно“ побира едно движение, една светлина и един звук";
+
+"programming.block.stopFor" = "Спри за {sec} сек.";

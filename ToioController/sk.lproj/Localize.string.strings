@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "sa dvakrát ťukne";
 "programming.ifEvent.collision" = "narazí";
 "programming.ifEvent.shake" = "sa zatrasie";
+
+//Programming (save / open)
+"programming.open" = "Otvoriť";
+"programming.save" = "Uložiť";
+"programming.save.title" = "Uložiť ako";
+"programming.save.placeholder" = "Názov programu";
+"programming.save.overwrite" = "Uložiť";
+"programming.save.new" = "Uložiť ako nový";
+"programming.save.done" = "Uložené";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Uložené programy";
+"programming.saved.empty" = "Zatiaľ žiadne uložené programy";
+"programming.saved.blocks" = "Bloky: %d";
+"programming.open.confirm" = "Aktuálny program nie je uložený. Otvorením iného bude nahradený. Pokračovať?";
+
+"programming.togetherLimit" = "Do „Urobiť naraz“ sa zmestí jeden pohyb, jedno svetlo a jeden zvuk";
+
+"programming.block.stopFor" = "Zastaviť na {sec} s";

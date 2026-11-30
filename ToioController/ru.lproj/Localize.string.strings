@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "коснулись дважды";
 "programming.ifEvent.collision" = "столкнулся";
 "programming.ifEvent.shake" = "встряхнули";
+
+//Programming (save / open)
+"programming.open" = "Открыть";
+"programming.save" = "Сохранить";
+"programming.save.title" = "Сохранить как";
+"programming.save.placeholder" = "Название программы";
+"programming.save.overwrite" = "Сохранить";
+"programming.save.new" = "Сохранить как новую";
+"programming.save.done" = "Сохранено";
+"programming.save.defaultName" = "Программа %d";
+"programming.saved.title" = "Сохранённые программы";
+"programming.saved.empty" = "Сохранённых программ пока нет";
+"programming.saved.blocks" = "Блоков: %d";
+"programming.open.confirm" = "Текущая программа не сохранена. Если открыть другую, она будет заменена. Продолжить?";
+
+"programming.togetherLimit" = "«Сделать одновременно» вмещает по одному движению, свету и звуку";
+
+"programming.block.stopFor" = "Остановиться на {sec} с";

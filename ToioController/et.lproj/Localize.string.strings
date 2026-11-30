@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "topeltpuudutatakse";
 "programming.ifEvent.collision" = "põrkab kokku";
 "programming.ifEvent.shake" = "raputatakse";
+
+//Programming (save / open)
+"programming.open" = "Ava";
+"programming.save" = "Salvesta";
+"programming.save.title" = "Salvesta nimega";
+"programming.save.placeholder" = "Programmi nimi";
+"programming.save.overwrite" = "Salvesta";
+"programming.save.new" = "Salvesta uuena";
+"programming.save.done" = "Salvestatud";
+"programming.save.defaultName" = "Programm %d";
+"programming.saved.title" = "Salvestatud programmid";
+"programming.saved.empty" = "Salvestatud programme veel pole";
+"programming.saved.blocks" = "Plokke: %d";
+"programming.open.confirm" = "Praegune programm pole salvestatud. Teise avamisel see asendatakse. Kas jätkata?";
+
+"programming.togetherLimit" = "„Tee korraga“ mahutab ühe liikumise, ühe tule ja ühe heli";
+
+"programming.block.stopFor" = "Peatu {sec} s";

@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "被双击";
 "programming.ifEvent.collision" = "发生碰撞";
 "programming.ifEvent.shake" = "被摇晃";
+
+//Programming (save / open)
+"programming.open" = "打开";
+"programming.save" = "保存";
+"programming.save.title" = "保存为";
+"programming.save.placeholder" = "程序名称";
+"programming.save.overwrite" = "覆盖保存";
+"programming.save.new" = "另存为新程序";
+"programming.save.done" = "已保存";
+"programming.save.defaultName" = "程序 %d";
+"programming.saved.title" = "已保存的程序";
+"programming.saved.empty" = "还没有保存的程序";
+"programming.saved.blocks" = "%d 个积木";
+"programming.open.confirm" = "当前程序尚未保存。打开其他程序会替换它，要继续吗？";
+
+"programming.togetherLimit" = "“同时执行”里运动、灯光、声音各只能放一个";
+
+"programming.block.stopFor" = "停止{sec}秒";

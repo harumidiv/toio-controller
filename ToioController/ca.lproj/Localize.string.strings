@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "el toquen dues vegades";
 "programming.ifEvent.collision" = "xoca";
 "programming.ifEvent.shake" = "el sacsegen";
+
+//Programming (save / open)
+"programming.open" = "Obre";
+"programming.save" = "Desa";
+"programming.save.title" = "Desa com a";
+"programming.save.placeholder" = "Nom del programa";
+"programming.save.overwrite" = "Desa";
+"programming.save.new" = "Desa com a nou";
+"programming.save.done" = "Desat";
+"programming.save.defaultName" = "Programa %d";
+"programming.saved.title" = "Programes desats";
+"programming.saved.empty" = "Encara no hi ha programes desats";
+"programming.saved.blocks" = "Blocs: %d";
+"programming.open.confirm" = "El programa actual no està desat. Si n’obres un altre, se substituirà. Vols continuar?";
+
+"programming.togetherLimit" = "«Fes-ho alhora» pot tenir un moviment, una llum i un so";
+
+"programming.block.stopFor" = "Atura’t {sec} s";

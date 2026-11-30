@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A7C0DE5E000000000000E002 /* GamepadInputMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C0DE5E000000000000E001 /* GamepadInputMonitor.swift */; };
+		A7C0DE5E000000000000E004 /* ControllerIllustration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C0DE5E000000000000E003 /* ControllerIllustration.swift */; };
+		F5A0E5A0000000000000D002 /* ProgramStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A0E5A0000000000000D001 /* ProgramStorage.swift */; };
 		E0DE5E1E00000000000000C2 /* ModeSelectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0DE5E1E00000000000000C1 /* ModeSelectView.swift */; };
 		E0DE5E1E00000000000000C4 /* ModeSelectViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0DE5E1E00000000000000C3 /* ModeSelectViewController.swift */; };
 		B10C0000000000000000A102 /* BlockProgram.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10C0000000000000000A101 /* BlockProgram.swift */; };
@@ -90,6 +93,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A7C0DE5E000000000000E001 /* GamepadInputMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamepadInputMonitor.swift; sourceTree = "<group>"; };
+		A7C0DE5E000000000000E003 /* ControllerIllustration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControllerIllustration.swift; sourceTree = "<group>"; };
+		F5A0E5A0000000000000D001 /* ProgramStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramStorage.swift; sourceTree = "<group>"; };
 		E0DE5E1E00000000000000C1 /* ModeSelectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeSelectView.swift; sourceTree = "<group>"; };
 		E0DE5E1E00000000000000C3 /* ModeSelectViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeSelectViewController.swift; sourceTree = "<group>"; };
 		B10C0000000000000000A101 /* BlockProgram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockProgram.swift; sourceTree = "<group>"; };
@@ -289,6 +295,7 @@
 			children = (
 				B10C0000000000000000A101 /* BlockProgram.swift */,
 				B10C0000000000000000A103 /* ProgramRunner.swift */,
+				F5A0E5A0000000000000D001 /* ProgramStorage.swift */,
 			);
 			path = Programming;
 			sourceTree = "<group>";
@@ -535,6 +542,8 @@
 			children = (
 				498724ED2479892700F09A9E /* DualshockViewController.swift */,
 				D5A1C0DE00000000000000B1 /* DualshockView.swift */,
+				A7C0DE5E000000000000E001 /* GamepadInputMonitor.swift */,
+				A7C0DE5E000000000000E003 /* ControllerIllustration.swift */,
 			);
 			path = Dualshock;
 			sourceTree = "<group>";
@@ -791,8 +800,11 @@
 				E0DE5E1E00000000000000C2 /* ModeSelectView.swift in Sources */,
 				E0DE5E1E00000000000000C4 /* ModeSelectViewController.swift in Sources */,
 				D5A1C0DE00000000000000B2 /* DualshockView.swift in Sources */,
+				A7C0DE5E000000000000E002 /* GamepadInputMonitor.swift in Sources */,
+				A7C0DE5E000000000000E004 /* ControllerIllustration.swift in Sources */,
 				B10C0000000000000000A102 /* BlockProgram.swift in Sources */,
 				B10C0000000000000000A104 /* ProgramRunner.swift in Sources */,
+				F5A0E5A0000000000000D002 /* ProgramStorage.swift in Sources */,
 				B10C0000000000000000A106 /* BlockViews.swift in Sources */,
 				B10C0000000000000000A108 /* ProgrammingView.swift in Sources */,
 				B10C0000000000000000A10A /* ProgrammingViewController.swift in Sources */,

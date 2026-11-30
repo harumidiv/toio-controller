@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "doppelt angetippt wird";
 "programming.ifEvent.collision" = "angestoßen wird";
 "programming.ifEvent.shake" = "geschüttelt wird";
+
+//Programming (save / open)
+"programming.open" = "Öffnen";
+"programming.save" = "Speichern";
+"programming.save.title" = "Speichern unter";
+"programming.save.placeholder" = "Programmname";
+"programming.save.overwrite" = "Speichern";
+"programming.save.new" = "Als neu speichern";
+"programming.save.done" = "Gespeichert";
+"programming.save.defaultName" = "Programm %d";
+"programming.saved.title" = "Gespeicherte Programme";
+"programming.saved.empty" = "Noch keine gespeicherten Programme";
+"programming.saved.blocks" = "Blöcke: %d";
+"programming.open.confirm" = "Das aktuelle Programm ist nicht gespeichert. Wenn du ein anderes öffnest, wird es ersetzt. Fortfahren?";
+
+"programming.togetherLimit" = "In „Gleichzeitig ausführen“ passt je eine Bewegung, ein Licht und ein Klang";
+
+"programming.block.stopFor" = "{sec} Sek. anhalten";

@@ -103,3 +103,21 @@
 "programming.ifEvent.doubleTap" = "dukart bakstelėjama";
 "programming.ifEvent.collision" = "atsitrenkia";
 "programming.ifEvent.shake" = "pakratoma";
+
+//Programming (save / open)
+"programming.open" = "Atidaryti";
+"programming.save" = "Išsaugoti";
+"programming.save.title" = "Išsaugoti kaip";
+"programming.save.placeholder" = "Programos pavadinimas";
+"programming.save.overwrite" = "Išsaugoti";
+"programming.save.new" = "Išsaugoti kaip naują";
+"programming.save.done" = "Išsaugota";
+"programming.save.defaultName" = "Programa %d";
+"programming.saved.title" = "Išsaugotos programos";
+"programming.saved.empty" = "Išsaugotų programų dar nėra";
+"programming.saved.blocks" = "Blokai: %d";
+"programming.open.confirm" = "Dabartinė programa neišsaugota. Atidarius kitą, ji bus pakeista. Tęsti?";
+
+"programming.togetherLimit" = "„Daryti vienu metu“ gali turėti vieną judėjimą, vieną šviesą ir vieną garsą";
+
+"programming.block.stopFor" = "Sustoti {sec} s";

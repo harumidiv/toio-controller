@@ -16,6 +16,34 @@ enum UserStore {
         case left
         case right
         case blockProgram
+        case savedPrograms
+        case openedProgramID
+    }
+
+    /// 名前を付けて保存したプログラム
+    static var savedPrograms: [SavedProgram] {
+        set {
+            if let data = try? JSONEncoder().encode(newValue) {
+                UserDefaults.standard.set(data, forKey: Key.savedPrograms.rawValue)
+            }
+        }
+        get {
+            guard let data = UserDefaults.standard.data(forKey: Key.savedPrograms.rawValue),
+                  let programs = try? JSONDecoder().decode([SavedProgram].self, from: data) else {
+                return []
+            }
+            return programs
+        }
+    }
+
+    /// 作業中のプログラムをどの保存したプログラムから開いたか
+    static var openedProgramID: UUID? {
+        set {
+            UserDefaults.standard.set(newValue?.uuidString, forKey: Key.openedProgramID.rawValue)
+        }
+        get {
+            UserDefaults.standard.string(forKey: Key.openedProgramID.rawValue).flatMap(UUID.init(uuidString:))
+        }
     }
 
     /// プログラミング画面で作ったプログラム
