@@ -15,6 +15,23 @@ enum UserStore {
         case down
         case left
         case right
+        case blockProgram
+    }
+
+    /// プログラミング画面で作ったプログラム
+    static var blockProgram: BlockProgram {
+        set {
+            if let data = try? JSONEncoder().encode(newValue) {
+                UserDefaults.standard.set(data, forKey: Key.blockProgram.rawValue)
+            }
+        }
+        get {
+            guard let data = UserDefaults.standard.data(forKey: Key.blockProgram.rawValue),
+                  let program = try? JSONDecoder().decode(BlockProgram.self, from: data) else {
+                return BlockProgram()
+            }
+            return program
+        }
     }
 
     /// アプリのレビューが表示されたかどうか（一度表示されたユーザには再度表示は行わない）

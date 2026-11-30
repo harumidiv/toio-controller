@@ -89,7 +89,18 @@ extension ConnectViewController: ConnectPresenterOutput {
 
     func showController(cube: CubeModel?) {
         DispatchQueue.main.async {
-            if (cube?.peripheral.firmwareVersion)! > FirmwareVersion(major: 2, minor: 2, patch: 0) {
+            guard let version = cube?.peripheral.firmwareVersion else {
+                #if DEVELOP || MOCK
+                    // cube無しでレイアウトを確認するため、バージョン確認をせずにそのまま進む
+                    self.viewState.phase = .idle
+                    self.wireframe.showController(vc: self, model: nil)
+                #else
+                    // 本番では接続できたcubeが無いまま操作画面へは進まない
+                    self.showErrorDialog()
+                #endif
+                return
+            }
+            if version > FirmwareVersion(major: 2, minor: 2, patch: 0) {
                 self.viewState.phase = .idle
                 self.wireframe.showController(vc: self, model: cube)
             } else {

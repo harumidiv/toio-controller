@@ -30,6 +30,7 @@ struct ControlView: View {
     var onBack: () -> Void = {}
     var onGamepad: () -> Void = {}
     var onSettings: () -> Void = {}
+    var onProgramming: () -> Void = {}
 
     var body: some View {
         RailScreen(top: .back(label: R.string.localizeString.controllerRailBack(), action: onBack)) {
@@ -52,6 +53,7 @@ struct ControlView: View {
     // MARK: - サイドレール
 
     @ViewBuilder private var railItems: some View {
+        RailButton(systemImage: "puzzlepiece.extension", label: R.string.localizeString.programmingTitle(), onTap: onProgramming)
         RailButton(systemImage: state.isGamepadConnected ? "gamecontroller.fill" : "gamecontroller",
                    label: state.isGamepadConnected
                        ? R.string.localizeString.controllerRailGamepadConnected()

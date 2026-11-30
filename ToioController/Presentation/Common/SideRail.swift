@@ -42,6 +42,8 @@ extension Color {
 enum RailTop {
     /// 前の画面に戻るボタン
     case back(label: String, action: () -> Void)
+    /// モーダルで重ねた画面を閉じるボタン
+    case close(label: String, action: () -> Void)
     /// 戻り先のない画面(最初の画面)。押せるものと誤解されないよう何も置かない
     case none
 }
@@ -92,6 +94,8 @@ struct SideRail<Bottom: View>: View {
             switch top {
             case let .back(label, action):
                 RailButton(systemImage: "chevron.left", label: label, isHighlighted: true, onTap: action)
+            case let .close(label, action):
+                RailButton(systemImage: "xmark", label: label, isHighlighted: true, onTap: action)
             case .none:
                 EmptyView()
             }

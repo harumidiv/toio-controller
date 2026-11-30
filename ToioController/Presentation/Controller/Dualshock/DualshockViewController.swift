@@ -7,18 +7,19 @@
 //
 
 import StoreKit
+import SwiftUI
 import UIKit
 
+/// ゲームコントローラで操作している間の画面。表示はSwiftUIのDualshockViewで行う
 class DualshockViewController: UIViewController {
-    @IBOutlet private weak var appControllerButton: UIButton!
-
     var controller: Dualshock!
     var dismissAction: (() -> Void)?
 
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        appControllerButton.accessibilityLabel = R.string.localizeString.commonBack()
+        view.backgroundColor = .white
+        embed(DualshockView(onClose: { [weak self] in self?.close() }))
         openAppReviewWindow()
         controller.setTimer()
         controller.isOperationPossible = true
@@ -29,7 +30,7 @@ class DualshockViewController: UIViewController {
         )
     }
 
-    @IBAction func appControllerTapped(_ sender: Any) {
+    private func close() {
         controller.removeTimer()
         dismissAction?()
         dismiss(animated: true, completion: nil)

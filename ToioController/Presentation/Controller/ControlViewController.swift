@@ -88,6 +88,9 @@ class ControlViewController: UIViewController {
             },
             onSettings: { [weak self] in
                 self?.showSetting()
+            },
+            onProgramming: { [weak self] in
+                self?.showProgramming()
             }
         )
         embed(controlView)
@@ -97,7 +100,12 @@ class ControlViewController: UIViewController {
 
     @objc func cubeDissconect(_ notification: Notification) {
         DispatchQueue.main.async {
-            self.navigationController?.popViewController(animated: true)
+            // 設定やプログラミング画面を開いていても、この画面ごと接続画面へ戻る
+            guard let navigationController = self.navigationController,
+                  let index = navigationController.viewControllers.firstIndex(of: self), index > 0 else {
+                return
+            }
+            navigationController.popToViewController(navigationController.viewControllers[index - 1], animated: true)
         }
     }
 
@@ -109,6 +117,10 @@ class ControlViewController: UIViewController {
 
     private func showSetting() {
         navigationController?.pushViewController(SettingViewController(titleText: R.string.localizeString.navigationSetting()), animated: true)
+    }
+
+    private func showProgramming() {
+        navigationController?.pushViewController(ProgrammingViewController(cubeModel: cubeModel), animated: true)
     }
 
     private func showDualshock() {
