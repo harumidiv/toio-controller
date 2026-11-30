@@ -140,6 +140,10 @@ final class ProgrammingModel {
     /// ドラッグで運ばれてきたものを置く。置けたらtrue
     func drop(_ payload: String, at point: InsertionPoint) -> Bool {
         dropTarget = nil
+        // 実行中は並べ替えもできないようにする
+        guard !runner.isRunning else {
+            return false
+        }
         switch DragPayload(payload) {
         case let .new(kind):
             return edit { $0.insert(Block(kind: kind), at: point) }
@@ -153,6 +157,9 @@ final class ProgrammingModel {
     /// 編集を試し、「同時にやる」の中で動き・ライト・音が重なるなら取りやめる。反映できたらtrue
     @discardableResult
     private func edit(_ change: (inout BlockProgram) -> Void) -> Bool {
+        guard !runner.isRunning else {
+            return false
+        }
         var candidate = program
         change(&candidate)
         // 以前のバージョンで作った重なりは残っていても編集できるよう、増える時だけ止める
@@ -166,7 +173,7 @@ final class ProgrammingModel {
 
     /// パレットへ落とされたブロックを消す
     func dropToTrash(_ payload: String) -> Bool {
-        guard case let .move(id) = DragPayload(payload) else {
+        guard !runner.isRunning, case let .move(id) = DragPayload(payload) else {
             return false
         }
         program.remove(id: id)
@@ -174,7 +181,7 @@ final class ProgrammingModel {
     }
 
     func setTargeted(_ isTargeted: Bool, _ point: InsertionPoint) {
-        if isTargeted {
+        if isTargeted, !runner.isRunning {
             dropTarget = point
         } else if dropTarget == point {
             dropTarget = nil

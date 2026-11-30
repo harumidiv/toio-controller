@@ -140,6 +140,10 @@ final class ProgramRunner {
     private var seenEventCounts = [UUID: Int]()
     /// 実行を始めた時の出来事の回数(「もし」を初めて通る時の基準)
     private var startEventCounts = [CubeEvent: Int]()
+    /// モーターが回り続けているか(「〜し続ける」の後に止めていない)
+    private var isMotorRunning = false
+    /// ライトがついたままか
+    private var isLightOn = false
 
     init(cube: CubeCommanding) {
         self.cube = cube
@@ -149,10 +153,17 @@ final class ProgramRunner {
         stop()
         isRunning = true
         seenEventCounts = [:]
+        isMotorRunning = false
+        isLightOn = false
         startEventCounts = Dictionary(uniqueKeysWithValues: CubeEvent.allCases.map { ($0, cube.eventCount($0)) })
         task = Task { [weak self] in
             do {
                 try await self?.run(program.blocks)
+                // 最後まで進んでも、動き続けている・光っている時はその様子を見せたまま、ストップを押すまで待つ
+                // (すぐに止めると「前進し続ける」や「ライトを赤にする」で終わるプログラムが一瞬で終わってしまう)
+                while self?.isMotorRunning == true || self?.isLightOn == true {
+                    try await Task.sleep(for: .seconds(60))
+                }
             } catch {
                 // ストップされた
                 return
@@ -197,18 +208,21 @@ final class ProgramRunner {
         case let .move(direction, speed, seconds):
             setMotor(direction, speed: speed)
             try await sleep(seconds)
-            cube.stopMotor()
+            stopMotor()
         case let .moveForever(direction, speed):
             setMotor(direction, speed: speed)
+            isMotorRunning = true
         case .stop:
-            cube.stopMotor()
+            stopMotor()
         case let .stopFor(seconds):
-            cube.stopMotor()
+            stopMotor()
             try await sleep(seconds)
         case let .light(color):
             cube.setLight(color)
+            isLightOn = true
         case .lightOff:
             cube.lightOff()
+            isLightOn = false
         case let .sound(id):
             cube.playSoundEffect(id)
             try await sleep(0.3)
@@ -258,6 +272,11 @@ final class ProgramRunner {
         if elapsed < .milliseconds(100) {
             try await Task.sleep(for: .milliseconds(100) - elapsed)
         }
+    }
+
+    private func stopMotor() {
+        cube.stopMotor()
+        isMotorRunning = false
     }
 
     private func setMotor(_ direction: MoveDirection, speed: Int) {
