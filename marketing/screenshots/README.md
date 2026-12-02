@@ -6,6 +6,7 @@
 |---|---|
 | iPhone 6.3インチ（横向き 2622×1206） | `output/iphone_1〜3_2622x1206.png` |
 | iPhone Duo（横向き 2853×2007） | `output/duo_1〜3_2853x2007.png` |
+| iPad 13インチ（横向き 2752×2064） | `output/ipad_1〜3_2752x2064.png` |
 
 | 番号 | 見出し | 端末に映す画面 |
 |---|---|---|
@@ -22,20 +23,23 @@
      -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/toio-dd build
    ```
 
-2. アプリの画面を撮る（`assets/iphone_*.png`、`assets/duo_*.png` を上書き）
+2. アプリの画面を撮る（`assets/iphone_*.png`、`assets/duo_*.png`、`assets/ipad_*.png` を上書き）
 
    ```
-   ./capture.sh /tmp/toio-dd/Build/Products/Debug-iphonesimulator/ToioController.app
+   ./capture.sh /tmp/toio-dd/Build/Products/Debug-iphonesimulator/ToioController.app [iphone|duo|ipad]
    ```
 
-   - 撮影専用のシミュレータ（`Screenshot iPhone 17 Pro Max`、`Screenshot iPhone Duo`）を使います。普段使いのシミュレータは使いません
+   - 端末を省略すると全部撮ります
+
+   - 撮影専用のシミュレータ（`Screenshot iPhone 17 Pro Max`、`Screenshot iPhone Duo`、`Screenshot iPad Pro 13`）を使います。普段使いのシミュレータは使いません
    - DEBUGビルドの起動引数 `-screenshotScreen control` / `setting` で、cubeに接続しなくても各画面を開けます
+   - iPadは縦向きの端末として撮れるので、横向きに回し、右端に写るホームインジケータと右上のつまみを白で消します（Pillowが必要。`PYTHON=` でPythonを渡せます）。シミュレータは縦向きのままにしてください
    - 撮影が不安定なことがあるので、撮った画像が目的の画面になっているか確かめてください
 
-3. 画像を書き出す（`output/` に6枚）
+3. 画像を書き出す（`output/` に9枚。端末を指定するとその端末だけ）
 
    ```
-   ./render.sh
+   ./render.sh [iphone|duo|ipad]
    ```
 
    - Microsoft Edge と Pillow（`python3 -m pip install pillow`）が必要です

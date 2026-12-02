@@ -22,10 +22,11 @@ const device = params.get('device') || 'iphone';
 const shot = params.get('shot') || '1';
 const scale = Number(params.get('scale') || 2);
 
-const canvas = device === 'duo' ? { w: 2853, h: 2007 } : { w: 2622, h: 1206 };
+const canvas = { iphone: { w: 2622, h: 1206 }, duo: { w: 2853, h: 2007 }, ipad: { w: 2752, h: 2064 } }[device];
 const screens = {
   iphone: { control: 'assets/iphone_control.png', setting: 'assets/iphone_setting.png', aspect: 2868 / 1320 },
   duo: { control: 'assets/duo_control.png', setting: 'assets/duo_setting.png', aspect: 2034 / 1398 },
+  ipad: { control: 'assets/ipad_control.png', setting: 'assets/ipad_setting.png', aspect: 2752 / 2064 },
 };
 
 // 位置はすべてキャンバスのピクセル。元のスクリーンショット(2688x1242)の構図に合わせている
@@ -74,6 +75,30 @@ const layouts = {
       ],
       arts: [{ src: 'assets/track.png', right: 0, bottom: 0, width: 1250 }],
       phone: { screen: 'setting', left: 140, top: 790, width: 1520 },
+    },
+  },
+  ipad: {
+    '1': {
+      lines: [
+        { text: 'toioをスマホで', center: true, dx: -150, top: 90, size: 230, rotate: -1.5 },
+        { text: 'らくらく操作♪', center: true, dx: 240, top: 370, size: 230, rotate: -1.5 },
+      ],
+      arts: [{ src: 'assets/cube.png', left: 130, top: 900, width: 780 }],
+      phone: { screen: 'control', left: 1030, top: 780, width: 1580 },
+    },
+    '2': {
+      lines: [{ text: 'Dualshock4対応!!', center: true, top: 110, size: 220, rotate: -1.5 }],
+      // iPadは画面が広く十字キーが左端に寄るので、コントローラを左へずらして十字キーが見える位置で切り落とす
+      arts: [{ src: 'assets/dualshock.png', left: 250, top: 640, width: 760 }],
+      phone: { screen: 'control', right: 2620, top: 560, height: 1260, clipLeft: 1000 },
+    },
+    '3': {
+      lines: [
+        { text: 'スピード調整対応！', left: 100, top: 120, size: 210, rotate: -1.5 },
+        { text: 'コントローラ不要！', left: 280, top: 380, size: 210, rotate: -1.5 },
+      ],
+      arts: [{ src: 'assets/track.png', right: 0, bottom: 0, width: 1250 }],
+      phone: { screen: 'setting', left: 130, top: 800, width: 1500 },
     },
   },
 };
@@ -129,7 +154,7 @@ if (p.width) {
   frameW = Math.round((frameH - bezel * 2) * aspect + bezel * 2);
 }
 const left = p.left != null ? p.left : p.right - frameW;
-const radius = Math.round(frameH * (device === 'duo' ? 0.07 : 0.12));
+const radius = Math.round(frameH * ({ duo: 0.07, ipad: 0.06 }[device] ?? 0.12));
 const phone = document.createElement('div');
 phone.className = 'phone';
 Object.assign(phone.style, { left: px(left), top: px(p.top), width: px(frameW), height: px(frameH), borderRadius: px(radius) });
