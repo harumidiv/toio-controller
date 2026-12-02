@@ -91,7 +91,10 @@ final class BluetoothService: NSObject {
     func cancelConnection(_ peripheral: CBPeripheral) {
         connectHandlers[peripheral.identifier] = nil
         disconnectHandlers[peripheral.identifier] = nil
-        centralManager.cancelPeripheralConnection(peripheral)
+        // poweredOn以外で呼ぶとAPI MISUSEになる。オフになった時点で接続は切れている
+        if centralManager.state == .poweredOn {
+            centralManager.cancelPeripheralConnection(peripheral)
+        }
     }
 }
 
@@ -109,6 +112,20 @@ extension BluetoothService: CBCentralManagerDelegate {
         if state == .poweredOn, scanHandler != nil {
             central.scanForPeripherals(withServices: scanServiceUUIDs, options: nil)
         }
+
+        if state != .poweredOn {
+            invalidateConnections()
+        }
+    }
+
+    /// Bluetoothがオフになった時などは、接続中のペリフェラルについてdidDisconnectPeripheralが呼ばれないので、ここで切断扱いにする
+    private func invalidateConnections() {
+        let connecting = connectHandlers
+        let connected = disconnectHandlers.filter { connecting[$0.key] == nil }
+        connectHandlers.removeAll()
+        disconnectHandlers.removeAll()
+        connecting.values.forEach { $0(.error(ToioBluetoothError(type: .unknown))) }
+        connected.values.forEach { $0(nil) }
     }
 
     func centralManager(_ central: CBCentralManager, didDiscover peripheral: CBPeripheral, advertisementData: [String: Any], rssi RSSI: NSNumber) {

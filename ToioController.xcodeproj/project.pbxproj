@@ -7,6 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A7C0DE5E000000000000E002 /* GamepadInputMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C0DE5E000000000000E001 /* GamepadInputMonitor.swift */; };
+		A7C0DE5E000000000000E004 /* ControllerIllustration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C0DE5E000000000000E003 /* ControllerIllustration.swift */; };
+		F5A0E5A0000000000000D002 /* ProgramStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A0E5A0000000000000D001 /* ProgramStorage.swift */; };
+		E0DE5E1E00000000000000C2 /* ModeSelectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0DE5E1E00000000000000C1 /* ModeSelectView.swift */; };
+		E0DE5E1E00000000000000C4 /* ModeSelectViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0DE5E1E00000000000000C3 /* ModeSelectViewController.swift */; };
+		B10C0000000000000000A102 /* BlockProgram.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10C0000000000000000A101 /* BlockProgram.swift */; };
+		B10C0000000000000000A104 /* ProgramRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10C0000000000000000A103 /* ProgramRunner.swift */; };
+		B10C0000000000000000A106 /* BlockViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10C0000000000000000A105 /* BlockViews.swift */; };
+		B10C0000000000000000A108 /* ProgrammingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10C0000000000000000A107 /* ProgrammingView.swift */; };
+		B10C0000000000000000A10A /* ProgrammingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10C0000000000000000A109 /* ProgrammingViewController.swift */; };
 		057DFD8223350FB100E9FB32 /* Dualshock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 057DFD8123350FB100E9FB32 /* Dualshock.swift */; };
 		057DFDC12335A46700E9FB32 /* ModeA.swift in Sources */ = {isa = PBXBuildFile; fileRef = 057DFDC02335A46700E9FB32 /* ModeA.swift */; };
 		057DFDC32335A48B00E9FB32 /* Control.swift in Sources */ = {isa = PBXBuildFile; fileRef = 057DFDC22335A48B00E9FB32 /* Control.swift */; };
@@ -49,7 +59,7 @@
 		0DC6BD1022B3D82900792ABB /* UIColor+Addition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DC6BD0F22B3D82900792ABB /* UIColor+Addition.swift */; };
 		181CCD3AAF2CA0633C09442B /* SettingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CB1A2C10680928696DC59E2 /* SettingView.swift */; };
 		498724EF2479892700F09A9E /* DualshockViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 498724ED2479892700F09A9E /* DualshockViewController.swift */; };
-		498724F02479892700F09A9E /* DualshockViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 498724EE2479892700F09A9E /* DualshockViewController.xib */; };
+		D5A1C0DE00000000000000B2 /* DualshockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A1C0DE00000000000000B1 /* DualshockView.swift */; };
 		498724F9247A781E00F09A9E /* FirmwareVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 498724F8247A781E00F09A9E /* FirmwareVersion.swift */; };
 		498724FB247A7C0B00F09A9E /* Data+Addition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 498724FA247A7C0B00F09A9E /* Data+Addition.swift */; };
 		498724FD247A7C4D00F09A9E /* String+Addition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 498724FC247A7C4D00F09A9E /* String+Addition.swift */; };
@@ -83,6 +93,16 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A7C0DE5E000000000000E001 /* GamepadInputMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamepadInputMonitor.swift; sourceTree = "<group>"; };
+		A7C0DE5E000000000000E003 /* ControllerIllustration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControllerIllustration.swift; sourceTree = "<group>"; };
+		F5A0E5A0000000000000D001 /* ProgramStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramStorage.swift; sourceTree = "<group>"; };
+		E0DE5E1E00000000000000C1 /* ModeSelectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeSelectView.swift; sourceTree = "<group>"; };
+		E0DE5E1E00000000000000C3 /* ModeSelectViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeSelectViewController.swift; sourceTree = "<group>"; };
+		B10C0000000000000000A101 /* BlockProgram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockProgram.swift; sourceTree = "<group>"; };
+		B10C0000000000000000A103 /* ProgramRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramRunner.swift; sourceTree = "<group>"; };
+		B10C0000000000000000A105 /* BlockViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockViews.swift; sourceTree = "<group>"; };
+		B10C0000000000000000A107 /* ProgrammingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgrammingView.swift; sourceTree = "<group>"; };
+		B10C0000000000000000A109 /* ProgrammingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgrammingViewController.swift; sourceTree = "<group>"; };
 		04001E0F9703239A9AE7204D /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localize.string.strings"; sourceTree = "<group>"; };
 		057DFD8123350FB100E9FB32 /* Dualshock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dualshock.swift; sourceTree = "<group>"; };
 		057DFDC02335A46700E9FB32 /* ModeA.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeA.swift; sourceTree = "<group>"; };
@@ -159,7 +179,7 @@
 		4703F753A94DEF5AC681E750 /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "pt-BR.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		478A080D1919C596065A09F7 /* sr-Latn */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "sr-Latn"; path = "sr-Latn.lproj/Localize.string.strings"; sourceTree = "<group>"; };
 		498724ED2479892700F09A9E /* DualshockViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DualshockViewController.swift; sourceTree = "<group>"; };
-		498724EE2479892700F09A9E /* DualshockViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DualshockViewController.xib; sourceTree = "<group>"; };
+		D5A1C0DE00000000000000B1 /* DualshockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DualshockView.swift; sourceTree = "<group>"; };
 		498724F8247A781E00F09A9E /* FirmwareVersion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirmwareVersion.swift; sourceTree = "<group>"; };
 		498724FA247A7C0B00F09A9E /* Data+Addition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Data+Addition.swift"; sourceTree = "<group>"; };
 		498724FC247A7C4D00F09A9E /* String+Addition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Addition.swift"; sourceTree = "<group>"; };
@@ -261,6 +281,35 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		E0DE5E1E00000000000000CF /* ModeSelect */ = {
+			isa = PBXGroup;
+			children = (
+				E0DE5E1E00000000000000C1 /* ModeSelectView.swift */,
+				E0DE5E1E00000000000000C3 /* ModeSelectViewController.swift */,
+			);
+			path = ModeSelect;
+			sourceTree = "<group>";
+		};
+		B10C0000000000000000A1F1 /* Programming */ = {
+			isa = PBXGroup;
+			children = (
+				B10C0000000000000000A101 /* BlockProgram.swift */,
+				B10C0000000000000000A103 /* ProgramRunner.swift */,
+				F5A0E5A0000000000000D001 /* ProgramStorage.swift */,
+			);
+			path = Programming;
+			sourceTree = "<group>";
+		};
+		B10C0000000000000000A1F2 /* Programming */ = {
+			isa = PBXGroup;
+			children = (
+				B10C0000000000000000A105 /* BlockViews.swift */,
+				B10C0000000000000000A107 /* ProgrammingView.swift */,
+				B10C0000000000000000A109 /* ProgrammingViewController.swift */,
+			);
+			path = Programming;
+			sourceTree = "<group>";
+		};
 		057DFDBF2335A45000E9FB32 /* Control */ = {
 			isa = PBXGroup;
 			children = (
@@ -340,6 +389,7 @@
 			children = (
 				057DFDBF2335A45000E9FB32 /* Control */,
 				0D3773FB22B4D3EE000EFCCC /* Model */,
+				B10C0000000000000000A1F1 /* Programming */,
 				0DA8BC5022B49AD4009AEB5A /* Bluetooth */,
 				0DA8BC4D22B49A93009AEB5A /* UseCase */,
 			);
@@ -448,6 +498,8 @@
 				0D42C4F7230ECF310083856A /* Mock */,
 				0DA8BC3E22B4976B009AEB5A /* Connect */,
 				0DEB0FA222B3E388009E9D9C /* Controller */,
+				E0DE5E1E00000000000000CF /* ModeSelect */,
+				B10C0000000000000000A1F2 /* Programming */,
 			);
 			path = Presentation;
 			sourceTree = "<group>";
@@ -489,7 +541,9 @@
 			isa = PBXGroup;
 			children = (
 				498724ED2479892700F09A9E /* DualshockViewController.swift */,
-				498724EE2479892700F09A9E /* DualshockViewController.xib */,
+				D5A1C0DE00000000000000B1 /* DualshockView.swift */,
+				A7C0DE5E000000000000E001 /* GamepadInputMonitor.swift */,
+				A7C0DE5E000000000000E003 /* ControllerIllustration.swift */,
 			);
 			path = Dualshock;
 			sourceTree = "<group>";
@@ -685,7 +739,6 @@
 				0DBC0198234CD66F00C04E76 /* Localize.string.strings in Resources */,
 				A63FE91D9E7AD7FC1FCC1761 /* InfoPlist.strings in Resources */,
 				0D68C30722BDC86400FD6CA9 /* Settings.bundle in Resources */,
-				498724F02479892700F09A9E /* DualshockViewController.xib in Resources */,
 				0DC6BCE122B3D02E00792ABB /* Assets.xcassets in Resources */,
 				0DC6BCDF22B3D02D00792ABB /* Main.storyboard in Resources */,
 			);
@@ -744,6 +797,17 @@
 				057DFDC52335BCA000E9FB32 /* ModeB.swift in Sources */,
 				0DC6BD0B22B3D6F000792ABB /* ControlViewController.swift in Sources */,
 				A1C0DE0000000000000000A2 /* ControlView.swift in Sources */,
+				E0DE5E1E00000000000000C2 /* ModeSelectView.swift in Sources */,
+				E0DE5E1E00000000000000C4 /* ModeSelectViewController.swift in Sources */,
+				D5A1C0DE00000000000000B2 /* DualshockView.swift in Sources */,
+				A7C0DE5E000000000000E002 /* GamepadInputMonitor.swift in Sources */,
+				A7C0DE5E000000000000E004 /* ControllerIllustration.swift in Sources */,
+				B10C0000000000000000A102 /* BlockProgram.swift in Sources */,
+				B10C0000000000000000A104 /* ProgramRunner.swift in Sources */,
+				F5A0E5A0000000000000D002 /* ProgramStorage.swift in Sources */,
+				B10C0000000000000000A106 /* BlockViews.swift in Sources */,
+				B10C0000000000000000A108 /* ProgrammingView.swift in Sources */,
+				B10C0000000000000000A10A /* ProgrammingViewController.swift in Sources */,
 				D71278EBDEF255DAADC50F29 /* WebPageView.swift in Sources */,
 				181CCD3AAF2CA0633C09442B /* SettingView.swift in Sources */,
 				B8F9A5FBC9374E57B0605480 /* InformationView.swift in Sources */,
@@ -1010,7 +1074,7 @@
 					"COCOAPODS=1",
 				);
 				INFOPLIST_FILE = ToioController/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1021,7 +1085,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Develop;
 		};
@@ -1142,7 +1206,7 @@
 					"COCOAPODS=1",
 				);
 				INFOPLIST_FILE = ToioController/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1153,7 +1217,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Mock;
 		};
@@ -1330,7 +1394,7 @@
 				CURRENT_PROJECT_VERSION = 26;
 				DEVELOPMENT_TEAM = 24BSY9Z4H5;
 				INFOPLIST_FILE = ToioController/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1341,7 +1405,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -1358,7 +1422,7 @@
 					"COCOAPODS=1",
 				);
 				INFOPLIST_FILE = ToioController/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1369,7 +1433,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};

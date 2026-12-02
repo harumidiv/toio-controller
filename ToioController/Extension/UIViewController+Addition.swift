@@ -26,10 +26,17 @@ extension UIViewController {
 }
 
 extension UIViewController {
-    /// SwiftUIの画面を子ViewControllerとして画面いっぱいに配置する
-    @discardableResult
-    func embed<Content: View>(_ rootView: Content) -> UIHostingController<Content> {
-        let hostingController = UIHostingController(rootView: rootView)
+    /// SwiftUIの画面を子ViewControllerとして画面いっぱいに配置する。
+    /// 画面のRailScreenが出したいレールの内容はrailSlotに届き、RailNavigationControllerが表示する
+    func embed<Content: View>(_ rootView: Content) {
+        let slot = railSlot
+        let hostingController = UIHostingController(rootView: rootView
+            .environment(\.isRailHosted, true)
+            .onPreferenceChange(RailConfigKey.self) { config in
+                if let config {
+                    slot.config = config
+                }
+            })
         hostingController.view.backgroundColor = .clear
         addChild(hostingController)
         hostingController.view.translatesAutoresizingMaskIntoConstraints = false
@@ -41,6 +48,17 @@ extension UIViewController {
             hostingController.view.trailingAnchor.constraint(equalTo: view.trailingAnchor),
         ])
         hostingController.didMove(toParent: self)
-        return hostingController
+    }
+
+    /// この画面がレールに出す内容
+    var railSlot: RailSlot {
+        if let slot = objc_getAssociatedObject(self, &railSlotKey) as? RailSlot {
+            return slot
+        }
+        let slot = RailSlot()
+        objc_setAssociatedObject(self, &railSlotKey, slot, .OBJC_ASSOCIATION_RETAIN_NONATOMIC)
+        return slot
     }
 }
+
+private var railSlotKey: UInt8 = 0

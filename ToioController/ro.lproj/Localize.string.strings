@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Zigzag";
 "common.back" = "Înapoi";
 "information.list.toioUpdate.button" = "Obține";
+
+//Programming
+"programming.title" = "Programare";
+"programming.start" = "Pornește";
+"programming.stop" = "Oprește";
+"programming.clear" = "Șterge tot";
+"programming.clear.confirm" = "Ștergi tot programul?";
+"programming.cancel" = "Anulează";
+"programming.empty" = "Atinge un bloc din stânga sau trage-l aici";
+"programming.hat" = "La pornire";
+"programming.delete" = "Șterge";
+"programming.duplicate" = "Duplică";
+"programming.category.motion" = "Mișcare";
+"programming.category.light" = "Lumină";
+"programming.category.sound" = "Sunet";
+"programming.category.control" = "Control";
+"programming.category.sensor" = "Senzori";
+"programming.block.move" = "{dir} {sec} s cu viteza {speed}";
+"programming.block.moveForever" = "{dir} continuu cu viteza {speed}";
+"programming.block.stop" = "Oprește-te";
+"programming.block.light" = "Aprinde lumina {color}";
+"programming.block.lightOff" = "Stinge lumina";
+"programming.block.sound" = "Redă sunetul {sound}";
+"programming.block.note" = "Cântă {note} {sec} s";
+"programming.block.wait" = "Așteaptă {sec} s";
+"programming.block.waitUntil" = "Așteaptă până când {event}";
+"programming.block.repeat" = "Repetă de {count} ori";
+"programming.block.forever" = "Repetă mereu";
+"programming.direction.forward" = "Înainte";
+"programming.direction.backward" = "Înapoi";
+"programming.direction.turnRight" = "Virează la dreapta";
+"programming.direction.turnLeft" = "Virează la stânga";
+"programming.color.red" = "roșie";
+"programming.color.orange" = "portocalie";
+"programming.color.yellow" = "galbenă";
+"programming.color.green" = "verde";
+"programming.color.cyan" = "bleu";
+"programming.color.blue" = "albastră";
+"programming.color.purple" = "mov";
+"programming.color.white" = "albă";
+"programming.notes" = "Do,Re,Mi,Fa,Sol,La,Si,Do de sus";
+"programming.event.button" = "se apasă butonul";
+"programming.event.doubleTap" = "e atins de două ori";
+"programming.event.collision" = "se lovește";
+"programming.event.shake" = "e scuturat";
+
+//ModeSelect
+"mode.title" = "Alege cum vrei să te joci";
+"mode.freeRun" = "Condus liber";
+"mode.freeRun.description" = "Condu liber cu crucea sau cu un controler";
+"mode.programming.description" = "Îmbină blocuri ca să programezi mișcările";
+"mode.battery" = "Bateria cubului";
+
+//Programming (parallel / if)
+"programming.block.together" = "Fă simultan";
+"programming.block.if" = "Dacă {event}";
+"programming.ifEvent.button" = "se apasă butonul";
+"programming.ifEvent.doubleTap" = "e atins de două ori";
+"programming.ifEvent.collision" = "se lovește";
+"programming.ifEvent.shake" = "e scuturat";
+
+//Programming (save / open)
+"programming.open" = "Deschide";
+"programming.save" = "Salvează";
+"programming.save.title" = "Salvează ca";
+"programming.save.placeholder" = "Numele programului";
+"programming.save.overwrite" = "Salvează";
+"programming.save.new" = "Salvează ca nou";
+"programming.save.done" = "Salvat";
+"programming.save.defaultName" = "Programul %d";
+"programming.saved.title" = "Programe salvate";
+"programming.saved.empty" = "Încă nu există programe salvate";
+"programming.saved.blocks" = "Blocuri: %d";
+"programming.open.confirm" = "Programul curent nu este salvat. Dacă deschizi altul, va fi înlocuit. Continui?";
+
+"programming.togetherLimit" = "„Fă simultan” poate conține o mișcare, o lumină și un sunet";
+
+"programming.block.stopFor" = "Oprește-te {sec} s";

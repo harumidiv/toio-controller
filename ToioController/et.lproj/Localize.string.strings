@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Siksak";
 "common.back" = "Tagasi";
 "information.list.toioUpdate.button" = "Hangi";
+
+//Programming
+"programming.title" = "Programmeerimine";
+"programming.start" = "Alusta";
+"programming.stop" = "Peata";
+"programming.clear" = "Kustuta kõik";
+"programming.clear.confirm" = "Kas kustutada kogu programm?";
+"programming.cancel" = "Tühista";
+"programming.empty" = "Puuduta vasakul plokki või lohista see siia";
+"programming.hat" = "Kui käivitub";
+"programming.delete" = "Kustuta";
+"programming.duplicate" = "Dubleeri";
+"programming.category.motion" = "Liikumine";
+"programming.category.light" = "Tuli";
+"programming.category.sound" = "Heli";
+"programming.category.control" = "Juhtimine";
+"programming.category.sensor" = "Andurid";
+"programming.block.move" = "{dir} {sec} s kiirusega {speed}";
+"programming.block.moveForever" = "{dir} lõputult kiirusega {speed}";
+"programming.block.stop" = "Peatu";
+"programming.block.light" = "Pane tuli {color}";
+"programming.block.lightOff" = "Kustuta tuli";
+"programming.block.sound" = "Mängi heli {sound}";
+"programming.block.note" = "Mängi {note} {sec} s";
+"programming.block.wait" = "Oota {sec} s";
+"programming.block.waitUntil" = "Oota, kuni {event}";
+"programming.block.repeat" = "Korda {count} korda";
+"programming.block.forever" = "Korda lõputult";
+"programming.direction.forward" = "Edasi";
+"programming.direction.backward" = "Tagasi";
+"programming.direction.turnRight" = "Pööra paremale";
+"programming.direction.turnLeft" = "Pööra vasakule";
+"programming.color.red" = "punaseks";
+"programming.color.orange" = "oranžiks";
+"programming.color.yellow" = "kollaseks";
+"programming.color.green" = "roheliseks";
+"programming.color.cyan" = "helesiniseks";
+"programming.color.blue" = "siniseks";
+"programming.color.purple" = "lillaks";
+"programming.color.white" = "valgeks";
+"programming.notes" = "C,D,E,F,G,A,H,kõrge C";
+"programming.event.button" = "nuppu vajutatakse";
+"programming.event.doubleTap" = "topeltpuudutatakse";
+"programming.event.collision" = "põrkab kokku";
+"programming.event.shake" = "raputatakse";
+
+//ModeSelect
+"mode.title" = "Vali, kuidas mängida";
+"mode.freeRun" = "Vabasõit";
+"mode.freeRun.description" = "Sõida vabalt nooleklahvide või puldiga";
+"mode.programming.description" = "Pane plokid kokku ja programmeeri liikumist";
+"mode.battery" = "Kuubiku aku";
+
+//Programming (parallel / if)
+"programming.block.together" = "Tee korraga";
+"programming.block.if" = "Kui {event}";
+"programming.ifEvent.button" = "nuppu vajutatakse";
+"programming.ifEvent.doubleTap" = "topeltpuudutatakse";
+"programming.ifEvent.collision" = "põrkab kokku";
+"programming.ifEvent.shake" = "raputatakse";
+
+//Programming (save / open)
+"programming.open" = "Ava";
+"programming.save" = "Salvesta";
+"programming.save.title" = "Salvesta nimega";
+"programming.save.placeholder" = "Programmi nimi";
+"programming.save.overwrite" = "Salvesta";
+"programming.save.new" = "Salvesta uuena";
+"programming.save.done" = "Salvestatud";
+"programming.save.defaultName" = "Programm %d";
+"programming.saved.title" = "Salvestatud programmid";
+"programming.saved.empty" = "Salvestatud programme veel pole";
+"programming.saved.blocks" = "Plokke: %d";
+"programming.open.confirm" = "Praegune programm pole salvestatud. Teise avamisel see asendatakse. Kas jätkata?";
+
+"programming.togetherLimit" = "„Tee korraga“ mahutab ühe liikumise, ühe tule ja ühe heli";
+
+"programming.block.stopFor" = "Peatu {sec} s";

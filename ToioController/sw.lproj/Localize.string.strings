@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Zigizaga";
 "common.back" = "Rudi";
 "information.list.toioUpdate.button" = "Pakua";
+
+//Programming
+"programming.title" = "Programu";
+"programming.start" = "Anza";
+"programming.stop" = "Simamisha";
+"programming.clear" = "Futa zote";
+"programming.clear.confirm" = "Futa programu yote?";
+"programming.cancel" = "Ghairi";
+"programming.empty" = "Gusa bloku upande wa kushoto au iburute hapa";
+"programming.hat" = "Inapoanza";
+"programming.delete" = "Futa";
+"programming.duplicate" = "Nakili";
+"programming.category.motion" = "Mwendo";
+"programming.category.light" = "Taa";
+"programming.category.sound" = "Sauti";
+"programming.category.control" = "Udhibiti";
+"programming.category.sensor" = "Vihisi";
+"programming.block.move" = "{dir} kwa sekunde {sec} kwa kasi {speed}";
+"programming.block.moveForever" = "{dir} bila kusimama kwa kasi {speed}";
+"programming.block.stop" = "Simama";
+"programming.block.light" = "Washa taa ya rangi {color}";
+"programming.block.lightOff" = "Zima taa";
+"programming.block.sound" = "Cheza sauti {sound}";
+"programming.block.note" = "Cheza {note} kwa sekunde {sec}";
+"programming.block.wait" = "Subiri sekunde {sec}";
+"programming.block.waitUntil" = "Subiri hadi {event}";
+"programming.block.repeat" = "Rudia mara {count}";
+"programming.block.forever" = "Rudia milele";
+"programming.direction.forward" = "Mbele";
+"programming.direction.backward" = "Nyuma";
+"programming.direction.turnRight" = "Geuka kulia";
+"programming.direction.turnLeft" = "Geuka kushoto";
+"programming.color.red" = "nyekundu";
+"programming.color.orange" = "chungwa";
+"programming.color.yellow" = "njano";
+"programming.color.green" = "kijani";
+"programming.color.cyan" = "samawati";
+"programming.color.blue" = "buluu";
+"programming.color.purple" = "zambarau";
+"programming.color.white" = "nyeupe";
+"programming.notes" = "Do,Re,Mi,Fa,So,La,Ti,Do ya juu";
+"programming.event.button" = "kitufe kibonyezwe";
+"programming.event.doubleTap" = "uguswe mara mbili";
+"programming.event.collision" = "ugonge kitu";
+"programming.event.shake" = "utikiswe";
+
+//ModeSelect
+"mode.title" = "Chagua jinsi ya kucheza";
+"mode.freeRun" = "Endesha Huru";
+"mode.freeRun.description" = "Endesha kwa vitufe vya mishale au kidhibiti";
+"mode.programming.description" = "Unganisha bloku ili kupanga miondoko yake";
+"mode.battery" = "Betri ya mchemraba";
+
+//Programming (parallel / if)
+"programming.block.together" = "Fanya kwa pamoja";
+"programming.block.if" = "Ikiwa {event}";
+"programming.ifEvent.button" = "kitufe kimebonyezwa";
+"programming.ifEvent.doubleTap" = "imeguswa mara mbili";
+"programming.ifEvent.collision" = "imegonga kitu";
+"programming.ifEvent.shake" = "imetikiswa";
+
+//Programming (save / open)
+"programming.open" = "Fungua";
+"programming.save" = "Hifadhi";
+"programming.save.title" = "Hifadhi kama";
+"programming.save.placeholder" = "Jina la programu";
+"programming.save.overwrite" = "Hifadhi";
+"programming.save.new" = "Hifadhi kama mpya";
+"programming.save.done" = "Imehifadhiwa";
+"programming.save.defaultName" = "Programu %d";
+"programming.saved.title" = "Programu zilizohifadhiwa";
+"programming.saved.empty" = "Bado hakuna programu zilizohifadhiwa";
+"programming.saved.blocks" = "Bloku: %d";
+"programming.open.confirm" = "Programu ya sasa haijahifadhiwa. Ukifungua nyingine, itabadilishwa. Endelea?";
+
+"programming.togetherLimit" = "“Fanya kwa pamoja” inaweza kuwa na mwendo mmoja, taa moja na sauti moja";
+
+"programming.block.stopFor" = "Simama kwa sekunde {sec}";

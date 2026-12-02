@@ -64,3 +64,81 @@
 "controller.action.zigzag" = "Zigzag";
 "common.back" = "Back";
 "information.list.toioUpdate.button" = "Get";
+
+//Programming
+"programming.title" = "Programming";
+"programming.start" = "Start";
+"programming.stop" = "Stop";
+"programming.clear" = "Clear all";
+"programming.clear.confirm" = "Delete the whole program?";
+"programming.cancel" = "Cancel";
+"programming.empty" = "Tap a block on the left or drag it here";
+"programming.hat" = "When started";
+"programming.delete" = "Delete";
+"programming.duplicate" = "Duplicate";
+"programming.category.motion" = "Motion";
+"programming.category.light" = "Light";
+"programming.category.sound" = "Sound";
+"programming.category.control" = "Control";
+"programming.category.sensor" = "Sensors";
+"programming.block.move" = "{dir} for {sec} sec at speed {speed}";
+"programming.block.moveForever" = "Keep {dir} at speed {speed}";
+"programming.block.stop" = "Stop";
+"programming.block.light" = "Set light to {color}";
+"programming.block.lightOff" = "Turn light off";
+"programming.block.sound" = "Play sound {sound}";
+"programming.block.note" = "Play {note} for {sec} sec";
+"programming.block.wait" = "Wait {sec} sec";
+"programming.block.waitUntil" = "Wait until {event}";
+"programming.block.repeat" = "Repeat {count} times";
+"programming.block.forever" = "Forever";
+"programming.direction.forward" = "Forward";
+"programming.direction.backward" = "Backward";
+"programming.direction.turnRight" = "Turn right";
+"programming.direction.turnLeft" = "Turn left";
+"programming.color.red" = "red";
+"programming.color.orange" = "orange";
+"programming.color.yellow" = "yellow";
+"programming.color.green" = "green";
+"programming.color.cyan" = "light blue";
+"programming.color.blue" = "blue";
+"programming.color.purple" = "purple";
+"programming.color.white" = "white";
+"programming.notes" = "C,D,E,F,G,A,B,high C";
+"programming.event.button" = "button pressed";
+"programming.event.doubleTap" = "double-tapped";
+"programming.event.collision" = "bumped";
+"programming.event.shake" = "shaken";
+
+//ModeSelect
+"mode.title" = "Choose how to play";
+"mode.freeRun" = "Free Run";
+"mode.freeRun.description" = "Drive freely with the D-pad or a game controller";
+"mode.programming.description" = "Snap blocks together to program its moves";
+"mode.battery" = "Cube battery";
+
+//Programming (parallel / if)
+"programming.block.together" = "Do at the same time";
+"programming.block.if" = "If {event}";
+"programming.ifEvent.button" = "button is pressed";
+"programming.ifEvent.doubleTap" = "double-tapped";
+"programming.ifEvent.collision" = "bumped";
+"programming.ifEvent.shake" = "shaken";
+
+//Programming (save / open)
+"programming.open" = "Open";
+"programming.save" = "Save";
+"programming.save.title" = "Save as";
+"programming.save.placeholder" = "Program name";
+"programming.save.overwrite" = "Save";
+"programming.save.new" = "Save as new";
+"programming.save.done" = "Saved";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Saved programs";
+"programming.saved.empty" = "No saved programs yet";
+"programming.saved.blocks" = "%d blocks";
+"programming.open.confirm" = "The current program isn't saved. Opening another one will replace it. Continue?";
+
+"programming.togetherLimit" = "\"Do at the same time\" can hold one movement, one light and one sound";
+
+"programming.block.stopFor" = "Stop for {sec} sec";

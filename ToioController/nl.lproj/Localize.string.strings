@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Zigzag";
 "common.back" = "Terug";
 "information.list.toioUpdate.button" = "Download";
+
+//Programming
+"programming.title" = "Programmeren";
+"programming.start" = "Start";
+"programming.stop" = "Stop";
+"programming.clear" = "Alles wissen";
+"programming.clear.confirm" = "Het hele programma wissen?";
+"programming.cancel" = "Annuleer";
+"programming.empty" = "Tik op een blok links of sleep het hierheen";
+"programming.hat" = "Bij start";
+"programming.delete" = "Verwijder";
+"programming.duplicate" = "Dupliceer";
+"programming.category.motion" = "Beweging";
+"programming.category.light" = "Licht";
+"programming.category.sound" = "Geluid";
+"programming.category.control" = "Besturing";
+"programming.category.sensor" = "Sensoren";
+"programming.block.move" = "{dir} {sec} sec. met snelheid {speed}";
+"programming.block.moveForever" = "{dir} zonder stoppen met snelheid {speed}";
+"programming.block.stop" = "Stop";
+"programming.block.light" = "Zet licht op {color}";
+"programming.block.lightOff" = "Zet licht uit";
+"programming.block.sound" = "Speel geluid {sound}";
+"programming.block.note" = "Speel {note} {sec} sec.";
+"programming.block.wait" = "Wacht {sec} sec.";
+"programming.block.waitUntil" = "Wacht tot {event}";
+"programming.block.repeat" = "Herhaal {count} keer";
+"programming.block.forever" = "Herhaal altijd";
+"programming.direction.forward" = "Vooruit";
+"programming.direction.backward" = "Achteruit";
+"programming.direction.turnRight" = "Draai rechts";
+"programming.direction.turnLeft" = "Draai links";
+"programming.color.red" = "rood";
+"programming.color.orange" = "oranje";
+"programming.color.yellow" = "geel";
+"programming.color.green" = "groen";
+"programming.color.cyan" = "lichtblauw";
+"programming.color.blue" = "blauw";
+"programming.color.purple" = "paars";
+"programming.color.white" = "wit";
+"programming.notes" = "C,D,E,F,G,A,B,hoge C";
+"programming.event.button" = "de knop wordt ingedrukt";
+"programming.event.doubleTap" = "hij dubbel wordt getikt";
+"programming.event.collision" = "hij botst";
+"programming.event.shake" = "hij wordt geschud";
+
+//ModeSelect
+"mode.title" = "Kies hoe je wilt spelen";
+"mode.freeRun" = "Vrij rijden";
+"mode.freeRun.description" = "Rijd vrij rond met de D-pad of een controller";
+"mode.programming.description" = "Programmeer bewegingen met blokken";
+"mode.battery" = "Kubusbatterij";
+
+//Programming (parallel / if)
+"programming.block.together" = "Doe tegelijk";
+"programming.block.if" = "Als {event}";
+"programming.ifEvent.button" = "de knop wordt ingedrukt";
+"programming.ifEvent.doubleTap" = "hij dubbel wordt getikt";
+"programming.ifEvent.collision" = "hij botst";
+"programming.ifEvent.shake" = "hij wordt geschud";
+
+//Programming (save / open)
+"programming.open" = "Open";
+"programming.save" = "Bewaar";
+"programming.save.title" = "Bewaar als";
+"programming.save.placeholder" = "Programmanaam";
+"programming.save.overwrite" = "Bewaar";
+"programming.save.new" = "Bewaar als nieuw";
+"programming.save.done" = "Opgeslagen";
+"programming.save.defaultName" = "Programma %d";
+"programming.saved.title" = "Opgeslagen programma's";
+"programming.saved.empty" = "Nog geen opgeslagen programma's";
+"programming.saved.blocks" = "Blokken: %d";
+"programming.open.confirm" = "Het huidige programma is niet opgeslagen. Als je een ander opent, wordt het vervangen. Doorgaan?";
+
+"programming.togetherLimit" = "In ‘Doe tegelijk’ past één beweging, één licht en één geluid";
+
+"programming.block.stopFor" = "Stop {sec} sec.";

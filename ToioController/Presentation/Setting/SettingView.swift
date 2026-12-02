@@ -55,6 +55,9 @@ struct SettingView: View {
             }
             .padding(.top, 6)
             .padding(.trailing, 4)
+            // iPadでカードが間延びしないように大きさを抑え、中央に置く。iPhoneの画面はこれより小さいので変わらない
+            .frame(maxWidth: 860, maxHeight: 520)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
     }
 }

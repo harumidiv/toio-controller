@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Zích zắc";
 "common.back" = "Quay lại";
 "information.list.toioUpdate.button" = "Tải";
+
+//Programming
+"programming.title" = "Lập trình";
+"programming.start" = "Bắt đầu";
+"programming.stop" = "Dừng";
+"programming.clear" = "Xóa hết";
+"programming.clear.confirm" = "Xóa toàn bộ chương trình?";
+"programming.cancel" = "Hủy";
+"programming.empty" = "Chạm vào khối lệnh bên trái hoặc kéo vào đây";
+"programming.hat" = "Khi bắt đầu";
+"programming.delete" = "Xóa";
+"programming.duplicate" = "Nhân bản";
+"programming.category.motion" = "Chuyển động";
+"programming.category.light" = "Đèn";
+"programming.category.sound" = "Âm thanh";
+"programming.category.control" = "Điều khiển";
+"programming.category.sensor" = "Cảm biến";
+"programming.block.move" = "{dir} {sec} giây, tốc độ {speed}";
+"programming.block.moveForever" = "{dir} liên tục, tốc độ {speed}";
+"programming.block.stop" = "Dừng lại";
+"programming.block.light" = "Bật đèn màu {color}";
+"programming.block.lightOff" = "Tắt đèn";
+"programming.block.sound" = "Phát âm thanh {sound}";
+"programming.block.note" = "Phát nốt {note} trong {sec} giây";
+"programming.block.wait" = "Chờ {sec} giây";
+"programming.block.waitUntil" = "Chờ đến khi {event}";
+"programming.block.repeat" = "Lặp lại {count} lần";
+"programming.block.forever" = "Lặp lại mãi mãi";
+"programming.direction.forward" = "Tiến";
+"programming.direction.backward" = "Lùi";
+"programming.direction.turnRight" = "Rẽ phải";
+"programming.direction.turnLeft" = "Rẽ trái";
+"programming.color.red" = "đỏ";
+"programming.color.orange" = "cam";
+"programming.color.yellow" = "vàng";
+"programming.color.green" = "xanh lá";
+"programming.color.cyan" = "xanh nhạt";
+"programming.color.blue" = "xanh dương";
+"programming.color.purple" = "tím";
+"programming.color.white" = "trắng";
+"programming.notes" = "Đô,Rê,Mi,Fa,Sol,La,Si,Đô cao";
+"programming.event.button" = "nhấn nút";
+"programming.event.doubleTap" = "chạm hai lần";
+"programming.event.collision" = "va chạm";
+"programming.event.shake" = "bị lắc";
+
+//ModeSelect
+"mode.title" = "Chọn cách chơi";
+"mode.freeRun" = "Lái tự do";
+"mode.freeRun.description" = "Lái tự do bằng phím hướng hoặc tay cầm";
+"mode.programming.description" = "Ghép khối lệnh để lập trình chuyển động";
+"mode.battery" = "Pin khối toio";
+
+//Programming (parallel / if)
+"programming.block.together" = "Làm cùng lúc";
+"programming.block.if" = "Nếu {event}";
+"programming.ifEvent.button" = "nhấn nút";
+"programming.ifEvent.doubleTap" = "chạm hai lần";
+"programming.ifEvent.collision" = "va chạm";
+"programming.ifEvent.shake" = "bị lắc";
+
+//Programming (save / open)
+"programming.open" = "Mở";
+"programming.save" = "Lưu";
+"programming.save.title" = "Lưu với tên";
+"programming.save.placeholder" = "Tên chương trình";
+"programming.save.overwrite" = "Lưu";
+"programming.save.new" = "Lưu thành bản mới";
+"programming.save.done" = "Đã lưu";
+"programming.save.defaultName" = "Chương trình %d";
+"programming.saved.title" = "Chương trình đã lưu";
+"programming.saved.empty" = "Chưa có chương trình nào được lưu";
+"programming.saved.blocks" = "%d khối lệnh";
+"programming.open.confirm" = "Chương trình hiện tại chưa được lưu. Nếu mở chương trình khác, nó sẽ bị thay thế. Tiếp tục?";
+
+"programming.togetherLimit" = "“Làm cùng lúc” chứa được một chuyển động, một đèn và một âm thanh";
+
+"programming.block.stopFor" = "Dừng lại {sec} giây";

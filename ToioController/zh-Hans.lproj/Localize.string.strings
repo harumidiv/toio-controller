@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "之字形";
 "common.back" = "返回";
 "information.list.toioUpdate.button" = "获取";
+
+//Programming
+"programming.title" = "编程";
+"programming.start" = "开始";
+"programming.stop" = "停止";
+"programming.clear" = "全部清除";
+"programming.clear.confirm" = "要删除整个程序吗？";
+"programming.cancel" = "取消";
+"programming.empty" = "点击左侧的积木或拖到这里";
+"programming.hat" = "当开始时";
+"programming.delete" = "删除";
+"programming.duplicate" = "复制";
+"programming.category.motion" = "运动";
+"programming.category.light" = "灯光";
+"programming.category.sound" = "声音";
+"programming.category.control" = "控制";
+"programming.category.sensor" = "传感器";
+"programming.block.move" = "{dir} {sec}秒 速度{speed}";
+"programming.block.moveForever" = "持续{dir} 速度{speed}";
+"programming.block.stop" = "停止";
+"programming.block.light" = "灯光设为{color}";
+"programming.block.lightOff" = "关灯";
+"programming.block.sound" = "播放音效{sound}";
+"programming.block.note" = "演奏{note} {sec}秒";
+"programming.block.wait" = "等待{sec}秒";
+"programming.block.waitUntil" = "等待直到{event}";
+"programming.block.repeat" = "重复{count}次";
+"programming.block.forever" = "重复执行";
+"programming.direction.forward" = "前进";
+"programming.direction.backward" = "后退";
+"programming.direction.turnRight" = "右转";
+"programming.direction.turnLeft" = "左转";
+"programming.color.red" = "红色";
+"programming.color.orange" = "橙色";
+"programming.color.yellow" = "黄色";
+"programming.color.green" = "绿色";
+"programming.color.cyan" = "浅蓝色";
+"programming.color.blue" = "蓝色";
+"programming.color.purple" = "紫色";
+"programming.color.white" = "白色";
+"programming.notes" = "Do,Re,Mi,Fa,Sol,La,Si,高音Do";
+"programming.event.button" = "按下按钮";
+"programming.event.doubleTap" = "被双击";
+"programming.event.collision" = "发生碰撞";
+"programming.event.shake" = "被摇晃";
+
+//ModeSelect
+"mode.title" = "选择玩法";
+"mode.freeRun" = "自由驾驶";
+"mode.freeRun.description" = "用方向键或游戏控制器自由操控";
+"mode.programming.description" = "拼接积木，编程方块的动作";
+"mode.battery" = "方块电量";
+
+//Programming (parallel / if)
+"programming.block.together" = "同时执行";
+"programming.block.if" = "如果{event}";
+"programming.ifEvent.button" = "按下按钮";
+"programming.ifEvent.doubleTap" = "被双击";
+"programming.ifEvent.collision" = "发生碰撞";
+"programming.ifEvent.shake" = "被摇晃";
+
+//Programming (save / open)
+"programming.open" = "打开";
+"programming.save" = "保存";
+"programming.save.title" = "保存为";
+"programming.save.placeholder" = "程序名称";
+"programming.save.overwrite" = "覆盖保存";
+"programming.save.new" = "另存为新程序";
+"programming.save.done" = "已保存";
+"programming.save.defaultName" = "程序 %d";
+"programming.saved.title" = "已保存的程序";
+"programming.saved.empty" = "还没有保存的程序";
+"programming.saved.blocks" = "%d 个积木";
+"programming.open.confirm" = "当前程序尚未保存。打开其他程序会替换它，要继续吗？";
+
+"programming.togetherLimit" = "“同时执行”里运动、灯光、声音各只能放一个";
+
+"programming.block.stopFor" = "停止{sec}秒";

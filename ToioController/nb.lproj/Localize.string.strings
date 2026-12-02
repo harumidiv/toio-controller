@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Sikksakk";
 "common.back" = "Tilbake";
 "information.list.toioUpdate.button" = "Hent";
+
+//Programming
+"programming.title" = "Programmering";
+"programming.start" = "Start";
+"programming.stop" = "Stopp";
+"programming.clear" = "Slett alt";
+"programming.clear.confirm" = "Vil du slette hele programmet?";
+"programming.cancel" = "Avbryt";
+"programming.empty" = "Trykk på en blokk til venstre eller dra den hit";
+"programming.hat" = "Når det starter";
+"programming.delete" = "Slett";
+"programming.duplicate" = "Dupliser";
+"programming.category.motion" = "Bevegelse";
+"programming.category.light" = "Lys";
+"programming.category.sound" = "Lyd";
+"programming.category.control" = "Styring";
+"programming.category.sensor" = "Sensorer";
+"programming.block.move" = "{dir} i {sec} sek. med fart {speed}";
+"programming.block.moveForever" = "{dir} uten stopp med fart {speed}";
+"programming.block.stop" = "Stopp";
+"programming.block.light" = "Sett lyset til {color}";
+"programming.block.lightOff" = "Slå av lyset";
+"programming.block.sound" = "Spill lyd {sound}";
+"programming.block.note" = "Spill {note} i {sec} sek.";
+"programming.block.wait" = "Vent {sec} sek.";
+"programming.block.waitUntil" = "Vent til {event}";
+"programming.block.repeat" = "Gjenta {count} ganger";
+"programming.block.forever" = "Gjenta for alltid";
+"programming.direction.forward" = "Kjør framover";
+"programming.direction.backward" = "Kjør bakover";
+"programming.direction.turnRight" = "Snu til høyre";
+"programming.direction.turnLeft" = "Snu til venstre";
+"programming.color.red" = "rød";
+"programming.color.orange" = "oransje";
+"programming.color.yellow" = "gul";
+"programming.color.green" = "grønn";
+"programming.color.cyan" = "lyseblå";
+"programming.color.blue" = "blå";
+"programming.color.purple" = "lilla";
+"programming.color.white" = "hvit";
+"programming.notes" = "C,D,E,F,G,A,H,høy C";
+"programming.event.button" = "knappen trykkes";
+"programming.event.doubleTap" = "den dobbelttrykkes";
+"programming.event.collision" = "den krasjer";
+"programming.event.shake" = "den ristes";
+
+//ModeSelect
+"mode.title" = "Velg hvordan du vil leke";
+"mode.freeRun" = "Fri kjøring";
+"mode.freeRun.description" = "Kjør fritt med D-pad eller kontroller";
+"mode.programming.description" = "Sett sammen blokker og programmer bevegelser";
+"mode.battery" = "Kubens batteri";
+
+//Programming (parallel / if)
+"programming.block.together" = "Gjør samtidig";
+"programming.block.if" = "Hvis {event}";
+"programming.ifEvent.button" = "knappen trykkes";
+"programming.ifEvent.doubleTap" = "den dobbelttrykkes";
+"programming.ifEvent.collision" = "den krasjer";
+"programming.ifEvent.shake" = "den ristes";
+
+//Programming (save / open)
+"programming.open" = "Åpne";
+"programming.save" = "Lagre";
+"programming.save.title" = "Lagre som";
+"programming.save.placeholder" = "Programnavn";
+"programming.save.overwrite" = "Lagre";
+"programming.save.new" = "Lagre som ny";
+"programming.save.done" = "Lagret";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Lagrede programmer";
+"programming.saved.empty" = "Ingen lagrede programmer ennå";
+"programming.saved.blocks" = "Blokker: %d";
+"programming.open.confirm" = "Det nåværende programmet er ikke lagret. Hvis du åpner et annet, blir det erstattet. Vil du fortsette?";
+
+"programming.togetherLimit" = "«Gjør samtidig» kan ha én bevegelse, ett lys og én lyd";
+
+"programming.block.stopFor" = "Stopp i {sec} sek.";

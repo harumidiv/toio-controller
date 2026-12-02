@@ -7,18 +7,21 @@
 //
 
 import StoreKit
+import SwiftUI
 import UIKit
 
+/// ゲームコントローラで操作している間の画面。表示はSwiftUIのDualshockViewで行う
 class DualshockViewController: UIViewController {
-    @IBOutlet private weak var appControllerButton: UIButton!
-
     var controller: Dualshock!
     var dismissAction: (() -> Void)?
+    /// 押されたボタンを画面で光らせるための入力の読み取り
+    private let inputMonitor = GamepadInputMonitor()
 
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        appControllerButton.accessibilityLabel = R.string.localizeString.commonBack()
+        view.backgroundColor = .white
+        embed(DualshockView(state: inputMonitor.state, onClose: { [weak self] in self?.close() }))
         openAppReviewWindow()
         controller.setTimer()
         controller.isOperationPossible = true
@@ -29,17 +32,31 @@ class DualshockViewController: UIViewController {
         )
     }
 
-    @IBAction func appControllerTapped(_ sender: Any) {
-        controller.removeTimer()
-        dismissAction?()
-        dismiss(animated: true, completion: nil)
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        inputMonitor.start()
+    }
+
+    override func viewWillDisappear(_ animated: Bool) {
+        super.viewWillDisappear(animated)
+        inputMonitor.stop()
+        // 閉じるボタン・スワイプ・cubeの切断のどれで閉じても、ゲームコントローラでの操作を止める
+        if isMovingFromParent {
+            controller.removeTimer()
+            dismissAction?()
+        }
+    }
+
+    private func close() {
+        navigationController?.popViewController(animated: true)
     }
 
     /// コントローラとの接続が解除された場合
     @objc func handleControllerDidDisconnect(_ notification: Notification) {
-        controller.removeTimer()
-        dismissAction?()
-        dismiss(animated: true, completion: nil)
+        guard navigationController?.topViewController === self else {
+            return
+        }
+        close()
     }
 
     private func openAppReviewWindow() {

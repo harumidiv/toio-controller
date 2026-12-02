@@ -16,6 +16,12 @@ final class Cube: NSObject, ToioPeripheral {
 
     /// 接続確立後にcubeとの接続が切れた時に呼ばれる(disconnect()による切断では呼ばれない)
     var onDisconnect: (() -> Void)?
+    /// モーション検出情報の通知(enableEventNotifications()の後に届く)
+    var onMotion: ((CubeMotion) -> Void)?
+    /// 機能ボタンの状態の通知。trueで押された
+    var onButton: ((Bool) -> Void)?
+    /// 電池残量(0〜100%、10%刻み)。startBatteryUpdates()の後、読み取り時と約5秒ごとに届く
+    var onBattery: ((Int) -> Void)?
 
     private var characteristics = [CBUUID: CBCharacteristic]()
     private var connectCompletion: ((Result<Cube, ToioBluetoothError>) -> Void)?
@@ -79,6 +85,27 @@ final class Cube: NSObject, ToioPeripheral {
             requestFirmwareVersion(characteristic: c)
         } else {
             // 通知の有効化が完了したらperipheral(_:didUpdateNotificationStateFor:error:)で要求を書き込む
+            peripheral.setNotifyValue(true, for: c)
+        }
+    }
+
+    /// モーションセンサーとボタンの通知を有効にする
+    func enableEventNotifications() {
+        [CubeCharacteristic.sensor, .button].forEach { type in
+            guard let c = characteristics[CBUUID(string: type.uuid)], !c.isNotifying else {
+                return
+            }
+            peripheral.setNotifyValue(true, for: c)
+        }
+    }
+
+    /// 電池残量を読み取り、以後の通知も受け取る
+    func startBatteryUpdates() {
+        guard let c = characteristics[CBUUID(string: CubeCharacteristic.battery.uuid)] else {
+            return
+        }
+        peripheral.readValue(for: c)
+        if !c.isNotifying {
             peripheral.setNotifyValue(true, for: c)
         }
     }
@@ -159,7 +186,30 @@ extension Cube: CBPeripheralDelegate {
     }
 
     func peripheral(_ peripheral: CBPeripheral, didUpdateValueFor characteristic: CBCharacteristic, error: Error?) {
-        guard characteristic.uuid == CBUUID(string: CubeCharacteristic.configulation.uuid), error == nil else {
+        guard error == nil else {
+            return
+        }
+        switch characteristic.uuid {
+        case CBUUID(string: CubeCharacteristic.sensor.uuid):
+            if let motion = CubeMotion(data: characteristic.value) {
+                onMotion?(motion)
+            }
+            return
+        case CBUUID(string: CubeCharacteristic.button.uuid):
+            // [0]: ボタンID(0x01) [1]: 0x80で押された、0x00で離された
+            if let value = characteristic.value, value.count >= 2, value[value.startIndex] == 0x01 {
+                onButton?(value[value.startIndex + 1] == 0x80)
+            }
+            return
+        case CBUUID(string: CubeCharacteristic.battery.uuid):
+            // [0]: 電池残量(0〜100%)
+            if let value = characteristic.value, let level = value.first {
+                onBattery?(min(Int(level), 100))
+            }
+            return
+        case CBUUID(string: CubeCharacteristic.configulation.uuid):
+            break
+        default:
             return
         }
         // 0x82: BLEプロトコルバージョンの応答
@@ -190,9 +240,48 @@ enum CubeCharacteristic: String, ToioPeripheralCharacteristic {
     case sound = "10B20104-5B3B-4571-9508-CF3EFCD7BBAE"
     case battery = "10B20108-5B3B-4571-9508-CF3EFCD7BBAE"
     case moter = "10B20102-5B3B-4571-9508-CF3EFCD7BBAE"
+    case sensor = "10B20106-5B3B-4571-9508-CF3EFCD7BBAE"
+    case button = "10B20107-5B3B-4571-9508-CF3EFCD7BBAE"
     case configulation = "10B201FF-5B3B-4571-9508-CF3EFCD7BBAE"
 
     var uuid: String {
         return rawValue
+    }
+}
+
+// MARK: - CubeMotion
+
+/// モーション検出情報(センサーの通知の情報の種類0x01)
+struct CubeMotion: Equatable {
+    var isHorizontal: Bool
+    var collision: Bool
+    var doubleTap: Bool
+    /// 姿勢(1〜6)
+    var posture: UInt8
+    /// シェイクの強さ(0は検出なし、1〜10)。古いファームウェアでは常に0
+    var shake: UInt8
+
+    init(isHorizontal: Bool = true, collision: Bool = false, doubleTap: Bool = false, posture: UInt8 = 1, shake: UInt8 = 0) {
+        self.isHorizontal = isHorizontal
+        self.collision = collision
+        self.doubleTap = doubleTap
+        self.posture = posture
+        self.shake = shake
+    }
+
+    init?(data: Data?) {
+        guard let data = data, data.count >= 5 else {
+            return nil
+        }
+        let bytes = [UInt8](data)
+        guard bytes[0] == 0x01 else {
+            // 磁気センサーや姿勢角など、同じキャラクタリスティックで届く別の情報
+            return nil
+        }
+        self.init(isHorizontal: bytes[1] == 0x01,
+                  collision: bytes[2] == 0x01,
+                  doubleTap: bytes[3] == 0x01,
+                  posture: bytes[4],
+                  shake: bytes.count >= 6 ? bytes[5] : 0)
     }
 }

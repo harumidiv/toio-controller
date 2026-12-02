@@ -17,7 +17,6 @@ struct _R {
   var image: image { .init(bundle: bundle) }
   var info: info { .init(bundle: bundle) }
   var file: file { .init(bundle: bundle) }
-  var nib: nib { .init(bundle: bundle) }
   var storyboard: storyboard { .init(bundle: bundle) }
 
   func string(bundle: Foundation.Bundle) -> string {
@@ -41,14 +40,10 @@ struct _R {
   func file(bundle: Foundation.Bundle) -> file {
     .init(bundle: bundle)
   }
-  func nib(bundle: Foundation.Bundle) -> nib {
-    .init(bundle: bundle)
-  }
   func storyboard(bundle: Foundation.Bundle) -> storyboard {
     .init(bundle: bundle)
   }
   func validate() throws {
-    try self.nib.validate()
     try self.storyboard.validate()
   }
 
@@ -98,7 +93,7 @@ struct _R {
       var nsPhotoLibraryAddUsageDescription: RswiftResources.StringResource { .init(key: "NSPhotoLibraryAddUsageDescription", tableName: "InfoPlist", source: source, developmentValue: "This allows the app to save images to Photos.", comment: nil) }
     }
 
-    /// This `_R.string.localizeString` struct is generated, and contains static references to 45 localization keys.
+    /// This `_R.string.localizeString` struct is generated, and contains static references to 113 localization keys.
     struct localizeString {
       let source: RswiftResources.StringResource.Source
 
@@ -361,6 +356,41 @@ struct _R {
       /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
       var informationListToioUpdateTitle: RswiftResources.StringResource { .init(key: "information.list.toioUpdate.title", tableName: "Localize.string", source: source, developmentValue: "toio Update App", comment: nil) }
 
+      /// en translation: Cube battery
+      ///
+      /// Key: mode.battery
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var modeBattery: RswiftResources.StringResource { .init(key: "mode.battery", tableName: "Localize.string", source: source, developmentValue: "Cube battery", comment: nil) }
+
+      /// en translation: Free Run
+      ///
+      /// Key: mode.freeRun
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var modeFreeRun: RswiftResources.StringResource { .init(key: "mode.freeRun", tableName: "Localize.string", source: source, developmentValue: "Free Run", comment: nil) }
+
+      /// en translation: Drive freely with the D-pad or a game controller
+      ///
+      /// Key: mode.freeRun.description
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var modeFreeRunDescription: RswiftResources.StringResource { .init(key: "mode.freeRun.description", tableName: "Localize.string", source: source, developmentValue: "Drive freely with the D-pad or a game controller", comment: nil) }
+
+      /// en translation: Snap blocks together to program its moves
+      ///
+      /// Key: mode.programming.description
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var modeProgrammingDescription: RswiftResources.StringResource { .init(key: "mode.programming.description", tableName: "Localize.string", source: source, developmentValue: "Snap blocks together to program its moves", comment: nil) }
+
+      /// en translation: Choose how to play
+      ///
+      /// Key: mode.title
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var modeTitle: RswiftResources.StringResource { .init(key: "mode.title", tableName: "Localize.string", source: source, developmentValue: "Choose how to play", comment: nil) }
+
       /// en translation: toio
       ///
       /// Key: navigation.abountToio
@@ -396,6 +426,447 @@ struct _R {
       /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
       var navigationbarConnection: RswiftResources.StringResource { .init(key: "navigationbar.connection", tableName: "Localize.string", source: source, developmentValue: "Connect to cube", comment: nil) }
 
+      /// en translation: Forever
+      ///
+      /// Key: programming.block.forever
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockForever: RswiftResources.StringResource { .init(key: "programming.block.forever", tableName: "Localize.string", source: source, developmentValue: "Forever", comment: nil) }
+
+      /// en translation: If {event}
+      ///
+      /// Key: programming.block.if
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockIf: RswiftResources.StringResource { .init(key: "programming.block.if", tableName: "Localize.string", source: source, developmentValue: "If {event}", comment: nil) }
+
+      /// en translation: Set light to {color}
+      ///
+      /// Key: programming.block.light
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockLight: RswiftResources.StringResource { .init(key: "programming.block.light", tableName: "Localize.string", source: source, developmentValue: "Set light to {color}", comment: nil) }
+
+      /// en translation: Turn light off
+      ///
+      /// Key: programming.block.lightOff
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockLightOff: RswiftResources.StringResource { .init(key: "programming.block.lightOff", tableName: "Localize.string", source: source, developmentValue: "Turn light off", comment: nil) }
+
+      /// en translation: {dir} for {sec} sec at speed {speed}
+      ///
+      /// Key: programming.block.move
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockMove: RswiftResources.StringResource { .init(key: "programming.block.move", tableName: "Localize.string", source: source, developmentValue: "{dir} for {sec} sec at speed {speed}", comment: nil) }
+
+      /// en translation: Keep {dir} at speed {speed}
+      ///
+      /// Key: programming.block.moveForever
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockMoveForever: RswiftResources.StringResource { .init(key: "programming.block.moveForever", tableName: "Localize.string", source: source, developmentValue: "Keep {dir} at speed {speed}", comment: nil) }
+
+      /// en translation: Play {note} for {sec} sec
+      ///
+      /// Key: programming.block.note
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockNote: RswiftResources.StringResource { .init(key: "programming.block.note", tableName: "Localize.string", source: source, developmentValue: "Play {note} for {sec} sec", comment: nil) }
+
+      /// en translation: Repeat {count} times
+      ///
+      /// Key: programming.block.repeat
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockRepeat: RswiftResources.StringResource { .init(key: "programming.block.repeat", tableName: "Localize.string", source: source, developmentValue: "Repeat {count} times", comment: nil) }
+
+      /// en translation: Play sound {sound}
+      ///
+      /// Key: programming.block.sound
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockSound: RswiftResources.StringResource { .init(key: "programming.block.sound", tableName: "Localize.string", source: source, developmentValue: "Play sound {sound}", comment: nil) }
+
+      /// en translation: Stop
+      ///
+      /// Key: programming.block.stop
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockStop: RswiftResources.StringResource { .init(key: "programming.block.stop", tableName: "Localize.string", source: source, developmentValue: "Stop", comment: nil) }
+
+      /// en translation: Stop for {sec} sec
+      ///
+      /// Key: programming.block.stopFor
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockStopFor: RswiftResources.StringResource { .init(key: "programming.block.stopFor", tableName: "Localize.string", source: source, developmentValue: "Stop for {sec} sec", comment: nil) }
+
+      /// en translation: Do at the same time
+      ///
+      /// Key: programming.block.together
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockTogether: RswiftResources.StringResource { .init(key: "programming.block.together", tableName: "Localize.string", source: source, developmentValue: "Do at the same time", comment: nil) }
+
+      /// en translation: Wait {sec} sec
+      ///
+      /// Key: programming.block.wait
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockWait: RswiftResources.StringResource { .init(key: "programming.block.wait", tableName: "Localize.string", source: source, developmentValue: "Wait {sec} sec", comment: nil) }
+
+      /// en translation: Wait until {event}
+      ///
+      /// Key: programming.block.waitUntil
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingBlockWaitUntil: RswiftResources.StringResource { .init(key: "programming.block.waitUntil", tableName: "Localize.string", source: source, developmentValue: "Wait until {event}", comment: nil) }
+
+      /// en translation: Cancel
+      ///
+      /// Key: programming.cancel
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingCancel: RswiftResources.StringResource { .init(key: "programming.cancel", tableName: "Localize.string", source: source, developmentValue: "Cancel", comment: nil) }
+
+      /// en translation: Control
+      ///
+      /// Key: programming.category.control
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingCategoryControl: RswiftResources.StringResource { .init(key: "programming.category.control", tableName: "Localize.string", source: source, developmentValue: "Control", comment: nil) }
+
+      /// en translation: Light
+      ///
+      /// Key: programming.category.light
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingCategoryLight: RswiftResources.StringResource { .init(key: "programming.category.light", tableName: "Localize.string", source: source, developmentValue: "Light", comment: nil) }
+
+      /// en translation: Motion
+      ///
+      /// Key: programming.category.motion
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingCategoryMotion: RswiftResources.StringResource { .init(key: "programming.category.motion", tableName: "Localize.string", source: source, developmentValue: "Motion", comment: nil) }
+
+      /// en translation: Sensors
+      ///
+      /// Key: programming.category.sensor
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingCategorySensor: RswiftResources.StringResource { .init(key: "programming.category.sensor", tableName: "Localize.string", source: source, developmentValue: "Sensors", comment: nil) }
+
+      /// en translation: Sound
+      ///
+      /// Key: programming.category.sound
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingCategorySound: RswiftResources.StringResource { .init(key: "programming.category.sound", tableName: "Localize.string", source: source, developmentValue: "Sound", comment: nil) }
+
+      /// en translation: Clear all
+      ///
+      /// Key: programming.clear
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingClear: RswiftResources.StringResource { .init(key: "programming.clear", tableName: "Localize.string", source: source, developmentValue: "Clear all", comment: nil) }
+
+      /// en translation: Delete the whole program?
+      ///
+      /// Key: programming.clear.confirm
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingClearConfirm: RswiftResources.StringResource { .init(key: "programming.clear.confirm", tableName: "Localize.string", source: source, developmentValue: "Delete the whole program?", comment: nil) }
+
+      /// en translation: blue
+      ///
+      /// Key: programming.color.blue
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingColorBlue: RswiftResources.StringResource { .init(key: "programming.color.blue", tableName: "Localize.string", source: source, developmentValue: "blue", comment: nil) }
+
+      /// en translation: light blue
+      ///
+      /// Key: programming.color.cyan
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingColorCyan: RswiftResources.StringResource { .init(key: "programming.color.cyan", tableName: "Localize.string", source: source, developmentValue: "light blue", comment: nil) }
+
+      /// en translation: green
+      ///
+      /// Key: programming.color.green
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingColorGreen: RswiftResources.StringResource { .init(key: "programming.color.green", tableName: "Localize.string", source: source, developmentValue: "green", comment: nil) }
+
+      /// en translation: orange
+      ///
+      /// Key: programming.color.orange
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingColorOrange: RswiftResources.StringResource { .init(key: "programming.color.orange", tableName: "Localize.string", source: source, developmentValue: "orange", comment: nil) }
+
+      /// en translation: purple
+      ///
+      /// Key: programming.color.purple
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingColorPurple: RswiftResources.StringResource { .init(key: "programming.color.purple", tableName: "Localize.string", source: source, developmentValue: "purple", comment: nil) }
+
+      /// en translation: red
+      ///
+      /// Key: programming.color.red
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingColorRed: RswiftResources.StringResource { .init(key: "programming.color.red", tableName: "Localize.string", source: source, developmentValue: "red", comment: nil) }
+
+      /// en translation: white
+      ///
+      /// Key: programming.color.white
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingColorWhite: RswiftResources.StringResource { .init(key: "programming.color.white", tableName: "Localize.string", source: source, developmentValue: "white", comment: nil) }
+
+      /// en translation: yellow
+      ///
+      /// Key: programming.color.yellow
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingColorYellow: RswiftResources.StringResource { .init(key: "programming.color.yellow", tableName: "Localize.string", source: source, developmentValue: "yellow", comment: nil) }
+
+      /// en translation: Delete
+      ///
+      /// Key: programming.delete
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingDelete: RswiftResources.StringResource { .init(key: "programming.delete", tableName: "Localize.string", source: source, developmentValue: "Delete", comment: nil) }
+
+      /// en translation: Backward
+      ///
+      /// Key: programming.direction.backward
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingDirectionBackward: RswiftResources.StringResource { .init(key: "programming.direction.backward", tableName: "Localize.string", source: source, developmentValue: "Backward", comment: nil) }
+
+      /// en translation: Forward
+      ///
+      /// Key: programming.direction.forward
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingDirectionForward: RswiftResources.StringResource { .init(key: "programming.direction.forward", tableName: "Localize.string", source: source, developmentValue: "Forward", comment: nil) }
+
+      /// en translation: Turn left
+      ///
+      /// Key: programming.direction.turnLeft
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingDirectionTurnLeft: RswiftResources.StringResource { .init(key: "programming.direction.turnLeft", tableName: "Localize.string", source: source, developmentValue: "Turn left", comment: nil) }
+
+      /// en translation: Turn right
+      ///
+      /// Key: programming.direction.turnRight
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingDirectionTurnRight: RswiftResources.StringResource { .init(key: "programming.direction.turnRight", tableName: "Localize.string", source: source, developmentValue: "Turn right", comment: nil) }
+
+      /// en translation: Duplicate
+      ///
+      /// Key: programming.duplicate
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingDuplicate: RswiftResources.StringResource { .init(key: "programming.duplicate", tableName: "Localize.string", source: source, developmentValue: "Duplicate", comment: nil) }
+
+      /// en translation: Tap a block on the left or drag it here
+      ///
+      /// Key: programming.empty
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingEmpty: RswiftResources.StringResource { .init(key: "programming.empty", tableName: "Localize.string", source: source, developmentValue: "Tap a block on the left or drag it here", comment: nil) }
+
+      /// en translation: button pressed
+      ///
+      /// Key: programming.event.button
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingEventButton: RswiftResources.StringResource { .init(key: "programming.event.button", tableName: "Localize.string", source: source, developmentValue: "button pressed", comment: nil) }
+
+      /// en translation: bumped
+      ///
+      /// Key: programming.event.collision
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingEventCollision: RswiftResources.StringResource { .init(key: "programming.event.collision", tableName: "Localize.string", source: source, developmentValue: "bumped", comment: nil) }
+
+      /// en translation: double-tapped
+      ///
+      /// Key: programming.event.doubleTap
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingEventDoubleTap: RswiftResources.StringResource { .init(key: "programming.event.doubleTap", tableName: "Localize.string", source: source, developmentValue: "double-tapped", comment: nil) }
+
+      /// en translation: shaken
+      ///
+      /// Key: programming.event.shake
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingEventShake: RswiftResources.StringResource { .init(key: "programming.event.shake", tableName: "Localize.string", source: source, developmentValue: "shaken", comment: nil) }
+
+      /// en translation: When started
+      ///
+      /// Key: programming.hat
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingHat: RswiftResources.StringResource { .init(key: "programming.hat", tableName: "Localize.string", source: source, developmentValue: "When started", comment: nil) }
+
+      /// en translation: button is pressed
+      ///
+      /// Key: programming.ifEvent.button
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingIfEventButton: RswiftResources.StringResource { .init(key: "programming.ifEvent.button", tableName: "Localize.string", source: source, developmentValue: "button is pressed", comment: nil) }
+
+      /// en translation: bumped
+      ///
+      /// Key: programming.ifEvent.collision
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingIfEventCollision: RswiftResources.StringResource { .init(key: "programming.ifEvent.collision", tableName: "Localize.string", source: source, developmentValue: "bumped", comment: nil) }
+
+      /// en translation: double-tapped
+      ///
+      /// Key: programming.ifEvent.doubleTap
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingIfEventDoubleTap: RswiftResources.StringResource { .init(key: "programming.ifEvent.doubleTap", tableName: "Localize.string", source: source, developmentValue: "double-tapped", comment: nil) }
+
+      /// en translation: shaken
+      ///
+      /// Key: programming.ifEvent.shake
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingIfEventShake: RswiftResources.StringResource { .init(key: "programming.ifEvent.shake", tableName: "Localize.string", source: source, developmentValue: "shaken", comment: nil) }
+
+      /// en translation: C,D,E,F,G,A,B,high C
+      ///
+      /// Key: programming.notes
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingNotes: RswiftResources.StringResource { .init(key: "programming.notes", tableName: "Localize.string", source: source, developmentValue: "C,D,E,F,G,A,B,high C", comment: nil) }
+
+      /// en translation: Open
+      ///
+      /// Key: programming.open
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingOpen: RswiftResources.StringResource { .init(key: "programming.open", tableName: "Localize.string", source: source, developmentValue: "Open", comment: nil) }
+
+      /// en translation: The current program isn't saved. Opening another one will replace it. Continue?
+      ///
+      /// Key: programming.open.confirm
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingOpenConfirm: RswiftResources.StringResource { .init(key: "programming.open.confirm", tableName: "Localize.string", source: source, developmentValue: "The current program isn't saved. Opening another one will replace it. Continue?", comment: nil) }
+
+      /// en translation: Save
+      ///
+      /// Key: programming.save
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingSave: RswiftResources.StringResource { .init(key: "programming.save", tableName: "Localize.string", source: source, developmentValue: "Save", comment: nil) }
+
+      /// en translation: Program %d
+      ///
+      /// Key: programming.save.defaultName
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingSaveDefaultName: RswiftResources.StringResource1<Int> { .init(key: "programming.save.defaultName", tableName: "Localize.string", source: source, developmentValue: "Program %d", comment: nil) }
+
+      /// en translation: Saved
+      ///
+      /// Key: programming.save.done
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingSaveDone: RswiftResources.StringResource { .init(key: "programming.save.done", tableName: "Localize.string", source: source, developmentValue: "Saved", comment: nil) }
+
+      /// en translation: Save as new
+      ///
+      /// Key: programming.save.new
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingSaveNew: RswiftResources.StringResource { .init(key: "programming.save.new", tableName: "Localize.string", source: source, developmentValue: "Save as new", comment: nil) }
+
+      /// en translation: Save
+      ///
+      /// Key: programming.save.overwrite
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingSaveOverwrite: RswiftResources.StringResource { .init(key: "programming.save.overwrite", tableName: "Localize.string", source: source, developmentValue: "Save", comment: nil) }
+
+      /// en translation: Program name
+      ///
+      /// Key: programming.save.placeholder
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingSavePlaceholder: RswiftResources.StringResource { .init(key: "programming.save.placeholder", tableName: "Localize.string", source: source, developmentValue: "Program name", comment: nil) }
+
+      /// en translation: Save as
+      ///
+      /// Key: programming.save.title
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingSaveTitle: RswiftResources.StringResource { .init(key: "programming.save.title", tableName: "Localize.string", source: source, developmentValue: "Save as", comment: nil) }
+
+      /// en translation: %d blocks
+      ///
+      /// Key: programming.saved.blocks
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingSavedBlocks: RswiftResources.StringResource1<Int> { .init(key: "programming.saved.blocks", tableName: "Localize.string", source: source, developmentValue: "%d blocks", comment: nil) }
+
+      /// en translation: No saved programs yet
+      ///
+      /// Key: programming.saved.empty
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingSavedEmpty: RswiftResources.StringResource { .init(key: "programming.saved.empty", tableName: "Localize.string", source: source, developmentValue: "No saved programs yet", comment: nil) }
+
+      /// en translation: Saved programs
+      ///
+      /// Key: programming.saved.title
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingSavedTitle: RswiftResources.StringResource { .init(key: "programming.saved.title", tableName: "Localize.string", source: source, developmentValue: "Saved programs", comment: nil) }
+
+      /// en translation: Start
+      ///
+      /// Key: programming.start
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingStart: RswiftResources.StringResource { .init(key: "programming.start", tableName: "Localize.string", source: source, developmentValue: "Start", comment: nil) }
+
+      /// en translation: Stop
+      ///
+      /// Key: programming.stop
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingStop: RswiftResources.StringResource { .init(key: "programming.stop", tableName: "Localize.string", source: source, developmentValue: "Stop", comment: nil) }
+
+      /// en translation: Programming
+      ///
+      /// Key: programming.title
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingTitle: RswiftResources.StringResource { .init(key: "programming.title", tableName: "Localize.string", source: source, developmentValue: "Programming", comment: nil) }
+
+      /// en translation: "Do at the same time" can hold one movement, one light and one sound
+      ///
+      /// Key: programming.togetherLimit
+      ///
+      /// Locales: af, bg, ca, cs, da, de, el, en, es, es-419, et, fi, fil, fr, gl, hr, hu, id, is, it, ja, ko, lt, lv, ms, nb, nl, pl, pt-BR, pt-PT, ro, ru, sk, sl, sr-Latn, sv, sw, tr, uk, vi, zh-Hans, zh-Hant
+      var programmingTogetherLimit: RswiftResources.StringResource { .init(key: "programming.togetherLimit", tableName: "Localize.string", source: source, developmentValue: "\"Do at the same time\" can hold one movement, one light and one sound", comment: nil) }
+
       /// en translation: Save settings
       ///
       /// Key: setting.button.title
@@ -427,12 +898,9 @@ struct _R {
     var background: RswiftResources.ColorResource { .init(name: "Background", path: [], bundle: bundle) }
   }
 
-  /// This `_R.image` struct is generated, and contains static references to 6 images.
+  /// This `_R.image` struct is generated, and contains static references to 5 images.
   struct image {
     let bundle: Foundation.Bundle
-
-    /// Image `appControllerIcon`.
-    var appControllerIcon: RswiftResources.ImageResource { .init(name: "appControllerIcon", path: [], bundle: bundle, locale: nil, onDemandResourceTags: nil) }
 
     /// Image `controllerOFF`.
     var controllerOFF: RswiftResources.ImageResource { .init(name: "controllerOFF", path: [], bundle: bundle, locale: nil, onDemandResourceTags: nil) }
@@ -507,19 +975,6 @@ struct _R {
 
     /// Resource file `Settings.bundle`.
     var settingsBundle: RswiftResources.FileResource { .init(name: "Settings", pathExtension: "bundle", bundle: bundle, locale: LocaleReference.none) }
-  }
-
-  /// This `_R.nib` struct is generated, and contains static references to 1 nibs.
-  struct nib {
-    let bundle: Foundation.Bundle
-
-    /// Nib `DualshockViewController`.
-    var dualshockViewController: RswiftResources.NibReference<UIKit.UIView> { .init(name: "DualshockViewController", bundle: bundle) }
-
-    func validate() throws {
-      if UIKit.UIImage(named: "appControllerIcon", in: bundle, compatibleWith: nil) == nil { throw RswiftResources.ValidationError("[R.swift] Image named 'appControllerIcon' is used in nib 'DualshockViewController', but couldn't be loaded.") }
-      if UIKit.UIImage(named: "gameController", in: bundle, compatibleWith: nil) == nil { throw RswiftResources.ValidationError("[R.swift] Image named 'gameController' is used in nib 'DualshockViewController', but couldn't be loaded.") }
-    }
   }
 
   /// This `_R.storyboard` struct is generated, and contains static references to 2 storyboards.

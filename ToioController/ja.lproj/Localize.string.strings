@@ -68,3 +68,81 @@
 "controller.action.zigzag" = "ジグザグ";
 "common.back" = "戻る";
 "information.list.toioUpdate.button" = "入手";
+
+//Programming
+"programming.title" = "プログラミング";
+"programming.start" = "スタート";
+"programming.stop" = "ストップ";
+"programming.clear" = "すべて消す";
+"programming.clear.confirm" = "プログラムをすべて消しますか？";
+"programming.cancel" = "キャンセル";
+"programming.empty" = "左のブロックをタップするか、ここへドラッグして並べよう";
+"programming.hat" = "スタートしたとき";
+"programming.delete" = "削除";
+"programming.duplicate" = "複製";
+"programming.category.motion" = "動き";
+"programming.category.light" = "ライト";
+"programming.category.sound" = "音";
+"programming.category.control" = "制御";
+"programming.category.sensor" = "センサー";
+"programming.block.move" = "{dir} {sec}秒 はやさ{speed}";
+"programming.block.moveForever" = "{dir}し続ける はやさ{speed}";
+"programming.block.stop" = "止まる";
+"programming.block.light" = "ライトを{color}にする";
+"programming.block.lightOff" = "ライトを消す";
+"programming.block.sound" = "効果音{sound}を鳴らす";
+"programming.block.note" = "{note}を{sec}秒鳴らす";
+"programming.block.wait" = "{sec}秒待つ";
+"programming.block.waitUntil" = "{event}まで待つ";
+"programming.block.repeat" = "{count}回くりかえす";
+"programming.block.forever" = "ずっとくりかえす";
+"programming.direction.forward" = "前進";
+"programming.direction.backward" = "後退";
+"programming.direction.turnRight" = "右回転";
+"programming.direction.turnLeft" = "左回転";
+"programming.color.red" = "赤";
+"programming.color.orange" = "オレンジ";
+"programming.color.yellow" = "黄";
+"programming.color.green" = "緑";
+"programming.color.cyan" = "水色";
+"programming.color.blue" = "青";
+"programming.color.purple" = "紫";
+"programming.color.white" = "白";
+"programming.notes" = "ド,レ,ミ,ファ,ソ,ラ,シ,高いド";
+"programming.event.button" = "ボタンが押される";
+"programming.event.doubleTap" = "ダブルタップされる";
+"programming.event.collision" = "ぶつかる";
+"programming.event.shake" = "振られる";
+
+//ModeSelect
+"mode.title" = "あそびかたを選ぶ";
+"mode.freeRun" = "フリーラン";
+"mode.freeRun.description" = "十字キーやゲームコントローラで自由に動かす";
+"mode.programming.description" = "ブロックを並べて、動きをプログラムする";
+"mode.battery" = "cubeの電池残量";
+
+//Programming (parallel / if)
+"programming.block.together" = "同時にやる";
+"programming.block.if" = "もし{event}";
+"programming.ifEvent.button" = "ボタンが押されたら";
+"programming.ifEvent.doubleTap" = "ダブルタップされたら";
+"programming.ifEvent.collision" = "ぶつかったら";
+"programming.ifEvent.shake" = "振られたら";
+
+//Programming (save / open)
+"programming.open" = "開く";
+"programming.save" = "保存";
+"programming.save.title" = "名前を付けて保存";
+"programming.save.placeholder" = "プログラムの名前";
+"programming.save.overwrite" = "上書き保存";
+"programming.save.new" = "新しく保存";
+"programming.save.done" = "保存しました";
+"programming.save.defaultName" = "プログラム %d";
+"programming.saved.title" = "保存したプログラム";
+"programming.saved.empty" = "まだ保存したプログラムはありません";
+"programming.saved.blocks" = "ブロック %d 個";
+"programming.open.confirm" = "今のプログラムは保存されていません。開くと消えてしまいますが、よいですか？";
+
+"programming.togetherLimit" = "「同時にやる」には、動き・ライト・音をそれぞれ1つずつ入れられます";
+
+"programming.block.stopFor" = "{sec}秒止まる";

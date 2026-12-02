@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Zikzak";
 "common.back" = "Geri";
 "information.list.toioUpdate.button" = "İndir";
+
+//Programming
+"programming.title" = "Programlama";
+"programming.start" = "Başlat";
+"programming.stop" = "Durdur";
+"programming.clear" = "Tümünü sil";
+"programming.clear.confirm" = "Programın tamamı silinsin mi?";
+"programming.cancel" = "İptal";
+"programming.empty" = "Soldaki bir bloğa dokunun veya buraya sürükleyin";
+"programming.hat" = "Başlayınca";
+"programming.delete" = "Sil";
+"programming.duplicate" = "Çoğalt";
+"programming.category.motion" = "Hareket";
+"programming.category.light" = "Işık";
+"programming.category.sound" = "Ses";
+"programming.category.control" = "Kontrol";
+"programming.category.sensor" = "Sensörler";
+"programming.block.move" = "{dir}: {sec} sn, hız {speed}";
+"programming.block.moveForever" = "{dir}: sürekli, hız {speed}";
+"programming.block.stop" = "Dur";
+"programming.block.light" = "Işığı {color} yap";
+"programming.block.lightOff" = "Işığı kapat";
+"programming.block.sound" = "{sound} numaralı sesi çal";
+"programming.block.note" = "{note} notasını {sec} sn çal";
+"programming.block.wait" = "{sec} sn bekle";
+"programming.block.waitUntil" = "{event} kadar bekle";
+"programming.block.repeat" = "{count} kez tekrarla";
+"programming.block.forever" = "Sürekli tekrarla";
+"programming.direction.forward" = "İleri git";
+"programming.direction.backward" = "Geri git";
+"programming.direction.turnRight" = "Sağa dön";
+"programming.direction.turnLeft" = "Sola dön";
+"programming.color.red" = "kırmızı";
+"programming.color.orange" = "turuncu";
+"programming.color.yellow" = "sarı";
+"programming.color.green" = "yeşil";
+"programming.color.cyan" = "açık mavi";
+"programming.color.blue" = "mavi";
+"programming.color.purple" = "mor";
+"programming.color.white" = "beyaz";
+"programming.notes" = "Do,Re,Mi,Fa,Sol,La,Si,İnce Do";
+"programming.event.button" = "düğmeye basılana";
+"programming.event.doubleTap" = "çift dokunulana";
+"programming.event.collision" = "çarpana";
+"programming.event.shake" = "sallanana";
+
+//ModeSelect
+"mode.title" = "Nasıl oynayacağınızı seçin";
+"mode.freeRun" = "Serbest Sürüş";
+"mode.freeRun.description" = "Yön tuşları veya kumandayla serbestçe sürün";
+"mode.programming.description" = "Blokları birleştirip hareketleri programlayın";
+"mode.battery" = "Küp pili";
+
+//Programming (parallel / if)
+"programming.block.together" = "Aynı anda yap";
+"programming.block.if" = "Eğer {event}";
+"programming.ifEvent.button" = "düğmeye basılırsa";
+"programming.ifEvent.doubleTap" = "çift dokunulursa";
+"programming.ifEvent.collision" = "çarparsa";
+"programming.ifEvent.shake" = "sallanırsa";
+
+//Programming (save / open)
+"programming.open" = "Aç";
+"programming.save" = "Kaydet";
+"programming.save.title" = "Farklı kaydet";
+"programming.save.placeholder" = "Program adı";
+"programming.save.overwrite" = "Kaydet";
+"programming.save.new" = "Yeni olarak kaydet";
+"programming.save.done" = "Kaydedildi";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Kaydedilen programlar";
+"programming.saved.empty" = "Henüz kaydedilmiş program yok";
+"programming.saved.blocks" = "Blok: %d";
+"programming.open.confirm" = "Mevcut program kaydedilmedi. Başka bir program açarsanız bunun yerini alır. Devam edilsin mi?";
+
+"programming.togetherLimit" = "“Aynı anda yap” bloğuna bir hareket, bir ışık ve bir ses konabilir";
+
+"programming.block.stopFor" = "{sec} sn dur";

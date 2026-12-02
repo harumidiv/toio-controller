@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Zigzag";
 "common.back" = "Indietro";
 "information.list.toioUpdate.button" = "Ottieni";
+
+//Programming
+"programming.title" = "Programmazione";
+"programming.start" = "Avvia";
+"programming.stop" = "Ferma";
+"programming.clear" = "Cancella tutto";
+"programming.clear.confirm" = "Cancellare tutto il programma?";
+"programming.cancel" = "Annulla";
+"programming.empty" = "Tocca un blocco a sinistra o trascinalo qui";
+"programming.hat" = "Quando si avvia";
+"programming.delete" = "Elimina";
+"programming.duplicate" = "Duplica";
+"programming.category.motion" = "Movimento";
+"programming.category.light" = "Luce";
+"programming.category.sound" = "Suono";
+"programming.category.control" = "Controllo";
+"programming.category.sensor" = "Sensori";
+"programming.block.move" = "{dir} per {sec} s a velocità {speed}";
+"programming.block.moveForever" = "{dir} senza fermarti a velocità {speed}";
+"programming.block.stop" = "Fermati";
+"programming.block.light" = "Accendi luce {color}";
+"programming.block.lightOff" = "Spegni la luce";
+"programming.block.sound" = "Riproduci suono {sound}";
+"programming.block.note" = "Suona {note} per {sec} s";
+"programming.block.wait" = "Aspetta {sec} s";
+"programming.block.waitUntil" = "Aspetta {event}";
+"programming.block.repeat" = "Ripeti {count} volte";
+"programming.block.forever" = "Ripeti per sempre";
+"programming.direction.forward" = "Avanti";
+"programming.direction.backward" = "Indietro";
+"programming.direction.turnRight" = "Gira a destra";
+"programming.direction.turnLeft" = "Gira a sinistra";
+"programming.color.red" = "rossa";
+"programming.color.orange" = "arancione";
+"programming.color.yellow" = "gialla";
+"programming.color.green" = "verde";
+"programming.color.cyan" = "azzurra";
+"programming.color.blue" = "blu";
+"programming.color.purple" = "viola";
+"programming.color.white" = "bianca";
+"programming.notes" = "Do,Re,Mi,Fa,Sol,La,Si,Do acuto";
+"programming.event.button" = "la pressione del pulsante";
+"programming.event.doubleTap" = "un doppio tocco";
+"programming.event.collision" = "un urto";
+"programming.event.shake" = "uno scossone";
+
+//ModeSelect
+"mode.title" = "Scegli come giocare";
+"mode.freeRun" = "Guida libera";
+"mode.freeRun.description" = "Guida libera con la croce o un controller";
+"mode.programming.description" = "Unisci i blocchi per programmare i movimenti";
+"mode.battery" = "Batteria del cubo";
+
+//Programming (parallel / if)
+"programming.block.together" = "Fai insieme";
+"programming.block.if" = "Se {event}";
+"programming.ifEvent.button" = "viene premuto il pulsante";
+"programming.ifEvent.doubleTap" = "riceve un doppio tocco";
+"programming.ifEvent.collision" = "urta qualcosa";
+"programming.ifEvent.shake" = "viene scosso";
+
+//Programming (save / open)
+"programming.open" = "Apri";
+"programming.save" = "Salva";
+"programming.save.title" = "Salva con nome";
+"programming.save.placeholder" = "Nome del programma";
+"programming.save.overwrite" = "Salva";
+"programming.save.new" = "Salva come nuovo";
+"programming.save.done" = "Salvato";
+"programming.save.defaultName" = "Programma %d";
+"programming.saved.title" = "Programmi salvati";
+"programming.saved.empty" = "Ancora nessun programma salvato";
+"programming.saved.blocks" = "Blocchi: %d";
+"programming.open.confirm" = "Il programma attuale non è salvato. Aprendone un altro verrà sostituito. Continuare?";
+
+"programming.togetherLimit" = "«Fai insieme» può contenere un movimento, una luce e un suono";
+
+"programming.block.stopFor" = "Fermati per {sec} s";

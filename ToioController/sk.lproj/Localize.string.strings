@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Cikcak";
 "common.back" = "Späť";
 "information.list.toioUpdate.button" = "Získať";
+
+//Programming
+"programming.title" = "Programovanie";
+"programming.start" = "Štart";
+"programming.stop" = "Stop";
+"programming.clear" = "Vymazať všetko";
+"programming.clear.confirm" = "Vymazať celý program?";
+"programming.cancel" = "Zrušiť";
+"programming.empty" = "Ťuknite na blok vľavo alebo ho presuňte sem";
+"programming.hat" = "Po spustení";
+"programming.delete" = "Vymazať";
+"programming.duplicate" = "Duplikovať";
+"programming.category.motion" = "Pohyb";
+"programming.category.light" = "Svetlo";
+"programming.category.sound" = "Zvuk";
+"programming.category.control" = "Ovládanie";
+"programming.category.sensor" = "Senzory";
+"programming.block.move" = "{dir} {sec} s rýchlosťou {speed}";
+"programming.block.moveForever" = "{dir} bez zastavenia rýchlosťou {speed}";
+"programming.block.stop" = "Zastaviť";
+"programming.block.light" = "Zapnúť {color} svetlo";
+"programming.block.lightOff" = "Zhasnúť svetlo";
+"programming.block.sound" = "Prehrať zvuk {sound}";
+"programming.block.note" = "Hrať {note} {sec} s";
+"programming.block.wait" = "Čakať {sec} s";
+"programming.block.waitUntil" = "Čakať, kým {event}";
+"programming.block.repeat" = "Opakovať {count}-krát";
+"programming.block.forever" = "Opakovať stále";
+"programming.direction.forward" = "Dopredu";
+"programming.direction.backward" = "Dozadu";
+"programming.direction.turnRight" = "Otočiť doprava";
+"programming.direction.turnLeft" = "Otočiť doľava";
+"programming.color.red" = "červené";
+"programming.color.orange" = "oranžové";
+"programming.color.yellow" = "žlté";
+"programming.color.green" = "zelené";
+"programming.color.cyan" = "svetlomodré";
+"programming.color.blue" = "modré";
+"programming.color.purple" = "fialové";
+"programming.color.white" = "biele";
+"programming.notes" = "C,D,E,F,G,A,H,vysoké C";
+"programming.event.button" = "sa nestlačí tlačidlo";
+"programming.event.doubleTap" = "sa dvakrát neťukne";
+"programming.event.collision" = "nenarazí";
+"programming.event.shake" = "sa nezatrasie";
+
+//ModeSelect
+"mode.title" = "Vyberte, ako sa hrať";
+"mode.freeRun" = "Voľná jazda";
+"mode.freeRun.description" = "Jazdite voľne šípkami alebo ovládačom";
+"mode.programming.description" = "Poskladajte bloky a naprogramujte pohyby";
+"mode.battery" = "Batéria kocky";
+
+//Programming (parallel / if)
+"programming.block.together" = "Urobiť naraz";
+"programming.block.if" = "Ak {event}";
+"programming.ifEvent.button" = "sa stlačí tlačidlo";
+"programming.ifEvent.doubleTap" = "sa dvakrát ťukne";
+"programming.ifEvent.collision" = "narazí";
+"programming.ifEvent.shake" = "sa zatrasie";
+
+//Programming (save / open)
+"programming.open" = "Otvoriť";
+"programming.save" = "Uložiť";
+"programming.save.title" = "Uložiť ako";
+"programming.save.placeholder" = "Názov programu";
+"programming.save.overwrite" = "Uložiť";
+"programming.save.new" = "Uložiť ako nový";
+"programming.save.done" = "Uložené";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Uložené programy";
+"programming.saved.empty" = "Zatiaľ žiadne uložené programy";
+"programming.saved.blocks" = "Bloky: %d";
+"programming.open.confirm" = "Aktuálny program nie je uložený. Otvorením iného bude nahradený. Pokračovať?";
+
+"programming.togetherLimit" = "Do „Urobiť naraz“ sa zmestí jeden pohyb, jedno svetlo a jeden zvuk";
+
+"programming.block.stopFor" = "Zastaviť na {sec} s";

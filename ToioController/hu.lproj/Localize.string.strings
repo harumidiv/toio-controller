@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Cikkcakk";
 "common.back" = "Vissza";
 "information.list.toioUpdate.button" = "Letöltés";
+
+//Programming
+"programming.title" = "Programozás";
+"programming.start" = "Indítás";
+"programming.stop" = "Leállítás";
+"programming.clear" = "Összes törlése";
+"programming.clear.confirm" = "Törlöd az egész programot?";
+"programming.cancel" = "Mégse";
+"programming.empty" = "Koppints egy blokkra bal oldalt, vagy húzd ide";
+"programming.hat" = "Indításkor";
+"programming.delete" = "Törlés";
+"programming.duplicate" = "Másolás";
+"programming.category.motion" = "Mozgás";
+"programming.category.light" = "Fény";
+"programming.category.sound" = "Hang";
+"programming.category.control" = "Vezérlés";
+"programming.category.sensor" = "Érzékelők";
+"programming.block.move" = "{dir} {sec} mp-ig, {speed} sebességgel";
+"programming.block.moveForever" = "{dir} folyamatosan, {speed} sebességgel";
+"programming.block.stop" = "Állj meg";
+"programming.block.light" = "Világíts {color}";
+"programming.block.lightOff" = "Kapcsold le a fényt";
+"programming.block.sound" = "Hang lejátszása: {sound}";
+"programming.block.note" = "Játszd: {note}, {sec} mp-ig";
+"programming.block.wait" = "Várj {sec} mp-t";
+"programming.block.waitUntil" = "Várj, amíg {event}";
+"programming.block.repeat" = "Ismételd {count} alkalommal";
+"programming.block.forever" = "Ismételd örökké";
+"programming.direction.forward" = "Előre";
+"programming.direction.backward" = "Hátra";
+"programming.direction.turnRight" = "Fordulj jobbra";
+"programming.direction.turnLeft" = "Fordulj balra";
+"programming.color.red" = "pirosan";
+"programming.color.orange" = "narancssárgán";
+"programming.color.yellow" = "sárgán";
+"programming.color.green" = "zölden";
+"programming.color.cyan" = "világoskéken";
+"programming.color.blue" = "kéken";
+"programming.color.purple" = "lilán";
+"programming.color.white" = "fehéren";
+"programming.notes" = "C,D,E,F,G,A,H,magas C";
+"programming.event.button" = "megnyomják a gombot";
+"programming.event.doubleTap" = "duplán koppintanak rá";
+"programming.event.collision" = "nekiütközik valaminek";
+"programming.event.shake" = "megrázzák";
+
+//ModeSelect
+"mode.title" = "Válaszd ki, hogyan játszol";
+"mode.freeRun" = "Szabad vezetés";
+"mode.freeRun.description" = "Vezess szabadon iránygombokkal vagy vezérlővel";
+"mode.programming.description" = "Rakd össze a blokkokat, és programozz mozgást";
+"mode.battery" = "Kocka akkumulátora";
+
+//Programming (parallel / if)
+"programming.block.together" = "Csináld egyszerre";
+"programming.block.if" = "Ha {event}";
+"programming.ifEvent.button" = "megnyomják a gombot";
+"programming.ifEvent.doubleTap" = "duplán koppintanak rá";
+"programming.ifEvent.collision" = "nekiütközik valaminek";
+"programming.ifEvent.shake" = "megrázzák";
+
+//Programming (save / open)
+"programming.open" = "Megnyitás";
+"programming.save" = "Mentés";
+"programming.save.title" = "Mentés másként";
+"programming.save.placeholder" = "Program neve";
+"programming.save.overwrite" = "Mentés";
+"programming.save.new" = "Mentés újként";
+"programming.save.done" = "Mentve";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Mentett programok";
+"programming.saved.empty" = "Még nincs mentett program";
+"programming.saved.blocks" = "Blokkok: %d";
+"programming.open.confirm" = "A jelenlegi program nincs mentve. Ha megnyitsz egy másikat, az felváltja. Folytatod?";
+
+"programming.togetherLimit" = "A „Csináld egyszerre” blokkba egy mozgás, egy fény és egy hang fér";
+
+"programming.block.stopFor" = "Állj meg {sec} mp-re";

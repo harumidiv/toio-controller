@@ -33,8 +33,8 @@ class ControlViewController: UIViewController {
     }
 
     deinit {
+        // cubeとの接続はモード選択画面が持っているので、ここでは切断しない
         zigzagTimer?.invalidate()
-        cubeModel?.peripheral.disconnect()
     }
 
     // MARK: LifeCycle
@@ -49,10 +49,6 @@ class ControlViewController: UIViewController {
                                                name: UIApplication.didEnterBackgroundNotification, object: nil)
         NotificationCenter.default.addObserver(self, selector: #selector(viewDidEnterForground(_:)),
                                                name: UIApplication.didBecomeActiveNotification,
-                                               object: nil)
-        NotificationCenter.default.addObserver(self,
-                                               selector: #selector(cubeDissconect(_:)),
-                                               name: .cubeDissconect,
                                                object: nil)
         updateControllerInfo()
     }
@@ -95,12 +91,6 @@ class ControlViewController: UIViewController {
 
     // MARK: - Event
 
-    @objc func cubeDissconect(_ notification: Notification) {
-        DispatchQueue.main.async {
-            self.navigationController?.popViewController(animated: true)
-        }
-    }
-
     @objc func viewDidEnterBackground(_ notification: Notification) {}
 
     @objc func viewDidEnterForground(_ notification: Notification) {
@@ -118,7 +108,7 @@ class ControlViewController: UIViewController {
             dualshockVC.dismissAction = { [weak self] in
                 self?.dualshock?.isOperationPossible = false
             }
-            present(dualshockVC, animated: true, completion: nil)
+            navigationController?.pushViewController(dualshockVC, animated: true)
         } else {
             showInformation(message: R.string.localizeString.controllerDialogMessage(), buttonText: R.string.localizeString.controllerDialogButtonText())
         }

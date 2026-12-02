@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Zig-zag";
 "common.back" = "Kembali";
 "information.list.toioUpdate.button" = "Unduh";
+
+//Programming
+"programming.title" = "Pemrograman";
+"programming.start" = "Mulai";
+"programming.stop" = "Berhenti";
+"programming.clear" = "Hapus semua";
+"programming.clear.confirm" = "Hapus seluruh program?";
+"programming.cancel" = "Batal";
+"programming.empty" = "Ketuk blok di kiri atau seret ke sini";
+"programming.hat" = "Saat dimulai";
+"programming.delete" = "Hapus";
+"programming.duplicate" = "Duplikat";
+"programming.category.motion" = "Gerakan";
+"programming.category.light" = "Lampu";
+"programming.category.sound" = "Suara";
+"programming.category.control" = "Kontrol";
+"programming.category.sensor" = "Sensor";
+"programming.block.move" = "{dir} {sec} dtk dengan kecepatan {speed}";
+"programming.block.moveForever" = "{dir} terus dengan kecepatan {speed}";
+"programming.block.stop" = "Berhenti";
+"programming.block.light" = "Nyalakan lampu {color}";
+"programming.block.lightOff" = "Matikan lampu";
+"programming.block.sound" = "Putar suara {sound}";
+"programming.block.note" = "Mainkan {note} selama {sec} dtk";
+"programming.block.wait" = "Tunggu {sec} dtk";
+"programming.block.waitUntil" = "Tunggu sampai {event}";
+"programming.block.repeat" = "Ulangi {count} kali";
+"programming.block.forever" = "Ulangi terus";
+"programming.direction.forward" = "Maju";
+"programming.direction.backward" = "Mundur";
+"programming.direction.turnRight" = "Belok kanan";
+"programming.direction.turnLeft" = "Belok kiri";
+"programming.color.red" = "merah";
+"programming.color.orange" = "oranye";
+"programming.color.yellow" = "kuning";
+"programming.color.green" = "hijau";
+"programming.color.cyan" = "biru muda";
+"programming.color.blue" = "biru";
+"programming.color.purple" = "ungu";
+"programming.color.white" = "putih";
+"programming.notes" = "Do,Re,Mi,Fa,Sol,La,Si,Do tinggi";
+"programming.event.button" = "tombol ditekan";
+"programming.event.doubleTap" = "diketuk dua kali";
+"programming.event.collision" = "menabrak";
+"programming.event.shake" = "diguncang";
+
+//ModeSelect
+"mode.title" = "Pilih cara bermain";
+"mode.freeRun" = "Jalan Bebas";
+"mode.freeRun.description" = "Jalankan bebas dengan D-pad atau pengontrol";
+"mode.programming.description" = "Susun blok untuk memprogram gerakannya";
+"mode.battery" = "Baterai kubus";
+
+//Programming (parallel / if)
+"programming.block.together" = "Lakukan bersamaan";
+"programming.block.if" = "Jika {event}";
+"programming.ifEvent.button" = "tombol ditekan";
+"programming.ifEvent.doubleTap" = "diketuk dua kali";
+"programming.ifEvent.collision" = "menabrak";
+"programming.ifEvent.shake" = "diguncang";
+
+//Programming (save / open)
+"programming.open" = "Buka";
+"programming.save" = "Simpan";
+"programming.save.title" = "Simpan sebagai";
+"programming.save.placeholder" = "Nama program";
+"programming.save.overwrite" = "Simpan";
+"programming.save.new" = "Simpan sebagai baru";
+"programming.save.done" = "Disimpan";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Program tersimpan";
+"programming.saved.empty" = "Belum ada program yang disimpan";
+"programming.saved.blocks" = "Blok: %d";
+"programming.open.confirm" = "Program saat ini belum disimpan. Membuka program lain akan menggantinya. Lanjutkan?";
+
+"programming.togetherLimit" = "“Lakukan bersamaan” bisa berisi satu gerakan, satu lampu, dan satu suara";
+
+"programming.block.stopFor" = "Berhenti {sec} dtk";

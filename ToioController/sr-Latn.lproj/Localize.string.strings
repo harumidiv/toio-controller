@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Cik-cak";
 "common.back" = "Nazad";
 "information.list.toioUpdate.button" = "Preuzmi";
+
+//Programming
+"programming.title" = "Programiranje";
+"programming.start" = "Pokreni";
+"programming.stop" = "Zaustavi";
+"programming.clear" = "Obriši sve";
+"programming.clear.confirm" = "Obrisati ceo program?";
+"programming.cancel" = "Otkaži";
+"programming.empty" = "Dodirni blok levo ili ga prevuci ovde";
+"programming.hat" = "Kad se pokrene";
+"programming.delete" = "Obriši";
+"programming.duplicate" = "Dupliraj";
+"programming.category.motion" = "Kretanje";
+"programming.category.light" = "Svetlo";
+"programming.category.sound" = "Zvuk";
+"programming.category.control" = "Upravljanje";
+"programming.category.sensor" = "Senzori";
+"programming.block.move" = "{dir} {sec} s brzinom {speed}";
+"programming.block.moveForever" = "{dir} bez prestanka brzinom {speed}";
+"programming.block.stop" = "Stani";
+"programming.block.light" = "Upali {color} svetlo";
+"programming.block.lightOff" = "Ugasi svetlo";
+"programming.block.sound" = "Pusti zvuk {sound}";
+"programming.block.note" = "Sviraj {note} {sec} s";
+"programming.block.wait" = "Čekaj {sec} s";
+"programming.block.waitUntil" = "Čekaj dok {event}";
+"programming.block.repeat" = "Ponovi {count} puta";
+"programming.block.forever" = "Ponavljaj zauvek";
+"programming.direction.forward" = "Napred";
+"programming.direction.backward" = "Nazad";
+"programming.direction.turnRight" = "Okreni se desno";
+"programming.direction.turnLeft" = "Okreni se levo";
+"programming.color.red" = "crveno";
+"programming.color.orange" = "narandžasto";
+"programming.color.yellow" = "žuto";
+"programming.color.green" = "zeleno";
+"programming.color.cyan" = "svetloplavo";
+"programming.color.blue" = "plavo";
+"programming.color.purple" = "ljubičasto";
+"programming.color.white" = "belo";
+"programming.notes" = "C,D,E,F,G,A,H,visoko C";
+"programming.event.button" = "se ne pritisne dugme";
+"programming.event.doubleTap" = "se ne dodirne dvaput";
+"programming.event.collision" = "ne udari";
+"programming.event.shake" = "se ne protrese";
+
+//ModeSelect
+"mode.title" = "Izaberi kako ćeš da se igraš";
+"mode.freeRun" = "Slobodna vožnja";
+"mode.freeRun.description" = "Vozi slobodno strelicama ili kontrolerom";
+"mode.programming.description" = "Složi blokove i programiraj kretanje";
+"mode.battery" = "Baterija kocke";
+
+//Programming (parallel / if)
+"programming.block.together" = "Uradi istovremeno";
+"programming.block.if" = "Ako {event}";
+"programming.ifEvent.button" = "se pritisne dugme";
+"programming.ifEvent.doubleTap" = "se dodirne dvaput";
+"programming.ifEvent.collision" = "udari";
+"programming.ifEvent.shake" = "se protrese";
+
+//Programming (save / open)
+"programming.open" = "Otvori";
+"programming.save" = "Sačuvaj";
+"programming.save.title" = "Sačuvaj kao";
+"programming.save.placeholder" = "Naziv programa";
+"programming.save.overwrite" = "Sačuvaj";
+"programming.save.new" = "Sačuvaj kao novi";
+"programming.save.done" = "Sačuvano";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Sačuvani programi";
+"programming.saved.empty" = "Još nema sačuvanih programa";
+"programming.saved.blocks" = "Blokovi: %d";
+"programming.open.confirm" = "Trenutni program nije sačuvan. Ako otvoriš drugi, biće zamenjen. Nastaviti?";
+
+"programming.togetherLimit" = "U „Uradi istovremeno“ staje jedno kretanje, jedno svetlo i jedan zvuk";
+
+"programming.block.stopFor" = "Stani na {sec} s";

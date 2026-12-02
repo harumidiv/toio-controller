@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Sicksack";
 "common.back" = "Tillbaka";
 "information.list.toioUpdate.button" = "Hämta";
+
+//Programming
+"programming.title" = "Programmering";
+"programming.start" = "Starta";
+"programming.stop" = "Stoppa";
+"programming.clear" = "Rensa allt";
+"programming.clear.confirm" = "Vill du radera hela programmet?";
+"programming.cancel" = "Avbryt";
+"programming.empty" = "Tryck på ett block till vänster eller dra hit det";
+"programming.hat" = "När det startar";
+"programming.delete" = "Radera";
+"programming.duplicate" = "Duplicera";
+"programming.category.motion" = "Rörelse";
+"programming.category.light" = "Ljus";
+"programming.category.sound" = "Ljud";
+"programming.category.control" = "Styrning";
+"programming.category.sensor" = "Sensorer";
+"programming.block.move" = "{dir} i {sec} s med fart {speed}";
+"programming.block.moveForever" = "{dir} utan stopp med fart {speed}";
+"programming.block.stop" = "Stanna";
+"programming.block.light" = "Tänd {color} ljus";
+"programming.block.lightOff" = "Släck ljuset";
+"programming.block.sound" = "Spela ljud {sound}";
+"programming.block.note" = "Spela {note} i {sec} s";
+"programming.block.wait" = "Vänta {sec} s";
+"programming.block.waitUntil" = "Vänta tills {event}";
+"programming.block.repeat" = "Upprepa {count} gånger";
+"programming.block.forever" = "Upprepa för alltid";
+"programming.direction.forward" = "Kör framåt";
+"programming.direction.backward" = "Kör bakåt";
+"programming.direction.turnRight" = "Sväng höger";
+"programming.direction.turnLeft" = "Sväng vänster";
+"programming.color.red" = "rött";
+"programming.color.orange" = "orange";
+"programming.color.yellow" = "gult";
+"programming.color.green" = "grönt";
+"programming.color.cyan" = "ljusblått";
+"programming.color.blue" = "blått";
+"programming.color.purple" = "lila";
+"programming.color.white" = "vitt";
+"programming.notes" = "C,D,E,F,G,A,H,höga C";
+"programming.event.button" = "knappen trycks";
+"programming.event.doubleTap" = "den dubbeltrycks";
+"programming.event.collision" = "den krockar";
+"programming.event.shake" = "den skakas";
+
+//ModeSelect
+"mode.title" = "Välj hur du vill leka";
+"mode.freeRun" = "Fri körning";
+"mode.freeRun.description" = "Kör fritt med styrkors eller handkontroll";
+"mode.programming.description" = "Sätt ihop block och programmera rörelser";
+"mode.battery" = "Kubens batteri";
+
+//Programming (parallel / if)
+"programming.block.together" = "Gör samtidigt";
+"programming.block.if" = "Om {event}";
+"programming.ifEvent.button" = "knappen trycks";
+"programming.ifEvent.doubleTap" = "den dubbeltrycks";
+"programming.ifEvent.collision" = "den krockar";
+"programming.ifEvent.shake" = "den skakas";
+
+//Programming (save / open)
+"programming.open" = "Öppna";
+"programming.save" = "Spara";
+"programming.save.title" = "Spara som";
+"programming.save.placeholder" = "Programnamn";
+"programming.save.overwrite" = "Spara";
+"programming.save.new" = "Spara som nytt";
+"programming.save.done" = "Sparat";
+"programming.save.defaultName" = "Program %d";
+"programming.saved.title" = "Sparade program";
+"programming.saved.empty" = "Inga sparade program än";
+"programming.saved.blocks" = "Block: %d";
+"programming.open.confirm" = "Det aktuella programmet är inte sparat. Om du öppnar ett annat ersätts det. Vill du fortsätta?";
+
+"programming.togetherLimit" = "”Gör samtidigt” kan rymma en rörelse, ett ljus och ett ljud";
+
+"programming.block.stopFor" = "Stanna i {sec} s";

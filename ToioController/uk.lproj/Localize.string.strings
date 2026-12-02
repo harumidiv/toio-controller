@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Зигзаг";
 "common.back" = "Назад";
 "information.list.toioUpdate.button" = "Отримати";
+
+//Programming
+"programming.title" = "Програмування";
+"programming.start" = "Старт";
+"programming.stop" = "Стоп";
+"programming.clear" = "Очистити все";
+"programming.clear.confirm" = "Видалити всю програму?";
+"programming.cancel" = "Скасувати";
+"programming.empty" = "Торкніться блока ліворуч або перетягніть його сюди";
+"programming.hat" = "Після старту";
+"programming.delete" = "Видалити";
+"programming.duplicate" = "Дублювати";
+"programming.category.motion" = "Рух";
+"programming.category.light" = "Світло";
+"programming.category.sound" = "Звук";
+"programming.category.control" = "Керування";
+"programming.category.sensor" = "Датчики";
+"programming.block.move" = "{dir} {sec} с, швидкість {speed}";
+"programming.block.moveForever" = "{dir} без зупинки, швидкість {speed}";
+"programming.block.stop" = "Зупинитися";
+"programming.block.light" = "Увімкнути {color} світло";
+"programming.block.lightOff" = "Вимкнути світло";
+"programming.block.sound" = "Увімкнути звук {sound}";
+"programming.block.note" = "Зіграти {note} {sec} с";
+"programming.block.wait" = "Чекати {sec} с";
+"programming.block.waitUntil" = "Чекати, доки {event}";
+"programming.block.repeat" = "Повторити {count} разів";
+"programming.block.forever" = "Повторювати завжди";
+"programming.direction.forward" = "Вперед";
+"programming.direction.backward" = "Назад";
+"programming.direction.turnRight" = "Поворот праворуч";
+"programming.direction.turnLeft" = "Поворот ліворуч";
+"programming.color.red" = "червоне";
+"programming.color.orange" = "помаранчеве";
+"programming.color.yellow" = "жовте";
+"programming.color.green" = "зелене";
+"programming.color.cyan" = "блакитне";
+"programming.color.blue" = "синє";
+"programming.color.purple" = "фіолетове";
+"programming.color.white" = "біле";
+"programming.notes" = "До,Ре,Мі,Фа,Соль,Ля,Сі,Високе до";
+"programming.event.button" = "не натиснуть кнопку";
+"programming.event.doubleTap" = "не торкнуться двічі";
+"programming.event.collision" = "не зіткнеться";
+"programming.event.shake" = "не струснуть";
+
+//ModeSelect
+"mode.title" = "Виберіть, як грати";
+"mode.freeRun" = "Вільна їзда";
+"mode.freeRun.description" = "Керуйте хрестовиною або контролером";
+"mode.programming.description" = "Складайте блоки й програмуйте рухи";
+"mode.battery" = "Заряд кубика";
+
+//Programming (parallel / if)
+"programming.block.together" = "Зробити одночасно";
+"programming.block.if" = "Якщо {event}";
+"programming.ifEvent.button" = "натиснули кнопку";
+"programming.ifEvent.doubleTap" = "торкнулися двічі";
+"programming.ifEvent.collision" = "зіткнувся";
+"programming.ifEvent.shake" = "струснули";
+
+//Programming (save / open)
+"programming.open" = "Відкрити";
+"programming.save" = "Зберегти";
+"programming.save.title" = "Зберегти як";
+"programming.save.placeholder" = "Назва програми";
+"programming.save.overwrite" = "Зберегти";
+"programming.save.new" = "Зберегти як нову";
+"programming.save.done" = "Збережено";
+"programming.save.defaultName" = "Програма %d";
+"programming.saved.title" = "Збережені програми";
+"programming.saved.empty" = "Збережених програм поки немає";
+"programming.saved.blocks" = "Блоків: %d";
+"programming.open.confirm" = "Поточну програму не збережено. Якщо відкрити іншу, її буде замінено. Продовжити?";
+
+"programming.togetherLimit" = "«Зробити одночасно» вміщує по одному руху, світлу та звуку";
+
+"programming.block.stopFor" = "Зупинитися на {sec} с";

@@ -43,3 +43,81 @@
 "controller.action.zigzag" = "Siksak";
 "common.back" = "Takaisin";
 "information.list.toioUpdate.button" = "Hae";
+
+//Programming
+"programming.title" = "Ohjelmointi";
+"programming.start" = "Aloita";
+"programming.stop" = "Pysäytä";
+"programming.clear" = "Tyhjennä kaikki";
+"programming.clear.confirm" = "Poistetaanko koko ohjelma?";
+"programming.cancel" = "Peruuta";
+"programming.empty" = "Napauta vasemmalla olevaa palikkaa tai vedä se tähän";
+"programming.hat" = "Kun aloitetaan";
+"programming.delete" = "Poista";
+"programming.duplicate" = "Monista";
+"programming.category.motion" = "Liike";
+"programming.category.light" = "Valo";
+"programming.category.sound" = "Ääni";
+"programming.category.control" = "Ohjaus";
+"programming.category.sensor" = "Anturit";
+"programming.block.move" = "{dir} {sec} s nopeudella {speed}";
+"programming.block.moveForever" = "{dir} jatkuvasti nopeudella {speed}";
+"programming.block.stop" = "Pysähdy";
+"programming.block.light" = "Vaihda valo {color}";
+"programming.block.lightOff" = "Sammuta valo";
+"programming.block.sound" = "Soita ääni {sound}";
+"programming.block.note" = "Soita {note} {sec} s";
+"programming.block.wait" = "Odota {sec} s";
+"programming.block.waitUntil" = "Odota, kunnes {event}";
+"programming.block.repeat" = "Toista {count} kertaa";
+"programming.block.forever" = "Toista ikuisesti";
+"programming.direction.forward" = "Eteen";
+"programming.direction.backward" = "Taakse";
+"programming.direction.turnRight" = "Käänny oikealle";
+"programming.direction.turnLeft" = "Käänny vasemmalle";
+"programming.color.red" = "punaiseksi";
+"programming.color.orange" = "oranssiksi";
+"programming.color.yellow" = "keltaiseksi";
+"programming.color.green" = "vihreäksi";
+"programming.color.cyan" = "vaaleansiniseksi";
+"programming.color.blue" = "siniseksi";
+"programming.color.purple" = "violetiksi";
+"programming.color.white" = "valkoiseksi";
+"programming.notes" = "C,D,E,F,G,A,H,korkea C";
+"programming.event.button" = "painiketta painetaan";
+"programming.event.doubleTap" = "kaksoisnapautetaan";
+"programming.event.collision" = "törmää";
+"programming.event.shake" = "ravistetaan";
+
+//ModeSelect
+"mode.title" = "Valitse, miten pelaat";
+"mode.freeRun" = "Vapaa ajo";
+"mode.freeRun.description" = "Aja vapaasti suuntanäppäimillä tai ohjaimella";
+"mode.programming.description" = "Yhdistä palikoita ja ohjelmoi liikkeet";
+"mode.battery" = "Kuution akku";
+
+//Programming (parallel / if)
+"programming.block.together" = "Tee yhtä aikaa";
+"programming.block.if" = "Jos {event}";
+"programming.ifEvent.button" = "painiketta painetaan";
+"programming.ifEvent.doubleTap" = "kaksoisnapautetaan";
+"programming.ifEvent.collision" = "törmää";
+"programming.ifEvent.shake" = "ravistetaan";
+
+//Programming (save / open)
+"programming.open" = "Avaa";
+"programming.save" = "Tallenna";
+"programming.save.title" = "Tallenna nimellä";
+"programming.save.placeholder" = "Ohjelman nimi";
+"programming.save.overwrite" = "Tallenna";
+"programming.save.new" = "Tallenna uutena";
+"programming.save.done" = "Tallennettu";
+"programming.save.defaultName" = "Ohjelma %d";
+"programming.saved.title" = "Tallennetut ohjelmat";
+"programming.saved.empty" = "Ei vielä tallennettuja ohjelmia";
+"programming.saved.blocks" = "Palikoita: %d";
+"programming.open.confirm" = "Nykyistä ohjelmaa ei ole tallennettu. Jos avaat toisen, se korvataan. Jatketaanko?";
+
+"programming.togetherLimit" = "”Tee yhtä aikaa” voi sisältää yhden liikkeen, yhden valon ja yhden äänen";
+
+"programming.block.stopFor" = "Pysähdy {sec} s";

@@ -32,7 +32,7 @@ struct ControlView: View {
     var onSettings: () -> Void = {}
 
     var body: some View {
-        RailScreen(top: .back(label: R.string.localizeString.controllerRailBack(), action: onBack)) {
+        RailScreen(top: .back(label: R.string.localizeString.commonBack(), action: onBack)) {
             railItems
         } content: {
             GeometryReader { geometry in
