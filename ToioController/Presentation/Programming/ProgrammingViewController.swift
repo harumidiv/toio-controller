@@ -10,9 +10,9 @@ import UIKit
 final class ProgrammingViewController: UIViewController {
     private let model: ProgrammingModel
 
-    init(cubeModel: CubeModel?) {
+    init(cubeModel: CubeModel?, storage: ProgramStorage = UserDefaultsProgramStorage()) {
         let commander: CubeCommanding = cubeModel.map { CubeCommander(cube: $0.peripheral) } ?? MockCubeCommander()
-        model = ProgrammingModel(storage: UserDefaultsProgramStorage(), runner: ProgramRunner(cube: commander))
+        model = ProgrammingModel(storage: storage, runner: ProgramRunner(cube: commander))
         super.init(nibName: nil, bundle: nil)
     }
 

@@ -13,6 +13,7 @@ BUNDLE_ID=harumidiv.toio.controller
 PYTHON="${PYTHON:-python3}"
 SETTING_ARGS="-screenshotScreen setting -appReview YES -up 90 -left 35 -right 50 -down 75"
 CONTROL_ARGS="-screenshotScreen control -appReview YES"
+PROGRAMMING_ARGS="-screenshotScreen programming -appReview YES"
 
 simulator() {
   name=$1; type=$2; runtime=$3
@@ -49,6 +50,7 @@ if want iphone; then
   IPHONE=$(simulator "Screenshot iPhone 17 Pro Max" com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro-Max com.apple.CoreSimulator.SimRuntime.iOS-27-0 | tail -1)
   shoot "$IPHONE" assets/iphone_control.png "" $CONTROL_ARGS
   shoot "$IPHONE" assets/iphone_setting.png "" $SETTING_ARGS
+  shoot "$IPHONE" assets/iphone_programming.png "" $PROGRAMMING_ARGS
 fi
 
 if want duo; then
@@ -57,6 +59,9 @@ if want duo; then
   DUO_OUTER=$(xcrun simctl io "$DUO" enumerate 2>&1 | awk '/UUID:/{u=$2} /Default width: 1398/{print u; exit}')
   shoot "$DUO" assets/duo_control.png "$DUO_OUTER" $CONTROL_ARGS
   shoot "$DUO" assets/duo_setting.png "$DUO_OUTER" $SETTING_ARGS
+  # プログラミングは内側の画面(横向き 2853x2007)で撮る。シミュレータを開いて横向きにしておく(閉じたままだと真っ黒になる)
+  DUO_INNER=$(xcrun simctl io "$DUO" enumerate 2>&1 | awk '/UUID:/{u=$2} /Default width: 2007/{print u; exit}')
+  shoot "$DUO" assets/duo_programming.png "$DUO_INNER" $PROGRAMMING_ARGS
 fi
 
 if want ipad; then
@@ -65,7 +70,8 @@ if want ipad; then
   # シミュレータは縦向き(作った時のまま)で撮る。横に回していると回す向きが逆になる
   shoot "$IPAD" assets/ipad_control.png "" $CONTROL_ARGS
   shoot "$IPAD" assets/ipad_setting.png "" $SETTING_ARGS
-  for f in assets/ipad_control.png assets/ipad_setting.png; do
+  shoot "$IPAD" assets/ipad_programming.png "" $PROGRAMMING_ARGS
+  for f in assets/ipad_control.png assets/ipad_setting.png assets/ipad_programming.png; do
     if [ "$(sips -g pixelHeight "$f" | awk '/pixelHeight/{print $2}')" -gt "$(sips -g pixelWidth "$f" | awk '/pixelWidth/{print $2}')" ]; then
       sips -r 270 "$f" >/dev/null
     fi
@@ -76,16 +82,16 @@ from PIL import Image
 im = Image.open(sys.argv[1]).convert('RGB')
 px = im.load()
 w, h = im.size
-# 灰色(r,g,bがほぼ同じ)の画素だけを白にし、端にかかったボタンの色は残す
+# 濃い灰色(r,g,bがほぼ同じで暗い)の画素だけを白にし、端にかかったボタンの色や薄い枠線は残す
 for x0, y0, x1, y1 in [(w - 60, 0, w, 62), (w - 45, 600, w, 1450)]:
     for y in range(y0, y1):
         for x in range(x0, x1):
             r, g, b = px[x, y]
-            if max(r, g, b) - min(r, g, b) < 24:
+            if max(r, g, b) - min(r, g, b) < 24 and max(r, g, b) < 200:
                 px[x, y] = (255, 255, 255)
 im.save(sys.argv[1])
 " "$f"
   done
 fi
 
-echo "撮影した画面を開いて、目的の画面(コントローラ/設定)になっているか確かめてください"
+echo "撮影した画面を開いて、目的の画面(コントローラ/設定/プログラミング)になっているか確かめてください"

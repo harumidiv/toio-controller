@@ -52,7 +52,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     #if DEBUG
         /// App Store用のスクリーンショット撮影で、cubeに接続しなくても各画面を開けるようにする(DEBUGビルドのみ)
-        /// 例: 起動引数に `-screenshotScreen control` / `-screenshotScreen setting` を指定する
+        /// 例: 起動引数に `-screenshotScreen control` / `setting` / `programming` を指定する
         private func openScreenshotScreen(in navigationController: UINavigationController) {
             switch UserDefaults.standard.string(forKey: "screenshotScreen") {
             case "control":
@@ -60,9 +60,25 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
             case "setting":
                 navigationController.pushViewController(InformationViewController(), animated: false)
                 navigationController.pushViewController(SettingViewController(titleText: R.string.localizeString.navigationSetting()), animated: false)
+            case "programming":
+                // 保存しているプログラムを書き換えないよう、見本のプログラムをメモリに置いて開く
+                navigationController.pushViewController(ProgrammingViewController(cubeModel: nil, storage: MemoryProgramStorage(workingProgram: Self.screenshotProgram)), animated: false)
             default:
                 break
             }
+        }
+
+        /// スクリーンショットに映す見本のプログラム。四角く走りながら光って音を鳴らす
+        private static var screenshotProgram: BlockProgram {
+            var program = BlockProgram()
+            program.insert(Block(kind: .light(.green)), at: .end)
+            program.insert(Block(kind: .repeatCount(4), children: [
+                Block(kind: .move(.forward, speed: 60, seconds: 1)),
+                Block(kind: .move(.turnRight, speed: 40, seconds: 0.5)),
+                Block(kind: .note(.c, seconds: 0.5)),
+            ]), at: .end)
+            program.insert(Block(kind: .light(.blue)), at: .end)
+            return program
         }
     #endif
 }

@@ -24,9 +24,10 @@ const scale = Number(params.get('scale') || 2);
 
 const canvas = { iphone: { w: 2622, h: 1206 }, duo: { w: 2853, h: 2007 }, ipad: { w: 2752, h: 2064 } }[device];
 const screens = {
-  iphone: { control: 'assets/iphone_control.png', setting: 'assets/iphone_setting.png', aspect: 2868 / 1320 },
-  duo: { control: 'assets/duo_control.png', setting: 'assets/duo_setting.png', aspect: 2034 / 1398 },
-  ipad: { control: 'assets/ipad_control.png', setting: 'assets/ipad_setting.png', aspect: 2752 / 2064 },
+  iphone: { control: 'assets/iphone_control.png', setting: 'assets/iphone_setting.png', programming: 'assets/iphone_programming.png', aspect: 2868 / 1320 },
+  // Duoのプログラミングは開いた内側の画面で撮っているので、縦横比が違う
+  duo: { control: 'assets/duo_control.png', setting: 'assets/duo_setting.png', programming: 'assets/duo_programming.png', aspect: 2034 / 1398, aspects: { programming: 2853 / 2007 } },
+  ipad: { control: 'assets/ipad_control.png', setting: 'assets/ipad_setting.png', programming: 'assets/ipad_programming.png', aspect: 2752 / 2064 },
 };
 
 // 位置はすべてキャンバスのピクセル。元のスクリーンショット(2688x1242)の構図に合わせている
@@ -53,6 +54,14 @@ const layouts = {
       arts: [{ src: 'assets/track.png', right: 0, bottom: 0, width: 1105 }],
       phone: { screen: 'setting', left: 198, top: 553, width: 1259 },
     },
+    '4': {
+      lines: [
+        { text: 'プログラミングで', left: 60, top: 95, size: 158, rotate: -1.5 },
+        { text: 'toioを動かそう！', left: 180, top: 300, size: 158, rotate: -1.5 },
+      ],
+      arts: [{ src: 'assets/cube.png', right: 110, bottom: 70, width: 760 }],
+      phone: { screen: 'programming', left: 198, top: 553, width: 1259 },
+    },
   },
   duo: {
     '1': {
@@ -75,6 +84,14 @@ const layouts = {
       ],
       arts: [{ src: 'assets/track.png', right: 0, bottom: 0, width: 1250 }],
       phone: { screen: 'setting', left: 140, top: 790, width: 1520 },
+    },
+    '4': {
+      lines: [
+        { text: 'プログラミングで', left: 110, top: 120, size: 215, rotate: -1.5 },
+        { text: 'toioを動かそう！', left: 290, top: 390, size: 215, rotate: -1.5 },
+      ],
+      arts: [{ src: 'assets/cube.png', right: 90, bottom: 120, width: 900 }],
+      phone: { screen: 'programming', left: 140, top: 760, width: 1560 },
     },
   },
   ipad: {
@@ -100,11 +117,19 @@ const layouts = {
       arts: [{ src: 'assets/track.png', right: 0, bottom: 0, width: 1250 }],
       phone: { screen: 'setting', left: 130, top: 800, width: 1500 },
     },
+    '4': {
+      lines: [
+        { text: 'プログラミングで', left: 100, top: 120, size: 210, rotate: -1.5 },
+        { text: 'toioを動かそう！', left: 280, top: 380, size: 210, rotate: -1.5 },
+      ],
+      arts: [{ src: 'assets/cube.png', right: 90, bottom: 150, width: 900 }],
+      phone: { screen: 'programming', left: 130, top: 800, width: 1560 },
+    },
   },
 };
 
 async function build() {
-await document.fonts.load('200px "Dela Gothic One"', 'toioをスマホでらくらく操作♪Dualshock4対応!!スピード調整対応！コントローラ不要！');
+await document.fonts.load('200px "Dela Gothic One"', 'toioをスマホでらくらく操作♪Dualshock4対応!!スピード調整対応！コントローラ不要！プログラミングで動かそう');
 const stage = document.getElementById('stage');
 stage.style.width = canvas.w + 'px';
 stage.style.height = canvas.h + 'px';
@@ -142,7 +167,7 @@ for (const a of layout.arts) {
 
 // 端末の枠。画面のアスペクト比から枠の大きさを決める
 const p = layout.phone;
-const aspect = screens[device].aspect;
+const aspect = screens[device].aspects?.[p.screen] ?? screens[device].aspect;
 let frameW, frameH, bezel;
 if (p.width) {
   frameW = p.width;

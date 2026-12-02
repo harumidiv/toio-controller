@@ -1,5 +1,5 @@
 #!/bin/sh
-# App Store用スクリーンショットを書き出す。output/ に透過なしのPNGを9枚作る
+# App Store用スクリーンショットを書き出す。output/ に透過なしのPNGを12枚作る
 # 使い方: ./render.sh [iphone|duo|ipad]  (省略すると全部)
 # 必要なもの: Microsoft Edge、Pillow(python3 -m pip install pillow)
 set -eu
@@ -16,7 +16,7 @@ for device in ${1:-iphone duo ipad}; do
     duo) W=2853; H=2007; SCALE=3 ;;
     ipad) W=2752; H=2064; SCALE=2 ;;
   esac
-  for shot in 1 2 3; do
+  for shot in 1 2 3 4; do
     out="output/${device}_${shot}_${W}x${H}.png"
     "$EDGE" --headless=new --disable-gpu --hide-scrollbars --allow-file-access-from-files \
       --force-device-scale-factor=$SCALE --window-size=$((W / SCALE)),$((H / SCALE)) \
